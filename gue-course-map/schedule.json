@@ -1,42 +1,6 @@
 {
- "updated": "2026-11-28T00:39:54Z",
+ "updated": "2026-11-28T22:55:45Z",
  "classes": [
-  {
-   "cid": "37813",
-   "course": "Drysuit Primer",
-   "date": "November 28, 2026",
-   "iso": "2026-11-28",
-   "location": "杭州, Zhejiang, China",
-   "instructor": "Jinhui Xiong",
-   "instructor_id": "72355"
-  },
-  {
-   "cid": "37759",
-   "course": "GUE Performance Diver",
-   "date": "November 28, 2026",
-   "iso": "2026-11-28",
-   "location": "Shanghai, Shanghai, China",
-   "instructor": "Yanbin Wu",
-   "instructor_id": "23172"
-  },
-  {
-   "cid": "37430",
-   "course": "Gas Blender",
-   "date": "November 28, 2026",
-   "iso": "2026-11-28",
-   "location": "Numazu, Shizuoka, Japan",
-   "instructor": "Thomas Jonsson",
-   "instructor_id": "2359"
-  },
-  {
-   "cid": "37872",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "November 28, 2026",
-   "iso": "2026-11-28",
-   "location": "Cabo de Palos, Spain",
-   "instructor": "Sabine Sidi-Ali",
-   "instructor_id": "27088"
-  },
   {
    "cid": "36530",
    "course": "CCR Technical Diver 1: JJ-CCR",
@@ -63,6 +27,15 @@
    "location": "Dahab , Janub Sina', Egypt",
    "instructor": "Ahmed Hagi",
    "instructor_id": "69051"
+  },
+  {
+   "cid": "37926",
+   "course": "Doubles Primer",
+   "date": "November 29, 2026",
+   "iso": "2026-11-29",
+   "location": "Guangzhou, Guangdong, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "37637",
@@ -263,15 +236,6 @@
    "instructor_id": "19268"
   },
   {
-   "cid": "36680",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 3, 2026",
-   "iso": "2026-12-03",
-   "location": "Siegburg, Germany",
-   "instructor": "Benjamin Ott",
-   "instructor_id": "11806"
-  },
-  {
    "cid": "37361",
    "course": "Technical Diver 1",
    "date": "December 3, 2026",
@@ -279,6 +243,15 @@
    "location": "Victoria, British Columbia, Canada",
    "instructor": "Jason Cook",
    "instructor_id": "24473"
+  },
+  {
+   "cid": "37927",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "December 3, 2026",
+   "iso": "2026-12-03",
+   "location": "Zürich, Switzerland",
+   "instructor": "Maximilian Fahr",
+   "instructor_id": "66486"
   },
   {
    "cid": "37711",
@@ -378,6 +351,15 @@
    "location": "Victoria, British Columbia, Canada",
    "instructor": "Jason Cook",
    "instructor_id": "24473"
+  },
+  {
+   "cid": "37928",
+   "course": "Navigation Primer",
+   "date": "December 5, 2026",
+   "iso": "2026-12-05",
+   "location": "Auckland, Auckland, New Zealand",
+   "instructor": "Xavier Vrijdag",
+   "instructor_id": "13884"
   },
   {
    "cid": "37650",
@@ -866,6 +848,15 @@
    "instructor_id": "68591"
   },
   {
+   "cid": "37923",
+   "course": "DPV Diver 1",
+   "date": "December 19, 2026",
+   "iso": "2026-12-19",
+   "location": "Los Angeles, California, United States",
+   "instructor": "Steven Millington",
+   "instructor_id": "4255"
+  },
+  {
    "cid": "37874",
    "course": "DPV Diver 1",
    "date": "December 19, 2026",
@@ -1019,6 +1010,15 @@
    "instructor_id": "75313"
   },
   {
+   "cid": "36943",
+   "course": "GUE Technical Fundamentals",
+   "date": "December 22, 2026",
+   "iso": "2026-12-22",
+   "location": "Pintung, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
+  },
+  {
    "cid": "37789",
    "course": "Technical Diver 2",
    "date": "December 22, 2026",
@@ -1152,6 +1152,15 @@
    "location": "Los Angeles, California, United States",
    "instructor": "Kian Farin",
    "instructor_id": "27848"
+  },
+  {
+   "cid": "37924",
+   "course": "GUE Performance Diver",
+   "date": "December 27, 2026",
+   "iso": "2026-12-27",
+   "location": "Los Angeles, California, United States",
+   "instructor": "Steven Millington",
+   "instructor_id": "4255"
   },
   {
    "cid": "36691",
@@ -1386,15 +1395,6 @@
    "location": "Rheinbach, Nordrhein-Westfalen, Germany",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
-  },
-  {
-   "cid": "36943",
-   "course": "GUE Technical Fundamentals",
-   "date": "January 4, 2027",
-   "iso": "2027-01-04",
-   "location": "Pintung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
   },
   {
    "cid": "37399",
@@ -2963,6 +2963,15 @@
    "instructor_id": "7698"
   },
   {
+   "cid": "37618",
+   "course": "GUE Technical Fundamentals",
+   "date": "March 3, 2027",
+   "iso": "2027-03-03",
+   "location": "Hengchung, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
+  },
+  {
    "cid": "34686",
    "course": "Cave Diver 1",
    "date": "March 4, 2027",
@@ -3557,6 +3566,15 @@
    "instructor_id": "10571"
   },
   {
+   "cid": "37922",
+   "course": "Gas Blender",
+   "date": "April 3, 2027",
+   "iso": "2027-04-03",
+   "location": "foshan, Guangdong, China",
+   "instructor": "Huang Weiqi",
+   "instructor_id": "23052"
+  },
+  {
    "cid": "36988",
    "course": "Cave Diver 1",
    "date": "April 4, 2027",
@@ -3564,15 +3582,6 @@
    "location": "Gramat, Lot, France",
    "instructor": "Ferry Schram",
    "instructor_id": "14087"
-  },
-  {
-   "cid": "37618",
-   "course": "GUE Technical Fundamentals",
-   "date": "April 4, 2027",
-   "iso": "2027-04-04",
-   "location": "Hengchung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
   },
   {
    "cid": "37130",

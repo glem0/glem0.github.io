@@ -3084,5 +3084,12 @@
   "matched_query": "ulm, baden-württemberg, germany",
   "approx": false,
   "verified": true
+ },
+ "zürich, switzerland": {
+  "lat": 47.3744489,
+  "lng": 8.5410422,
+  "display": "Zürich, Bezirk Zürich, Zürich, Schweiz/Suisse/Svizzera/Svizra",
+  "matched_query": "Zurich, Switzerland",
+  "alias_of": "zurich, switzerland"
  }
 }
