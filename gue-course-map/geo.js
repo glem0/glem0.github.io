@@ -81,6 +81,7 @@ window.GUE_GEO = {
 "elite divers international | playa del carmen, quintana roo, mexico":[19.66667,-88.5],
 "enschede , netherlands":[52.22336,6.8706],
 "enschede, netherlands":[52.22099,6.89405],
+"enschede, overijssel, netherlands":[52.22099,6.89405],
 "faro, faro, portugal":[37.01629,-7.93518],
 "finale ligure, genova, italy":[44.1712,8.35221],
 "finale ligure, italy":[44.16915,8.34359],

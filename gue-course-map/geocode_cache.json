@@ -3091,5 +3091,14 @@
   "display": "Zürich, Bezirk Zürich, Zürich, Schweiz/Suisse/Svizzera/Svizra",
   "matched_query": "Zurich, Switzerland",
   "alias_of": "zurich, switzerland"
+ },
+ "enschede, overijssel, netherlands": {
+  "lat": 52.2209855,
+  "lng": 6.8940537,
+  "display": "Enschede, Overijssel, Nederland",
+  "country": "nl",
+  "matched_query": "enschede, overijssel, netherlands",
+  "approx": false,
+  "verified": true
  }
 }

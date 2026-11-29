@@ -1,78 +1,6 @@
 {
- "updated": "2026-11-28T22:55:45Z",
+ "updated": "2026-11-29T23:18:43Z",
  "classes": [
-  {
-   "cid": "36530",
-   "course": "CCR Technical Diver 1: JJ-CCR",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Kralendijk, Bonaire",
-   "instructor": "Jp Bresser",
-   "instructor_id": "2458"
-  },
-  {
-   "cid": "37456",
-   "course": "Cave Diver 1",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Arthur Nguyen-Kim",
-   "instructor_id": "26064"
-  },
-  {
-   "cid": "37820",
-   "course": "Doubles Primer",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Dahab , Janub Sina', Egypt",
-   "instructor": "Ahmed Hagi",
-   "instructor_id": "69051"
-  },
-  {
-   "cid": "37926",
-   "course": "Doubles Primer",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Guangzhou, Guangdong, China",
-   "instructor": "Xuan Chen",
-   "instructor_id": "20926"
-  },
-  {
-   "cid": "37637",
-   "course": "GUE Basic Fundamentals",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Mactan , Cebu, Philippines",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
-  {
-   "cid": "34212",
-   "course": "GUE Performance Diver",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "XR EXPLORERS, Kuwait",
-   "instructor": "Yehia Ahmed",
-   "instructor_id": "68430"
-  },
-  {
-   "cid": "37535",
-   "course": "GUE Technical Fundamentals",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Anilao, Batangas, Philippines",
-   "instructor": "Miko Zulueta",
-   "instructor_id": "8228"
-  },
-  {
-   "cid": "37756",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "November 29, 2026",
-   "iso": "2026-11-29",
-   "location": "Anilao, Batangas, Philippines",
-   "instructor": "Miko Zulueta",
-   "instructor_id": "8228"
-  },
   {
    "cid": "35473",
    "course": "CCR Technical Diver 2",
@@ -83,6 +11,15 @@
    "instructor_id": "2458"
   },
   {
+   "cid": "37932",
+   "course": "Cave Diver 1",
+   "date": "November 30, 2026",
+   "iso": "2026-11-30",
+   "location": "playa del carmen, Quintana Roo, Mexico",
+   "instructor": "Marcelin Nebenhaus",
+   "instructor_id": "73393"
+  },
+  {
    "cid": "35192",
    "course": "Cave Diver 2",
    "date": "November 30, 2026",
@@ -90,6 +27,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "37929",
+   "course": "Doubles Primer",
+   "date": "November 30, 2026",
+   "iso": "2026-11-30",
+   "location": "Guangzhou, Guangdong, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "35996",
@@ -378,6 +324,15 @@
    "location": "Tønsberg, Vestfold, Norway",
    "instructor": "Marius Svanevik",
    "instructor_id": "23382"
+  },
+  {
+   "cid": "37930",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "December 5, 2026",
+   "iso": "2026-12-05",
+   "location": "enschede, Overijssel, Netherlands",
+   "instructor": "Sander Evering",
+   "instructor_id": "12706"
   },
   {
    "cid": "36008",
@@ -3305,15 +3260,6 @@
    "instructor_id": "13618"
   },
   {
-   "cid": "37226",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "March 22, 2027",
-   "iso": "2027-03-22",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Jp Bresser",
-   "instructor_id": "2458"
-  },
-  {
    "cid": "37317",
    "course": "CCR Fundamentals: JJ-CCR",
    "date": "March 22, 2027",
@@ -4763,33 +4709,6 @@
    "instructor_id": "1956"
   },
   {
-   "cid": "37330",
-   "course": "GUE Basic Fundamentals",
-   "date": "July 2, 2027",
-   "iso": "2027-07-02",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Anne-Marie Bresser",
-   "instructor_id": "2021"
-  },
-  {
-   "cid": "37329",
-   "course": "GUE Performance Diver",
-   "date": "July 2, 2027",
-   "iso": "2027-07-02",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Anne-Marie Bresser",
-   "instructor_id": "2021"
-  },
-  {
-   "cid": "37331",
-   "course": "GUE Technical Fundamentals",
-   "date": "July 2, 2027",
-   "iso": "2027-07-02",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Anne-Marie Bresser",
-   "instructor_id": "2021"
-  },
-  {
    "cid": "33774",
    "course": "Cave Diver 1",
    "date": "July 5, 2027",
@@ -4842,6 +4761,33 @@
    "location": "Vobster, Somerset, United Kingdom",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "37330",
+   "course": "GUE Basic Fundamentals",
+   "date": "July 16, 2027",
+   "iso": "2027-07-16",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Jp Bresser",
+   "instructor_id": "2458"
+  },
+  {
+   "cid": "37329",
+   "course": "GUE Performance Diver",
+   "date": "July 16, 2027",
+   "iso": "2027-07-16",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Jp Bresser",
+   "instructor_id": "2458"
+  },
+  {
+   "cid": "37331",
+   "course": "GUE Technical Fundamentals",
+   "date": "July 16, 2027",
+   "iso": "2027-07-16",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Jp Bresser",
+   "instructor_id": "2458"
   },
   {
    "cid": "37785",
