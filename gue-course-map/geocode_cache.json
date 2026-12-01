@@ -3100,5 +3100,23 @@
   "matched_query": "enschede, overijssel, netherlands",
   "approx": false,
   "verified": true
+ },
+ "münchingen, germany": {
+  "lat": 47.82586,
+  "lng": 8.3948144,
+  "display": "Münchingen, Wutach, VVG der Stadt Bonndorf im Schwarzwald, Landkreis Waldshut, Baden-Württemberg, Deutschland",
+  "country": "de",
+  "matched_query": "münchingen, germany",
+  "approx": false,
+  "verified": true
+ },
+ "pohang, kyongsang-bukto, korea (south)": {
+  "lat": 36.0189315,
+  "lng": 129.3429384,
+  "display": "포항시, 경상북도, 대한민국",
+  "country": "kr",
+  "matched_query": "pohang, korea (south)",
+  "approx": false,
+  "verified": true
  }
 }
