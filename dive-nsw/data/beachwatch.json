@@ -130,8 +130,8 @@
         },
         "properties": {
           "id": "e469a86a-1a9b-4e8a-a62d-1b90141b5bd5",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Barrenjoey Beach"
         },
@@ -181,8 +181,8 @@
         },
         "properties": {
           "id": "6e9006c1-4bc7-4154-800a-a237388965ab",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Bayview Baths"
         },
@@ -200,7 +200,7 @@
           "id": "6d89378c-15b4-4f59-993b-8a4e89910e7d",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Bellambi Beach"
         },
         "type": "Feature"
@@ -1016,7 +1016,7 @@
           "id": "59245001-2685-498f-b47c-d66437c282f4",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Corrimal Beach"
         },
         "type": "Feature"
@@ -1796,8 +1796,8 @@
         },
         "properties": {
           "id": "5990f599-d78d-4bed-8759-d38223f68358",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Lake Ainsworth South"
         },
@@ -1813,8 +1813,8 @@
         },
         "properties": {
           "id": "c7267bfb-46d0-4683-b768-48a41de27118",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Lake Ainsworth West"
         },
@@ -2289,8 +2289,8 @@
         },
         "properties": {
           "id": "7c947c73-1741-4353-97f8-d6e73e89bef4",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Poor",
+          "latestResultRating": 2,
           "pollutionForecast": "Forecast not available",
           "siteName": "Missingham Beach"
         },
@@ -2714,8 +2714,8 @@
         },
         "properties": {
           "id": "8e9bf4a5-bb77-4a97-b01f-72823135fc0b",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Palm Beach"
         },
@@ -3088,8 +3088,8 @@
         },
         "properties": {
           "id": "b8aee6e9-b2b3-4011-80a5-053a774762e5",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Shaws Bay West"
         },
@@ -3549,7 +3549,7 @@
           "id": "c8fc3c50-4d0f-48c8-939a-ee100892dee8",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Terrigal Beach"
         },
         "type": "Feature"
@@ -3649,8 +3649,8 @@
         },
         "properties": {
           "id": "d329e465-10ee-4cb9-8f7c-4a1bb0e16bcf",
-          "latestResult": "Poor",
-          "latestResultRating": 2,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "The Serpentine"
         },
