@@ -3118,5 +3118,32 @@
   "matched_query": "pohang, korea (south)",
   "approx": false,
   "verified": true
+ },
+ "finale ligure, imperia, italy": {
+  "lat": 44.1691474,
+  "lng": 8.3435917,
+  "display": "Finale Ligure, Savona, Liguria, 17024, Italia",
+  "country": "it",
+  "matched_query": "finale ligure, italy",
+  "approx": false,
+  "verified": true
+ },
+ "jeju, korea (south)": {
+  "lat": 33.4887737,
+  "lng": 126.4987083,
+  "display": "제주특별자치도, 대한민국",
+  "country": "kr",
+  "matched_query": "jeju, korea (south)",
+  "approx": false,
+  "verified": true
+ },
+ "서귀포, cheju-do, korea (south)": {
+  "lat": 33.2568662,
+  "lng": 126.5624311,
+  "display": "서귀포고등학교, 솜반천로55번길, 서홍동, 서귀포시, 제주특별자치도, 63570, 대한민국",
+  "country": "kr",
+  "matched_query": "서귀포, cheju-do, korea (south)",
+  "approx": false,
+  "verified": true
  }
 }

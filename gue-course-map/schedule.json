@@ -1,69 +1,6 @@
 {
- "updated": "2026-12-01T07:53:21Z",
+ "updated": "2026-12-02T14:36:44Z",
  "classes": [
-  {
-   "cid": "37641",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "Kralendijk, Bonaire",
-   "instructor": "Kees Beemster Leverenz",
-   "instructor_id": "12172"
-  },
-  {
-   "cid": "37251",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "Schwetzingen, Baden-Württemberg, Germany",
-   "instructor": "Derk Remmers",
-   "instructor_id": "2366"
-  },
-  {
-   "cid": "37843",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "Dahab, Egypt",
-   "instructor": "Mahmoud Esmat",
-   "instructor_id": "65259"
-  },
-  {
-   "cid": "37628",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "St. Julians, Saint Julian's, Malta",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
-  },
-  {
-   "cid": "37278",
-   "course": "GUE Performance Diver",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "St. Julian, Malta",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
-  },
-  {
-   "cid": "37438",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "Dahab, Egypt",
-   "instructor": "Mahmoud Esmat",
-   "instructor_id": "65259"
-  },
-  {
-   "cid": "37602",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 2, 2026",
-   "iso": "2026-12-02",
-   "location": "Dahab, Egypt",
-   "instructor": "Mahmoud Esmat",
-   "instructor_id": "65259"
-  },
   {
    "cid": "36182",
    "course": "GUE Technical Fundamentals",
@@ -90,6 +27,15 @@
    "location": "Victoria, British Columbia, Canada",
    "instructor": "Jason Cook",
    "instructor_id": "24473"
+  },
+  {
+   "cid": "37941",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "December 3, 2026",
+   "iso": "2026-12-03",
+   "location": "Sydney, New South Wales, Australia",
+   "instructor": "Duncan Paterson",
+   "instructor_id": "18320"
   },
   {
    "cid": "37927",
@@ -189,6 +135,15 @@
    "location": "杭州, Zhejiang, China",
    "instructor": "Jinhui Xiong",
    "instructor_id": "72355"
+  },
+  {
+   "cid": "37942",
+   "course": "GUE Performance Diver",
+   "date": "December 5, 2026",
+   "iso": "2026-12-05",
+   "location": "Beijing, Beijing, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "34492",
@@ -387,6 +342,15 @@
    "location": "Dahab, Egypt",
    "instructor": "Mahmoud Esmat",
    "instructor_id": "65259"
+  },
+  {
+   "cid": "37940",
+   "course": "Upgrade to CCR Tech 1: JJ-CCR",
+   "date": "December 11, 2026",
+   "iso": "2026-12-11",
+   "location": "서귀포, Cheju-do, Korea (South)",
+   "instructor": "David Sinwoo Lee",
+   "instructor_id": "17681"
   },
   {
    "cid": "36726",
@@ -594,6 +558,24 @@
    "location": "Singapore, Central Singapore, Singapore",
    "instructor": "Coral Chua",
    "instructor_id": "75313"
+  },
+  {
+   "cid": "36816",
+   "course": "GUE Basic Fundamentals",
+   "date": "December 16, 2026",
+   "iso": "2026-12-16",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
+   "cid": "36827",
+   "course": "GUE Basic Fundamentals",
+   "date": "December 16, 2026",
+   "iso": "2026-12-16",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
   },
   {
    "cid": "37876",
@@ -839,6 +821,15 @@
    "instructor_id": "21332"
   },
   {
+   "cid": "37694",
+   "course": "Open Water Diver",
+   "date": "December 21, 2026",
+   "iso": "2026-12-21",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "37906",
    "course": "Technical Diver 1",
    "date": "December 21, 2026",
@@ -909,6 +900,15 @@
    "location": "Foshan, Guangdong, China",
    "instructor": "Huang Weiqi",
    "instructor_id": "23052"
+  },
+  {
+   "cid": "37583",
+   "course": "GUE Performance Diver",
+   "date": "December 24, 2026",
+   "iso": "2026-12-24",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
   },
   {
    "cid": "37829",
@@ -1224,6 +1224,15 @@
    "location": "Santa Margherita Ligure, Italy",
    "instructor": "Bruno Borelli",
    "instructor_id": "1011"
+  },
+  {
+   "cid": "37944",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "January 4, 2027",
+   "iso": "2027-01-04",
+   "location": "Finale Ligure, Imperia, Italy",
+   "instructor": "Francesco Cameli",
+   "instructor_id": "22866"
   },
   {
    "cid": "36602",
@@ -1649,6 +1658,15 @@
    "instructor_id": "23052"
   },
   {
+   "cid": "37943",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "January 17, 2027",
+   "iso": "2027-01-17",
+   "location": "LAPULAPU, Cebu, Philippines",
+   "instructor": "Lee Jong Moon",
+   "instructor_id": "20356"
+  },
+  {
    "cid": "37912",
    "course": "Cave Diver 2",
    "date": "January 17, 2027",
@@ -1919,6 +1937,15 @@
    "instructor_id": "20802"
   },
   {
+   "cid": "37584",
+   "course": "GUE Basic Fundamentals",
+   "date": "January 27, 2027",
+   "iso": "2027-01-27",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "37020",
    "course": "GUE Performance Diver",
    "date": "January 27, 2027",
@@ -2126,6 +2153,15 @@
    "instructor_id": "304"
   },
   {
+   "cid": "37585",
+   "course": "GUE Performance Diver",
+   "date": "February 4, 2027",
+   "iso": "2027-02-04",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "37838",
    "course": "GUE Basic Fundamentals",
    "date": "February 5, 2027",
@@ -2243,11 +2279,11 @@
    "instructor_id": "10004"
   },
   {
-   "cid": "37862",
+   "cid": "37939",
    "course": "Scientific Diver",
    "date": "February 8, 2027",
    "iso": "2027-02-08",
-   "location": "Cebu, Cebu, Philippines",
+   "location": "Jeju, Korea (South)",
    "instructor": "Diogo Paulo",
    "instructor_id": "9665"
   },
@@ -2286,6 +2322,15 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "37586",
+   "course": "GUE Basic Fundamentals",
+   "date": "February 10, 2027",
+   "iso": "2027-02-10",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
   },
   {
    "cid": "37649",
@@ -2711,6 +2756,15 @@
    "instructor_id": "2366"
   },
   {
+   "cid": "37587",
+   "course": "Doubles Primer",
+   "date": "February 25, 2027",
+   "iso": "2027-02-25",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "36611",
    "course": "GUE Basic Fundamentals",
    "date": "February 25, 2027",
@@ -2853,6 +2907,24 @@
    "location": "Hengchung, PingTung County, Taiwan",
    "instructor": "Liu Yen Chun",
    "instructor_id": "27215"
+  },
+  {
+   "cid": "37292",
+   "course": "Open Water Diver",
+   "date": "March 3, 2027",
+   "iso": "2027-03-03",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
+   "cid": "37588",
+   "course": "Open Water Diver",
+   "date": "March 3, 2027",
+   "iso": "2027-03-03",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
   },
   {
    "cid": "34686",
@@ -3251,6 +3323,15 @@
    "instructor_id": "18431"
   },
   {
+   "cid": "37589",
+   "course": "GUE Technical Fundamentals",
+   "date": "March 24, 2027",
+   "iso": "2027-03-24",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "35608",
    "course": "Cave Diver 1",
    "date": "March 25, 2027",
@@ -3377,6 +3458,15 @@
    "instructor_id": "11724"
   },
   {
+   "cid": "37590",
+   "course": "GUE Basic Fundamentals",
+   "date": "March 31, 2027",
+   "iso": "2027-03-31",
+   "location": "Bangkok, Bangkok , Thailand",
+   "instructor": "Sanya Lohitnavy",
+   "instructor_id": "3674"
+  },
+  {
    "cid": "37936",
    "course": "DPV Diver 1",
    "date": "April 1, 2027",
@@ -3438,15 +3528,6 @@
    "location": "Dahab, Janub Sina', Egypt",
    "instructor": "Sameh Sokar",
    "instructor_id": "18431"
-  },
-  {
-   "cid": "37667",
-   "course": "GUE Basic Fundamentals",
-   "date": "April 3, 2027",
-   "iso": "2027-04-03",
-   "location": "Tenero, Ticino, Switzerland",
-   "instructor": "Ivan Wagner",
-   "instructor_id": "10571"
   },
   {
    "cid": "37922",

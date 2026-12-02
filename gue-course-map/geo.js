@@ -84,6 +84,7 @@ window.GUE_GEO = {
 "enschede, overijssel, netherlands":[52.22099,6.89405],
 "faro, faro, portugal":[37.01629,-7.93518],
 "finale ligure, genova, italy":[44.1712,8.35221],
+"finale ligure, imperia, italy":[44.16915,8.34359],
 "finale ligure, italy":[44.16915,8.34359],
 "finale ligure, savona, italy":[44.16915,8.34359],
 "finsle ligure, liguria, italy":[44.47776,8.70263],
@@ -138,6 +139,7 @@ window.GUE_GEO = {
 "incheon/ yangyang , korea (south)":[36.63839,127.69612],
 "istanbul, istanbul, turkey":[41.00638,28.97587],
 "jeju, cheju-do, korea (south)":[33.49983,126.53139],
+"jeju, korea (south)":[33.48877,126.49871],
 "jestetten, baden-württemberg, germany":[47.65,8.56667],
 "joachimsthal, werbellinsee, brandenburg, germany":[52.96387,13.75474],
 "joachimthal, werbellinsee, bradenburg, germany":[51.16382,10.44783],
@@ -413,5 +415,6 @@ window.GUE_GEO = {
 "ślesin / honoratka, poland":[52.32538,18.29281],
 "αthens, greece":[37.97556,23.73483],
 "北京, beijing, china":[39.90112,116.42101],
-"杭州, zhejiang, china":[30.24896,120.20523]
+"杭州, zhejiang, china":[30.24896,120.20523],
+"서귀포, cheju-do, korea (south)":[33.25687,126.56243]
 };
