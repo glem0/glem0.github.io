@@ -1711,8 +1711,8 @@
         },
         "properties": {
           "id": "aa2327bb-ce84-4eed-86f5-937eb5bddd33",
-          "latestResult": "Bad",
-          "latestResultRating": 1,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Jibbon Beach"
         },
