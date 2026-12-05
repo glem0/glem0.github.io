@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:57:28+11:00",
+ "generated_at": "2026-12-05T11:01:50+11:00",
  "timezone": "Australia/Sydney",
  "window": {
   "start": "2026-12-01",
@@ -29,7 +29,7 @@
    "short": "Dive Bondi",
    "url": "https://www.divebondi.com.au/dive-calendar",
    "status": "ok",
-   "event_count": 273
+   "event_count": 268
   },
   {
    "id": "divesydney",
@@ -37,7 +37,7 @@
    "short": "DC Manly",
    "url": "https://divesydney.com.au/dive-calendar/",
    "status": "ok",
-   "event_count": 809
+   "event_count": 803
   },
   {
    "id": "prodive",
@@ -53,7 +53,7 @@
    "short": "Charters",
    "url": "https://www.sydneydivecharters.com.au/bookings/",
    "status": "ok",
-   "event_count": 179
+   "event_count": 178
   }
  ],
  "events": [
@@ -112,30 +112,6 @@
    "description": "A$170.00 · Week day morning Tec 1 Dives depart at 0700am from Rose Bay wharf. Little Manly pickup available on request at checkout booking form. Dive depths are between 40-51metres dependent on the depth of the wreck of the day. ***Sydney Dive Charters caters for open circuit, CCR, side mount and scooters. Numbers on board are limited to 8. ***…"
   },
   {
-   "id": "divesydney-8a66e057ff9c",
-   "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI (sold out)",
-   "start": "2026-12-04T14:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-04&preferredTime=2%3A00+PM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-620136cd2eca",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2026-12-04T14:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-04&preferredTime=2%3A30+PM&catalogId=494484"
-  },
-  {
-   "id": "divebondi-78bbdb08d529",
-   "source": "divebondi",
-   "title": "Guided Bushrangers Bay (sold out)",
-   "start": "2026-12-05T06:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-05&preferredTime=6%3A30+AM&catalogId=597076"
-  },
-  {
    "id": "frogdive-49ff96d1980f",
    "source": "frogdive",
    "title": "SHORE DIVE FULL",
@@ -146,90 +122,9 @@
    "description": "Shelly Beach - Manly\nDive Level Green – beginner diver friendly\nAverage Depth ..."
   },
   {
-   "id": "divebondi-c48c03d5b550",
+   "id": "divebondi-168afcd21cba",
    "source": "divebondi",
-   "title": "Guided Shore Dive (sold out)",
-   "start": "2026-12-05T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-05&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-d64d7fbd90dc",
-   "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
-   "start": "2026-12-05T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2026-12-05&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divecharters-e91c61abdbff",
-   "source": "divecharters",
-   "title": "8am Saturday Double Boat Dive - Departing 0730 Little Manly / 0745 Boarding Rose Bay Public Wharf",
-   "start": "2026-12-05T08:00+11:00",
-   "all_day": false,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-05#19@book@",
-   "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
-  },
-  {
-   "id": "divebondi-0c72ab8d75fd",
-   "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
-   "start": "2026-12-05T08:01+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2026-12-05&preferredTime=8%3A01+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-7a592e7ea05f",
-   "source": "divebondi",
-   "title": "PADI DPV Course (sold out)",
-   "start": "2026-12-05T08:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=684344&preferredDate=2026-12-05&preferredTime=8%3A30+AM&catalogId=597076"
-  },
-  {
-   "id": "divesydney-17179e43624b",
-   "source": "divesydney",
-   "title": "Scuba Refresher (sold out)",
-   "start": "2026-12-05T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-05&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-66a5d9016506",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive (sold out)",
-   "start": "2026-12-05T09:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-05&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-7f20272e2833",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive (sold out)",
-   "start": "2026-12-05T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-05&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-8139fa7aa63a",
-   "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI (sold out)",
-   "start": "2026-12-05T14:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-05&preferredTime=2%3A00+PM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-f302cd6ba3c7",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2026-12-05T14:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-05&preferredTime=2%3A30+PM&catalogId=494484"
-  },
-  {
-   "id": "divebondi-eec20dd42fa4",
-   "source": "divebondi",
-   "title": "Guided Bushrangers Bay",
+   "title": "Guided Bushrangers Bay (sold out)",
    "start": "2026-12-06T06:30+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-06&preferredTime=6%3A30+AM&catalogId=597076"
@@ -525,9 +420,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-11&preferredTime=2%3A30+PM&catalogId=494484"
   },
   {
-   "id": "divebondi-691c479d4bb4",
+   "id": "divebondi-d0bd0ca4b981",
    "source": "divebondi",
-   "title": "Guided Bushrangers Bay",
+   "title": "Guided Bushrangers Bay (sold out)",
    "start": "2026-12-12T06:30+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-12&preferredTime=6%3A30+AM&catalogId=597076"
@@ -549,9 +444,9 @@
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=434000&preferredDate=2026-12-12&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-182eca0c3238",
+   "id": "divebondi-29b895046cf1",
    "source": "divebondi",
-   "title": "Guided Shore Dive",
+   "title": "Guided Shore Dive (sold out)",
    "start": "2026-12-12T08:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-12&preferredTime=8%3A00+AM&catalogId=597076"
@@ -1035,6 +930,14 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-19&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
+   "id": "divesydney-23b707a6300d",
+   "source": "divesydney",
+   "title": "Photography Double Guided Shore Dive",
+   "start": "2026-12-19T08:30+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=674734&preferredDate=2026-12-19&preferredTime=8%3A30+AM&catalogId=494484"
+  },
+  {
    "id": "divesydney-8197b0b953bd",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
@@ -1467,9 +1370,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-27&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-223fe04d9d08",
+   "id": "divesydney-f1bc777d1fe5",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-27T10:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-27&preferredTime=10%3A30+AM&catalogId=494484"
@@ -1541,9 +1444,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-28&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-eebc5f7c8102",
+   "id": "divesydney-73b3bd47f147",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-28T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-28&preferredTime=2%3A30+PM&catalogId=494484"
@@ -5113,10 +5016,10 @@
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=434402&preferredDate=2027-02-13&preferredTime=6%3A00+PM&catalogId=597076"
   },
   {
-   "id": "divecharters-5dec78a6c32c",
+   "id": "divecharters-f7cea724dcbe",
    "source": "divecharters",
-   "title": "TSS Currajong Night/ Morning Dive - Friday Night/ Saturday Morning - 0040am Departure Little Manly - 0100am Departure Rose Bay",
-   "start": "2027-02-14T00:40+11:00",
+   "title": "TSS Currajong Night/ Morning Dive - Saturday Night/ Sunday Morning - 0030am Departure Little Manly - 0045am Boarding Rose Bay",
+   "start": "2027-02-14T00:30+11:00",
    "all_day": false,
    "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2027-02-14#11@book@",
    "description": "A$175.00 · The Currajong sank in 27m of water in March 1910 after a collision with a passenger ship which was found to have been traveling on the wrong side of the channel. The TSS Currajong lies upright in the centre of Sydney Harbour’s shipping lanes, so it must be dived after all large shipping has stopped operating in the harbour. The…"
