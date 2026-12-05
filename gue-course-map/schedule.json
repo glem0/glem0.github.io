@@ -1,69 +1,6 @@
 {
- "updated": "2026-12-03T19:01:44Z",
+ "updated": "2026-12-05T00:08:43Z",
  "classes": [
-  {
-   "cid": "37711",
-   "course": "Doubles Primer",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Arthur Nguyen-Kim",
-   "instructor_id": "26064"
-  },
-  {
-   "cid": "37951",
-   "course": "Doubles Primer",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "Mactan, Cebu, Philippines",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
-  {
-   "cid": "37952",
-   "course": "Doubles Primer",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "Mactan, Cebu, Philippines",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
-  {
-   "cid": "37254",
-   "course": "Doubles Primer",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "playa del carmen, Quintana Roo, Mexico",
-   "instructor": "Marcelin Nebenhaus",
-   "instructor_id": "73393"
-  },
-  {
-   "cid": "37658",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "Santa Clara/Monterey, California, United States",
-   "instructor": "Alberto Nava",
-   "instructor_id": "2073"
-  },
-  {
-   "cid": "37915",
-   "course": "Technical Diver 1",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Duncan Paterson",
-   "instructor_id": "18320"
-  },
-  {
-   "cid": "36267",
-   "course": "Upgrade to CCR Tech 1: JJ-CCR",
-   "date": "December 4, 2026",
-   "iso": "2026-12-04",
-   "location": "Monterrey, California, United States",
-   "instructor": "Kirill A. Egorov",
-   "instructor_id": "1411"
-  },
   {
    "cid": "37761",
    "course": "DPV Diver 1",
@@ -317,15 +254,6 @@
    "instructor_id": "65259"
   },
   {
-   "cid": "37940",
-   "course": "Upgrade to CCR Tech 1: JJ-CCR",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "서귀포, Cheju-do, Korea (South)",
-   "instructor": "David Sinwoo Lee",
-   "instructor_id": "17681"
-  },
-  {
    "cid": "36726",
    "course": "Drysuit Primer",
    "date": "December 12, 2026",
@@ -378,6 +306,15 @@
    "location": "Münster, Nordrhein-Westfalen, Germany",
    "instructor": "Daniel Schulte",
    "instructor_id": "6754"
+  },
+  {
+   "cid": "37954",
+   "course": "Upgrade to CCR Tech 1: JJ-CCR",
+   "date": "December 12, 2026",
+   "iso": "2026-12-12",
+   "location": "서귀포시, Cheju-do, Korea (South)",
+   "instructor": "David Sinwoo Lee",
+   "instructor_id": "17681"
   },
   {
    "cid": "36465",
@@ -2441,15 +2378,6 @@
    "instructor_id": "24907"
   },
   {
-   "cid": "37699",
-   "course": "Drysuit Primer",
-   "date": "February 14, 2027",
-   "iso": "2027-02-14",
-   "location": "Dahab, Egypt",
-   "instructor": "Jennifer Thomson",
-   "instructor_id": "68474"
-  },
-  {
    "cid": "37907",
    "course": "GUE Performance Diver",
    "date": "February 14, 2027",
@@ -2592,15 +2520,6 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
-  },
-  {
-   "cid": "37668",
-   "course": "GUE Basic Fundamentals",
-   "date": "February 18, 2027",
-   "iso": "2027-02-18",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Annika Persson",
-   "instructor_id": "9662"
   },
   {
    "cid": "35050",
@@ -3098,6 +3017,15 @@
    "instructor_id": "23171"
   },
   {
+   "cid": "37668",
+   "course": "GUE Basic Fundamentals",
+   "date": "March 12, 2027",
+   "iso": "2027-03-12",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Annika Persson",
+   "instructor_id": "9662"
+  },
+  {
    "cid": "37861",
    "course": "Gas Blender",
    "date": "March 13, 2027",
@@ -3492,15 +3420,6 @@
    "location": "Bangkok, Bangkok , Thailand",
    "instructor": "Sanya Lohitnavy",
    "instructor_id": "3674"
-  },
-  {
-   "cid": "37936",
-   "course": "DPV Diver 1",
-   "date": "April 1, 2027",
-   "iso": "2027-04-01",
-   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
-   "instructor": "Kelvin Davidson",
-   "instructor_id": "8306"
   },
   {
    "cid": "37018",
@@ -4628,6 +4547,15 @@
    "instructor_id": "2021"
   },
   {
+   "cid": "37955",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "June 5, 2027",
+   "iso": "2027-06-05",
+   "location": "Krnica, Istria county, Croatia",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
    "cid": "37294",
    "course": "Technical Diver 1",
    "date": "June 5, 2027",
@@ -4844,6 +4772,42 @@
    "instructor_id": "13377"
   },
   {
+   "cid": "37959",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "July 26, 2027",
+   "iso": "2027-07-26",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37958",
+   "course": "Cave Diver 2",
+   "date": "July 26, 2027",
+   "iso": "2027-07-26",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37957",
+   "course": "Cave Sidemount",
+   "date": "July 26, 2027",
+   "iso": "2027-07-26",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37956",
+   "course": "DPV Cave",
+   "date": "July 26, 2027",
+   "iso": "2027-07-26",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
    "cid": "37869",
    "course": "Technical Diver 1",
    "date": "July 27, 2027",
@@ -4851,6 +4815,42 @@
    "location": "Alexandria Bay, New York, United States",
    "instructor": "Bob Sherwood",
    "instructor_id": "34"
+  },
+  {
+   "cid": "37963",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "August 9, 2027",
+   "iso": "2027-08-09",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37962",
+   "course": "Cave Diver 2",
+   "date": "August 9, 2027",
+   "iso": "2027-08-09",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37961",
+   "course": "Cave Sidemount",
+   "date": "August 9, 2027",
+   "iso": "2027-08-09",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
+  },
+  {
+   "cid": "37960",
+   "course": "DPV Cave",
+   "date": "August 9, 2027",
+   "iso": "2027-08-09",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Zsolt Szilagyi",
+   "instructor_id": "1444"
   },
   {
    "cid": "32209",
@@ -5193,6 +5193,15 @@
    "location": "Krnica, Istria county, Croatia",
    "instructor": "Derk Remmers",
    "instructor_id": "2366"
+  },
+  {
+   "cid": "37936",
+   "course": "DPV Diver 1",
+   "date": "December 1, 2027",
+   "iso": "2027-12-01",
+   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
+   "instructor": "Kelvin Davidson",
+   "instructor_id": "8306"
   },
   {
    "cid": "37148",

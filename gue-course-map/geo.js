@@ -416,5 +416,6 @@ window.GUE_GEO = {
 "αthens, greece":[37.97556,23.73483],
 "北京, beijing, china":[39.90112,116.42101],
 "杭州, zhejiang, china":[30.24896,120.20523],
-"서귀포, cheju-do, korea (south)":[33.25687,126.56243]
+"서귀포, cheju-do, korea (south)":[33.25687,126.56243],
+"서귀포시, cheju-do, korea (south)":[33.25285,126.56103]
 };

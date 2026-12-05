@@ -3145,5 +3145,14 @@
   "matched_query": "서귀포, cheju-do, korea (south)",
   "approx": false,
   "verified": true
+ },
+ "서귀포시, cheju-do, korea (south)": {
+  "lat": 33.252845,
+  "lng": 126.5610278,
+  "display": "서귀포시, 제주특별자치도, 대한민국",
+  "country": "kr",
+  "matched_query": "서귀포시, cheju-do, korea (south)",
+  "approx": false,
+  "verified": true
  }
 }
