@@ -3154,5 +3154,33 @@
   "matched_query": "서귀포시, cheju-do, korea (south)",
   "approx": false,
   "verified": true
+ },
+ "heng chun, pingtung county, taiwan": {
+  "lat": 22.0026559,
+  "lng": 120.7446924,
+  "display": "恆春鎮, 屏東縣, 946, 臺灣",
+  "country": "tw",
+  "matched_query": "hengchun, pingtung county, taiwan",
+  "approx": false,
+  "verified": true,
+  "alias_of": "hengchun, pingtung county, taiwan"
+ },
+ "marigondon, cebu, philippines": {
+  "lat": 10.2918049,
+  "lng": 123.9043976,
+  "display": "National Museum of the Philippines - Cebu, Pigafetta Street, Villas Magallanes, Pajac, Cebu City, Central Visayas, 6000, Philippines",
+  "country": "ph",
+  "matched_query": "marigondon, cebu, philippines",
+  "approx": false,
+  "verified": true
+ },
+ "puerto galera , mindoro oriental, philippines": {
+  "lat": 13.5017104,
+  "lng": 120.9543353,
+  "display": "Puerto Galera, Oriental Mindoro, Mimaropa, 5221, Philippines",
+  "country": "ph",
+  "matched_query": "puerto galera , mindoro oriental, philippines",
+  "approx": false,
+  "verified": true
  }
 }

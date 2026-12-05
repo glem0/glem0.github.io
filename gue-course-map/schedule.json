@@ -1,69 +1,6 @@
 {
- "updated": "2026-12-05T00:08:43Z",
+ "updated": "2026-12-05T23:26:43Z",
  "classes": [
-  {
-   "cid": "37761",
-   "course": "DPV Diver 1",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "NanNing, Guangxi, China",
-   "instructor": "Yanbin Wu",
-   "instructor_id": "23172"
-  },
-  {
-   "cid": "37864",
-   "course": "DPV Diver 1",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Liam Allen",
-   "instructor_id": "2117"
-  },
-  {
-   "cid": "37389",
-   "course": "Doubles Primer",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Tulamben, Bali, Indonesia",
-   "instructor": "Coral Chua",
-   "instructor_id": "75313"
-  },
-  {
-   "cid": "37942",
-   "course": "GUE Performance Diver",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Beijing, Beijing, China",
-   "instructor": "Xuan Chen",
-   "instructor_id": "20926"
-  },
-  {
-   "cid": "34492",
-   "course": "GUE Performance Diver",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Victoria, British Columbia, Canada",
-   "instructor": "Jason Cook",
-   "instructor_id": "24473"
-  },
-  {
-   "cid": "37650",
-   "course": "Open Water Diver",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Puerto Aventuras , Quintana Roo, Mexico",
-   "instructor": "Daniel Riordan",
-   "instructor_id": "146"
-  },
-  {
-   "cid": "37626",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "December 5, 2026",
-   "iso": "2026-12-05",
-   "location": "Tønsberg, Vestfold, Norway",
-   "instructor": "Marius Svanevik",
-   "instructor_id": "23382"
-  },
   {
    "cid": "36008",
    "course": "Cave Diver 1",
@@ -198,6 +135,15 @@
    "location": "Anilao, Batangas, Philippines",
    "instructor": "Miko Zulueta",
    "instructor_id": "8228"
+  },
+  {
+   "cid": "37966",
+   "course": "CCR Technical Diver 1: Symbios",
+   "date": "December 11, 2026",
+   "iso": "2026-12-11",
+   "location": "Finale Ligure, Savona, Italy",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
   },
   {
    "cid": "37945",
@@ -387,6 +333,15 @@
    "location": "Los Angeles, California, United States",
    "instructor": "Steven Millington",
    "instructor_id": "4255"
+  },
+  {
+   "cid": "37964",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "December 14, 2026",
+   "iso": "2026-12-14",
+   "location": "Hangzhou, Zhejiang, China",
+   "instructor": "Hui Jin",
+   "instructor_id": "10441"
   },
   {
    "cid": "37088",
@@ -1199,6 +1154,15 @@
    "instructor_id": "7698"
   },
   {
+   "cid": "37974",
+   "course": "Technical Diver 3",
+   "date": "January 4, 2027",
+   "iso": "2027-01-04",
+   "location": "Marigondon, Cebu, Philippines",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
+  },
+  {
    "cid": "37399",
    "course": "Technical Diver 1",
    "date": "January 5, 2027",
@@ -1206,6 +1170,15 @@
    "location": "Dahab, Janub Sina', Egypt",
    "instructor": "Sameh Sokar",
    "instructor_id": "18431"
+  },
+  {
+   "cid": "37965",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "January 6, 2027",
+   "iso": "2027-01-06",
+   "location": "Heng Chun, PingTung County, Taiwan",
+   "instructor": "Hui Jin",
+   "instructor_id": "10441"
   },
   {
    "cid": "36879",
@@ -3800,6 +3773,15 @@
    "instructor_id": "68474"
   },
   {
+   "cid": "37971",
+   "course": "CCR Technical Diver 1: Symbios",
+   "date": "April 19, 2027",
+   "iso": "2027-04-19",
+   "location": "Finale Ligure, Savona, Italy",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
+  },
+  {
    "cid": "37500",
    "course": "Cave Diver 1",
    "date": "April 19, 2027",
@@ -4268,6 +4250,15 @@
    "instructor_id": "19962"
   },
   {
+   "cid": "37972",
+   "course": "Technical Diver 1",
+   "date": "May 19, 2027",
+   "iso": "2027-05-19",
+   "location": "Puerto Galera , Mindoro Oriental, Philippines",
+   "instructor": "Jimmy Choo",
+   "instructor_id": "15307"
+  },
+  {
    "cid": "37267",
    "course": "GUE Performance Diver",
    "date": "May 22, 2027",
@@ -4367,6 +4358,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "37973",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "May 25, 2027",
+   "iso": "2027-05-25",
+   "location": "Puerto Galera , Mindoro Oriental, Philippines",
+   "instructor": "Jimmy Choo",
+   "instructor_id": "15307"
+  },
+  {
    "cid": "36507",
    "course": "GUE Basic Fundamentals",
    "date": "May 26, 2027",
@@ -4419,6 +4419,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Dorota Czerny",
    "instructor_id": "2276"
+  },
+  {
+   "cid": "37968",
+   "course": "CCR Technical Diver 2",
+   "date": "May 30, 2027",
+   "iso": "2027-05-30",
+   "location": "Marigondon, Cebu, Philippines",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
   },
   {
    "cid": "33618",
@@ -4554,6 +4563,15 @@
    "location": "Krnica, Istria county, Croatia",
    "instructor": "Zsolt Szilagyi",
    "instructor_id": "1444"
+  },
+  {
+   "cid": "37970",
+   "course": "CCR Technical Diver 1: Symbios",
+   "date": "June 5, 2027",
+   "iso": "2027-06-05",
+   "location": "Marigondon, Cebu, Philippines",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
   },
   {
    "cid": "37294",
