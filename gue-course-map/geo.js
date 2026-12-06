@@ -155,6 +155,7 @@ window.GUE_GEO = {
 "kressbronn am bodensee, germany":[47.59658,9.60033],
 "kressbronn, baden-württemberg, germany":[49.06555,10.13787],
 "kressbronn, germany":[49.06555,10.13787],
+"krnica":[44.9733,14.01623],
 "krnica,":[44.9733,14.01623],
 "krnica, croatia":[44.9733,14.01623],
 "krnica, istria county, croatia":[44.9733,14.01623],

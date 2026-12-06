@@ -1,33 +1,6 @@
 {
- "updated": "2026-12-05T23:26:43Z",
+ "updated": "2026-12-06T23:37:36Z",
  "classes": [
-  {
-   "cid": "36008",
-   "course": "Cave Diver 1",
-   "date": "December 6, 2026",
-   "iso": "2026-12-06",
-   "location": "Cabo de Palos, Spain",
-   "instructor": "Ricardo Constantino",
-   "instructor_id": "1591"
-  },
-  {
-   "cid": "34212",
-   "course": "GUE Performance Diver",
-   "date": "December 6, 2026",
-   "iso": "2026-12-06",
-   "location": "XR EXPLORERS, Kuwait",
-   "instructor": "Yehia Ahmed",
-   "instructor_id": "68430"
-  },
-  {
-   "cid": "36725",
-   "course": "Master Diver",
-   "date": "December 6, 2026",
-   "iso": "2026-12-06",
-   "location": "Cebu, Philippines",
-   "instructor": "Gemma Thomas",
-   "instructor_id": "11724"
-  },
   {
    "cid": "37121",
    "course": "CCR Fundamentals: Symbios",
@@ -36,6 +9,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "37977",
+   "course": "Cave Diver 1",
+   "date": "December 7, 2026",
+   "iso": "2026-12-07",
+   "location": "playa del carmen, Quintana Roo, Mexico",
+   "instructor": "Marcelin Nebenhaus",
+   "instructor_id": "73393"
   },
   {
    "cid": "37434",
@@ -225,6 +207,15 @@
    "location": "Offenburg, Germany",
    "instructor": "Christian Schweiger",
    "instructor_id": "68425"
+  },
+  {
+   "cid": "37976",
+   "course": "GUE Performance Diver",
+   "date": "December 12, 2026",
+   "iso": "2026-12-12",
+   "location": "Shanghai, Shanghai, China",
+   "instructor": "Jin Biao",
+   "instructor_id": "19371"
   },
   {
    "cid": "37870",
@@ -1190,15 +1181,6 @@
    "instructor_id": "75313"
   },
   {
-   "cid": "36486",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "January 7, 2027",
-   "iso": "2027-01-07",
-   "location": "LAPULAPU, Cebu, Philippines",
-   "instructor": "Lee Jong Moon",
-   "instructor_id": "20356"
-  },
-  {
    "cid": "35656",
    "course": "CCR Fundamentals: JJ-CCR",
    "date": "January 7, 2027",
@@ -1442,6 +1424,15 @@
    "instructor_id": "25023"
   },
   {
+   "cid": "37975",
+   "course": "Doubles Primer",
+   "date": "January 14, 2027",
+   "iso": "2027-01-14",
+   "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Arthur Nguyen-Kim",
+   "instructor_id": "26064"
+  },
+  {
    "cid": "36606",
    "course": "DPV Diver 1",
    "date": "January 15, 2027",
@@ -1584,6 +1575,15 @@
    "location": "Kralendijk, Bonaire, Bonaire",
    "instructor": "Steven Millington",
    "instructor_id": "4255"
+  },
+  {
+   "cid": "37978",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "January 17, 2027",
+   "iso": "2027-01-17",
+   "location": "Kressbronn am Bodensee, Baden-Württemberg, Germany",
+   "instructor": "Oliver Reimer",
+   "instructor_id": "15479"
   },
   {
    "cid": "37122",
@@ -4182,7 +4182,7 @@
    "course": "CCR Technical Diver 2",
    "date": "May 16, 2027",
    "iso": "2027-05-16",
-   "location": "Krnica,",
+   "location": "Krnica",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
   },
