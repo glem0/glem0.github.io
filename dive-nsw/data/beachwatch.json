@@ -132,7 +132,7 @@
           "id": "e469a86a-1a9b-4e8a-a62d-1b90141b5bd5",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Barrenjoey Beach"
         },
         "type": "Feature"
@@ -555,8 +555,8 @@
         },
         "properties": {
           "id": "6b3d7a0d-c0bd-4e51-81a3-1b247a99eb67",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Cabbage Tree Bay"
         },
@@ -572,8 +572,8 @@
         },
         "properties": {
           "id": "90992928-9137-4736-9a91-bcd5b9c8f53e",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Cabbage Tree Bay Rockpool"
         },
@@ -1575,8 +1575,8 @@
         },
         "properties": {
           "id": "bbd71df5-10ea-40d5-9f0f-8f16d1bbb397",
-          "latestResult": "Bad",
-          "latestResultRating": 1,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Gwandalan"
         },
@@ -1779,8 +1779,8 @@
         },
         "properties": {
           "id": "d2a94b1b-6ece-4d6c-8817-51061128ef14",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Lake Ainsworth North"
         },
@@ -2255,8 +2255,8 @@
         },
         "properties": {
           "id": "de74ec0d-aefc-4a29-a364-ac91dff3113f",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Minnamurra River Estuary Entrance"
         },
@@ -2289,8 +2289,8 @@
         },
         "properties": {
           "id": "7c947c73-1741-4353-97f8-d6e73e89bef4",
-          "latestResult": "Poor",
-          "latestResultRating": 2,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Missingham Beach"
         },
@@ -2969,8 +2969,8 @@
         },
         "properties": {
           "id": "93c7a40f-bf76-420d-9c53-2435adda70b9",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Possible",
           "siteName": "Rose Bay Beach"
         },
@@ -3071,8 +3071,8 @@
         },
         "properties": {
           "id": "affb6525-87ba-4165-b06b-f511cfe31af2",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Shaws Bay East Arm"
         },
@@ -3088,8 +3088,8 @@
         },
         "properties": {
           "id": "b8aee6e9-b2b3-4011-80a5-053a774762e5",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Shaws Bay West"
         },
@@ -3156,8 +3156,8 @@
         },
         "properties": {
           "id": "0e28b4f0-a09a-465f-8468-958bb130b7cf",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Shelly Beach (Central Coast)"
         },
@@ -3428,8 +3428,8 @@
         },
         "properties": {
           "id": "7cd805f7-677a-4bd8-a4ab-c8f7698de781",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Summerland Point Baths (Sandy Beach Reserve)"
         },
@@ -3598,8 +3598,8 @@
         },
         "properties": {
           "id": "193ba507-3561-4a7b-a641-2d94cd6eb00a",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "The Entrance Beach"
         },
@@ -3700,8 +3700,8 @@
         },
         "properties": {
           "id": "799a3d44-7fa3-4e89-bf3d-697714c64944",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Toowoon Bay"
         },
@@ -4159,8 +4159,8 @@
         },
         "properties": {
           "id": "d04d79a7-585d-4f69-b57a-502508eed2e9",
-          "latestResult": "Poor",
-          "latestResultRating": 2,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Yosemite Creek - Minnehaha Falls"
         },
