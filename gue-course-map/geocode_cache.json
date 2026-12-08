@@ -3191,5 +3191,15 @@
   "matched_query": "krnica",
   "approx": false,
   "verified": false
+ },
+ "xiao liuqiu, pingtung county, taiwan": {
+  "lat": 22.338719,
+  "lng": 120.3712035,
+  "display": "琉球嶼, 大福村, 琉球鄉, 屏東縣, 929, 臺灣",
+  "country": "tw",
+  "matched_query": "xiaoliuqiu, pingtung county, taiwan",
+  "approx": false,
+  "verified": true,
+  "alias_of": "xiaoliuqiu, pingtung county, taiwan"
  }
 }
