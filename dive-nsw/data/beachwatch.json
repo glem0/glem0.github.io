@@ -419,8 +419,8 @@
         },
         "properties": {
           "id": "e34aa8b8-142f-438d-ab18-bedce361e324",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Bronte Beach"
         },
@@ -946,8 +946,8 @@
         },
         "properties": {
           "id": "ca53919d-8e26-40b0-b8cc-edf80ec303d9",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Coogee Beach"
         },
@@ -997,8 +997,8 @@
         },
         "properties": {
           "id": "58d3c068-a0d3-484a-b054-f3f851beace9",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Corcoran Park"
         },
@@ -1269,8 +1269,8 @@
         },
         "properties": {
           "id": "58c72f50-710c-4933-80c3-4978deb4b421",
-          "latestResult": "Bad",
-          "latestResultRating": 1,
+          "latestResult": "Poor",
+          "latestResultRating": 2,
           "pollutionForecast": "Forecast not available",
           "siteName": "Evans River"
         },
@@ -1660,8 +1660,8 @@
         },
         "properties": {
           "id": "308bdb39-8dc9-4c74-adf5-b40d942c969a",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Iluka Bay"
         },
@@ -1932,8 +1932,8 @@
         },
         "properties": {
           "id": "a4e51f37-7089-4f6d-b78a-85f9b84fea87",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Little Bay Beach"
         },
@@ -2000,8 +2000,8 @@
         },
         "properties": {
           "id": "389cff34-bb94-4610-b755-f50333ed04f0",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Maclean Jetty"
         },
@@ -2102,8 +2102,8 @@
         },
         "properties": {
           "id": "94c5d756-1093-48db-8dbc-70fbb523b16a",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Malabar Beach"
         },
@@ -3309,8 +3309,8 @@
         },
         "properties": {
           "id": "58ceea10-0ebb-4494-bb0e-cf134ba33b5d",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "South Maroubra Beach"
         },
