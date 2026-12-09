@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:46:32Z",
+ "updated": "2026-12-09T02:53:34Z",
  "classes": [
   {
    "cid": "37815",
@@ -9,6 +9,15 @@
    "location": "杭州, Zhejiang, China",
    "instructor": "Jinhui Xiong",
    "instructor_id": "72355"
+  },
+  {
+   "cid": "37993",
+   "course": "Gas Blender",
+   "date": "December 9, 2026",
+   "iso": "2026-12-09",
+   "location": "Sydney, New South Wales, Australia",
+   "instructor": "Duncan Paterson",
+   "instructor_id": "18320"
   },
   {
    "cid": "37435",
@@ -27,6 +36,15 @@
    "location": "NanNing, Guangxi, China",
    "instructor": "Yanbin Wu",
    "instructor_id": "23172"
+  },
+  {
+   "cid": "37988",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "December 9, 2026",
+   "iso": "2026-12-09",
+   "location": "Quartu S. Elena, Cagliari, Italy",
+   "instructor": "Stefano Di Cosimo",
+   "instructor_id": "5680"
   },
   {
    "cid": "37985",
@@ -1118,6 +1136,15 @@
    "instructor_id": "24473"
   },
   {
+   "cid": "37995",
+   "course": "Technical Diver 2",
+   "date": "January 4, 2027",
+   "iso": "2027-01-04",
+   "location": "Dahab, Egypt",
+   "instructor": "Ricardo Constantino",
+   "instructor_id": "1591"
+  },
+  {
    "cid": "37974",
    "course": "Technical Diver 3",
    "date": "January 4, 2027",
@@ -1440,15 +1467,6 @@
    "location": "Dahab, Janub Sina', Egypt",
    "instructor": "Ahmed Hagi",
    "instructor_id": "69051"
-  },
-  {
-   "cid": "35655",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "January 16, 2027",
-   "iso": "2027-01-16",
-   "location": "Osezaki, Shizuoka, Japan",
-   "instructor": "Yousuke Ogiwara",
-   "instructor_id": "20059"
   },
   {
    "cid": "37819",
@@ -1892,6 +1910,15 @@
    "instructor_id": "69051"
   },
   {
+   "cid": "37991",
+   "course": "GUE Performance Diver",
+   "date": "January 29, 2027",
+   "iso": "2027-01-29",
+   "location": "Enschede, Netherlands",
+   "instructor": "Willem Takens",
+   "instructor_id": "19412"
+  },
+  {
    "cid": "25898",
    "course": "Cave Diver 1",
    "date": "January 30, 2027",
@@ -1946,7 +1973,7 @@
    "instructor_id": "146"
   },
   {
-   "cid": "30682",
+   "cid": "37996",
    "course": "Cave Diver 1",
    "date": "February 1, 2027",
    "iso": "2027-02-01",
@@ -2736,6 +2763,15 @@
    "location": "Puerto Aventuras , Quintana Roo, Mexico",
    "instructor": "Daniel Riordan",
    "instructor_id": "146"
+  },
+  {
+   "cid": "37990",
+   "course": "GUE Performance Diver",
+   "date": "March 1, 2027",
+   "iso": "2027-03-01",
+   "location": "Dahab, Egypt",
+   "instructor": "Willem Takens",
+   "instructor_id": "19412"
   },
   {
    "cid": "37551",
@@ -3818,6 +3854,15 @@
    "instructor_id": "68425"
   },
   {
+   "cid": "37994",
+   "course": "GUE Performance Diver",
+   "date": "April 23, 2027",
+   "iso": "2027-04-23",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Willem Takens",
+   "instructor_id": "19412"
+  },
+  {
    "cid": "36790",
    "course": "GUE Basic Fundamentals",
    "date": "April 24, 2027",
@@ -3881,6 +3926,15 @@
    "instructor_id": "68425"
   },
   {
+   "cid": "37989",
+   "course": "Upgrade to CCR Tech 1: JJ-CCR",
+   "date": "April 25, 2027",
+   "iso": "2027-04-25",
+   "location": "Finale Ligure, Savona, Italy",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
+  },
+  {
    "cid": "36565",
    "course": "Upgrade to GUE Technical Fundamentals",
    "date": "April 25, 2027",
@@ -3924,6 +3978,15 @@
    "location": "Hengchung, PingTung County, Taiwan",
    "instructor": "Liu Yen Chun",
    "instructor_id": "27215"
+  },
+  {
+   "cid": "35655",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "May 1, 2027",
+   "iso": "2027-05-01",
+   "location": "Osezaki, Shizuoka, Japan",
+   "instructor": "Yousuke Ogiwara",
+   "instructor_id": "20059"
   },
   {
    "cid": "37199",
@@ -4725,6 +4788,15 @@
    "location": "Stromberg, Rheinland-Pfalz , Germany",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
+  },
+  {
+   "cid": "37992",
+   "course": "GUE Performance Diver",
+   "date": "July 10, 2027",
+   "iso": "2027-07-10",
+   "location": "Hemmoor, Germany",
+   "instructor": "Willem Takens",
+   "instructor_id": "19412"
   },
   {
    "cid": "37558",
