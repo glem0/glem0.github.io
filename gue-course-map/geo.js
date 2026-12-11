@@ -325,6 +325,7 @@ window.GUE_GEO = {
 "slima, malta":[35.91276,14.50207],
 "soma bay, egypt":[26.83537,33.94206],
 "st julian's, malta":[35.91992,14.48771],
+"st, julian, malta":[35.91992,14.48771],
 "st. julian's, malta":[35.91992,14.48771],
 "st. julian, malta":[35.91992,14.48771],
 "st. julians, saint julian's, malta":[35.92199,14.49008],

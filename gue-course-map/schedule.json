@@ -1,159 +1,6 @@
 {
- "updated": "2026-12-09T02:53:34Z",
+ "updated": "2026-12-11T08:39:22Z",
  "classes": [
-  {
-   "cid": "37815",
-   "course": "Doubles Primer",
-   "date": "December 9, 2026",
-   "iso": "2026-12-09",
-   "location": "杭州, Zhejiang, China",
-   "instructor": "Jinhui Xiong",
-   "instructor_id": "72355"
-  },
-  {
-   "cid": "37993",
-   "course": "Gas Blender",
-   "date": "December 9, 2026",
-   "iso": "2026-12-09",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Duncan Paterson",
-   "instructor_id": "18320"
-  },
-  {
-   "cid": "37435",
-   "course": "Navigation Primer",
-   "date": "December 9, 2026",
-   "iso": "2026-12-09",
-   "location": "Dahab, Egypt",
-   "instructor": "Mahmoud Esmat",
-   "instructor_id": "65259"
-  },
-  {
-   "cid": "37762",
-   "course": "Technical Diver 1",
-   "date": "December 9, 2026",
-   "iso": "2026-12-09",
-   "location": "NanNing, Guangxi, China",
-   "instructor": "Yanbin Wu",
-   "instructor_id": "23172"
-  },
-  {
-   "cid": "37988",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "December 9, 2026",
-   "iso": "2026-12-09",
-   "location": "Quartu S. Elena, Cagliari, Italy",
-   "instructor": "Stefano Di Cosimo",
-   "instructor_id": "5680"
-  },
-  {
-   "cid": "37985",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 10, 2026",
-   "iso": "2026-12-10",
-   "location": "Bangkok, Bangkok , Thailand",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
-  {
-   "cid": "35708",
-   "course": "Cave Diver 1",
-   "date": "December 10, 2026",
-   "iso": "2026-12-10",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "36520",
-   "course": "Cave Diver 1",
-   "date": "December 10, 2026",
-   "iso": "2026-12-10",
-   "location": "Zero Gravity Dive Center - Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "37565",
-   "course": "DPV Diver 1",
-   "date": "December 10, 2026",
-   "iso": "2026-12-10",
-   "location": "LAPULAPU, Cebu, Philippines",
-   "instructor": "Lee Jong Moon",
-   "instructor_id": "20356"
-  },
-  {
-   "cid": "37782",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Anilao, Batangas, Philippines",
-   "instructor": "Miko Zulueta",
-   "instructor_id": "8228"
-  },
-  {
-   "cid": "37966",
-   "course": "CCR Technical Diver 1: Symbios",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Finale Ligure, Savona, Italy",
-   "instructor": "Graham Blackmore",
-   "instructor_id": "895"
-  },
-  {
-   "cid": "37945",
-   "course": "DPV Diver 1",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Hangzhou, Zhejiang, China",
-   "instructor": "Jinhui Xiong",
-   "instructor_id": "72355"
-  },
-  {
-   "cid": "37938",
-   "course": "DPV Diver 1",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "jeju, Cheju-do, Korea (South)",
-   "instructor": "Jin Ho Kim",
-   "instructor_id": "22468"
-  },
-  {
-   "cid": "37620",
-   "course": "Doubles Primer",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Xiaoliuqiu, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
-  },
-  {
-   "cid": "36684",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Foshan, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37659",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Santa Clara/Monterey, California, United States",
-   "instructor": "Alberto Nava",
-   "instructor_id": "2073"
-  },
-  {
-   "cid": "37436",
-   "course": "Rescue Primer",
-   "date": "December 11, 2026",
-   "iso": "2026-12-11",
-   "location": "Dahab, Egypt",
-   "instructor": "Mahmoud Esmat",
-   "instructor_id": "65259"
-  },
   {
    "cid": "36726",
    "course": "Drysuit Primer",
@@ -270,6 +117,15 @@
    "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "38002",
+   "course": "Drysuit Primer",
+   "date": "December 13, 2026",
+   "iso": "2026-12-13",
+   "location": "Shanghai, Shanghai, China",
+   "instructor": "Yanbin Wu",
+   "instructor_id": "23172"
   },
   {
    "cid": "37557",
@@ -974,6 +830,24 @@
    "instructor_id": "11724"
   },
   {
+   "cid": "38001",
+   "course": "GUE Performance Diver",
+   "date": "January 1, 2027",
+   "iso": "2027-01-01",
+   "location": "Shanghai, Shanghai, China",
+   "instructor": "Xiaodong Zhong",
+   "instructor_id": "23171"
+  },
+  {
+   "cid": "38006",
+   "course": "GUE Performance Diver",
+   "date": "January 1, 2027",
+   "iso": "2027-01-01",
+   "location": "Shanghai, Shanghai, China",
+   "instructor": "Xiaodong Zhong",
+   "instructor_id": "23171"
+  },
+  {
    "cid": "30926",
    "course": "Technical Diver 1",
    "date": "January 1, 2027",
@@ -1208,6 +1082,15 @@
    "instructor_id": "11724"
   },
   {
+   "cid": "35715",
+   "course": "Open Water Diver",
+   "date": "January 8, 2027",
+   "iso": "2027-01-08",
+   "location": "Dahab, Egypt",
+   "instructor": "Jennifer Thomson",
+   "instructor_id": "68474"
+  },
+  {
    "cid": "37753",
    "course": "Technical Diver 1",
    "date": "January 8, 2027",
@@ -1370,15 +1253,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "35715",
-   "course": "Open Water Diver",
-   "date": "January 11, 2027",
-   "iso": "2027-01-11",
-   "location": "Dahab, Egypt",
-   "instructor": "Jennifer Thomson",
-   "instructor_id": "68474"
-  },
-  {
    "cid": "37280",
    "course": "Technical Diver 1",
    "date": "January 11, 2027",
@@ -1395,6 +1269,15 @@
    "location": "Playa Del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "38008",
+   "course": "GUE Basic Fundamentals",
+   "date": "January 12, 2027",
+   "iso": "2027-01-12",
+   "location": "St, Julian, Malta",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
   },
   {
    "cid": "37769",
@@ -1872,6 +1755,15 @@
    "location": "Tulamben, Bali, Indonesia",
    "instructor": "Coral Chua",
    "instructor_id": "75313"
+  },
+  {
+   "cid": "37998",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 27, 2027",
+   "iso": "2027-01-27",
+   "location": "Gdańsk, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "37525",
@@ -2358,6 +2250,15 @@
    "location": "Dive Alaska, Anchorage, Alaska, United States",
    "instructor": "Ron Fancher",
    "instructor_id": "24907"
+  },
+  {
+   "cid": "38005",
+   "course": "GUE Basic Fundamentals",
+   "date": "February 14, 2027",
+   "iso": "2027-02-14",
+   "location": "Siegburg, Germany",
+   "instructor": "Sebastian Von Koss",
+   "instructor_id": "20802"
   },
   {
    "cid": "37907",
@@ -3062,6 +2963,24 @@
    "instructor_id": "26064"
   },
   {
+   "cid": "37997",
+   "course": "Cave Diver 1",
+   "date": "March 15, 2027",
+   "iso": "2027-03-15",
+   "location": "Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Daniel Riordan",
+   "instructor_id": "146"
+  },
+  {
+   "cid": "37999",
+   "course": "Cave Diver 1",
+   "date": "March 15, 2027",
+   "iso": "2027-03-15",
+   "location": "Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Daniel Riordan",
+   "instructor_id": "146"
+  },
+  {
    "cid": "37263",
    "course": "Cave Diver 1",
    "date": "March 15, 2027",
@@ -3114,6 +3033,15 @@
    "location": "Tioman, Malaysia",
    "instructor": "Gemma Thomas",
    "instructor_id": "11724"
+  },
+  {
+   "cid": "38000",
+   "course": "Cave Diver 1",
+   "date": "March 19, 2027",
+   "iso": "2027-03-19",
+   "location": "Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Kyungsoo Kim",
+   "instructor_id": "14654"
   },
   {
    "cid": "37902",
@@ -3593,6 +3521,15 @@
    "instructor_id": "14087"
   },
   {
+   "cid": "38011",
+   "course": "Cave Diver 2",
+   "date": "April 11, 2027",
+   "iso": "2027-04-11",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Fred Devos",
+   "instructor_id": "1026"
+  },
+  {
    "cid": "32419",
    "course": "Rescue Primer",
    "date": "April 11, 2027",
@@ -3690,6 +3627,24 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "37619",
+   "course": "GUE Technical Fundamentals",
+   "date": "April 14, 2027",
+   "iso": "2027-04-14",
+   "location": "Hengchung, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
+  },
+  {
+   "cid": "36182",
+   "course": "GUE Technical Fundamentals",
+   "date": "April 15, 2027",
+   "iso": "2027-04-15",
+   "location": "Larnaca, Cyprus",
+   "instructor": "Imad Farhat",
+   "instructor_id": "19268"
   },
   {
    "cid": "37195",
@@ -3969,15 +3924,6 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Dorota Czerny",
    "instructor_id": "2276"
-  },
-  {
-   "cid": "37619",
-   "course": "GUE Technical Fundamentals",
-   "date": "April 30, 2027",
-   "iso": "2027-04-30",
-   "location": "Hengchung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
   },
   {
    "cid": "35655",
@@ -4709,6 +4655,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "36183",
+   "course": "GUE Basic Fundamentals",
+   "date": "June 15, 2027",
+   "iso": "2027-06-15",
+   "location": "Montreal, Quebec, Canada",
+   "instructor": "Imad Farhat",
+   "instructor_id": "19268"
+  },
+  {
    "cid": "36826",
    "course": "DPV Diver 1",
    "date": "June 18, 2027",
@@ -4752,6 +4707,24 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "37620",
+   "course": "Doubles Primer",
+   "date": "June 26, 2027",
+   "iso": "2027-06-26",
+   "location": "Xiaoliuqiu, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
+  },
+  {
+   "cid": "38007",
+   "course": "GUE Technical Fundamentals",
+   "date": "July 2, 2027",
+   "iso": "2027-07-02",
+   "location": "Hengchun, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
   },
   {
    "cid": "33774",
@@ -4968,6 +4941,15 @@
    "location": "Salangen, Troms, Norway",
    "instructor": "Annika Persson",
    "instructor_id": "9662"
+  },
+  {
+   "cid": "38004",
+   "course": "GUE Technical Fundamentals",
+   "date": "September 10, 2027",
+   "iso": "2027-09-10",
+   "location": "Hengchun, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
   },
   {
    "cid": "37343",
@@ -5301,6 +5283,15 @@
    "location": "Puerto Aventuras , Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "38003",
+   "course": "GUE Technical Fundamentals",
+   "date": "December 24, 2027",
+   "iso": "2027-12-24",
+   "location": "Xiaoliuqiu, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
   },
   {
    "cid": "37042",

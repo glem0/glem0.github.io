@@ -3201,5 +3201,14 @@
   "approx": false,
   "verified": true,
   "alias_of": "xiaoliuqiu, pingtung county, taiwan"
+ },
+ "st, julian, malta": {
+  "lat": 35.9199225,
+  "lng": 14.4877119,
+  "display": "San Ġiljan, Reġjun Lvant, Malta",
+  "country": "mt",
+  "matched_query": "st, julian, malta",
+  "approx": false,
+  "verified": true
  }
 }
