@@ -606,8 +606,8 @@
         },
         "properties": {
           "id": "7de64da2-6534-4bd2-a01a-260b1d30e4b5",
-          "latestResult": "Bad",
-          "latestResultRating": 1,
+          "latestResult": "Poor",
+          "latestResultRating": 2,
           "pollutionForecast": "Forecast not available",
           "siteName": "Canton Beach"
         },
@@ -1847,8 +1847,8 @@
         },
         "properties": {
           "id": "68037838-94c8-47d7-8c24-646edd2c0c7e",
-          "latestResult": "Poor",
-          "latestResultRating": 2,
+          "latestResult": "Bad",
+          "latestResultRating": 1,
           "pollutionForecast": "Forecast not available",
           "siteName": "Lake Munmorah Baths"
         },
@@ -1968,7 +1968,7 @@
           "id": "93ec689a-b568-4cef-8c51-1eaafbbb51a5",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Long Reef Beach"
         },
         "type": "Feature"
@@ -3275,8 +3275,8 @@
         },
         "properties": {
           "id": "b0513e57-bc00-46c6-b560-20d9a2207c35",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "South Cronulla Beach"
         },
@@ -3428,8 +3428,8 @@
         },
         "properties": {
           "id": "7cd805f7-677a-4bd8-a4ab-c8f7698de781",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Poor",
+          "latestResultRating": 2,
           "pollutionForecast": "Forecast not available",
           "siteName": "Summerland Point Baths (Sandy Beach Reserve)"
         },
