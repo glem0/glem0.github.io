@@ -1,87 +1,6 @@
 {
- "updated": "2026-12-11T08:39:22Z",
+ "updated": "2026-12-12T08:56:16Z",
  "classes": [
-  {
-   "cid": "36726",
-   "course": "Drysuit Primer",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Cebu, Philippines",
-   "instructor": "Gemma Thomas",
-   "instructor_id": "11724"
-  },
-  {
-   "cid": "37014",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Cabo de Palos, Spain",
-   "instructor": "Ricardo Constantino",
-   "instructor_id": "1591"
-  },
-  {
-   "cid": "37357",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Offenburg, Germany",
-   "instructor": "Christian Schweiger",
-   "instructor_id": "68425"
-  },
-  {
-   "cid": "37979",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Shanghai, Shanghai, China",
-   "instructor": "Jin Biao",
-   "instructor_id": "19371"
-  },
-  {
-   "cid": "37870",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Shanghai, Shanghai, China",
-   "instructor": "Xiaodong Zhong",
-   "instructor_id": "23171"
-  },
-  {
-   "cid": "37106",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Sebastien Landat",
-   "instructor_id": "22757"
-  },
-  {
-   "cid": "37980",
-   "course": "GUE Performance Diver",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Victoria, British Columbia, Canada",
-   "instructor": "Jason Cook",
-   "instructor_id": "24473"
-  },
-  {
-   "cid": "37737",
-   "course": "Gas Blender",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "Münster, Nordrhein-Westfalen, Germany",
-   "instructor": "Daniel Schulte",
-   "instructor_id": "6754"
-  },
-  {
-   "cid": "37954",
-   "course": "Upgrade to CCR Tech 1: JJ-CCR",
-   "date": "December 12, 2026",
-   "iso": "2026-12-12",
-   "location": "서귀포시, Cheju-do, Korea (South)",
-   "instructor": "David Sinwoo Lee",
-   "instructor_id": "17681"
-  },
   {
    "cid": "36465",
    "course": "Cave Diver 1",
@@ -351,6 +270,24 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Christophe Le Maillot",
    "instructor_id": "304"
+  },
+  {
+   "cid": "38014",
+   "course": "Doubles Primer",
+   "date": "December 17, 2026",
+   "iso": "2026-12-17",
+   "location": "Castelfranco Veneto, Treviso, Italy",
+   "instructor": "Stefano Gualtieri",
+   "instructor_id": "14487"
+  },
+  {
+   "cid": "38013",
+   "course": "Drysuit Primer",
+   "date": "December 17, 2026",
+   "iso": "2026-12-17",
+   "location": "Castelfranco Veneto, Treviso, Italy",
+   "instructor": "Stefano Gualtieri",
+   "instructor_id": "14487"
   },
   {
    "cid": "35709",
@@ -848,15 +785,6 @@
    "instructor_id": "23171"
   },
   {
-   "cid": "30926",
-   "course": "Technical Diver 1",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Hemmoor, Niedersachsen, Germany",
-   "instructor": "Daniel Schulte",
-   "instructor_id": "6754"
-  },
-  {
    "cid": "37665",
    "course": "Upgrade to CCR Tech 1: JJ-CCR",
    "date": "January 1, 2027",
@@ -864,15 +792,6 @@
    "location": "Hangzhou, Zhejiang, China",
    "instructor": "Hui Jin",
    "instructor_id": "10441"
-  },
-  {
-   "cid": "35866",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Hemmoor, Niedersachsen, Germany",
-   "instructor": "Daniel Schulte",
-   "instructor_id": "6754"
   },
   {
    "cid": "35190",
@@ -1737,6 +1656,15 @@
    "location": "Bangkok, Bangkok , Thailand",
    "instructor": "Sanya Lohitnavy",
    "instructor_id": "3674"
+  },
+  {
+   "cid": "38015",
+   "course": "GUE Basic Fundamentals",
+   "date": "January 27, 2027",
+   "iso": "2027-01-27",
+   "location": "Gdańsk and sorroundings, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "37020",
@@ -2702,6 +2630,15 @@
    "instructor_id": "6754"
   },
   {
+   "cid": "35866",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "March 1, 2027",
+   "iso": "2027-03-01",
+   "location": "Hemmoor, Niedersachsen, Germany",
+   "instructor": "Daniel Schulte",
+   "instructor_id": "6754"
+  },
+  {
    "cid": "19322",
    "course": "Cave Diver 1",
    "date": "March 3, 2027",
@@ -3224,6 +3161,15 @@
    "instructor_id": "1444"
   },
   {
+   "cid": "38017",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "March 26, 2027",
+   "iso": "2027-03-26",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
+  },
+  {
    "cid": "37746",
    "course": "GUE Technical Fundamentals",
    "date": "March 27, 2027",
@@ -3359,6 +3305,15 @@
    "instructor_id": "68750"
   },
   {
+   "cid": "30926",
+   "course": "Technical Diver 1",
+   "date": "April 1, 2027",
+   "iso": "2027-04-01",
+   "location": "Hemmoor, Niedersachsen, Germany",
+   "instructor": "Daniel Schulte",
+   "instructor_id": "6754"
+  },
+  {
    "cid": "37833",
    "course": "CCR Fundamentals: JJ-CCR",
    "date": "April 2, 2027",
@@ -3393,6 +3348,15 @@
    "location": "foshan, Guangdong, China",
    "instructor": "Huang Weiqi",
    "instructor_id": "23052"
+  },
+  {
+   "cid": "38016",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "April 3, 2027",
+   "iso": "2027-04-03",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
   },
   {
    "cid": "36988",
@@ -4167,6 +4131,15 @@
    "location": "Krnica",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
+  },
+  {
+   "cid": "38018",
+   "course": "Cave Diver 1",
+   "date": "May 16, 2027",
+   "iso": "2027-05-16",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
   },
   {
    "cid": "37877",

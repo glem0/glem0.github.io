@@ -3210,5 +3210,23 @@
   "matched_query": "st, julian, malta",
   "approx": false,
   "verified": true
+ },
+ "castelfranco veneto, treviso, italy": {
+  "lat": 45.6604722,
+  "lng": 11.9293206,
+  "display": "Castelfranco Veneto, Fonte, Treviso, Veneto, 31033, Italia",
+  "country": "it",
+  "matched_query": "castelfranco veneto, treviso, italy",
+  "approx": false,
+  "verified": true
+ },
+ "gdańsk and sorroundings, poland": {
+  "lat": 52.215933,
+  "lng": 19.134422,
+  "display": "Polska",
+  "country": "pl",
+  "matched_query": "poland",
+  "approx": true,
+  "verified": true
  }
 }
