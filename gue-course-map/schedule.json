@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-13T07:03:08Z",
+ "updated": "2026-12-14T07:09:33Z",
  "classes": [
-  {
-   "cid": "36004",
-   "course": "CCR Cave",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "High Springs, Florida, United States",
-   "instructor": "Kirill A. Egorov",
-   "instructor_id": "1411"
-  },
-  {
-   "cid": "37362",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "Los Angeles, California, United States",
-   "instructor": "Steven Millington",
-   "instructor_id": "4255"
-  },
-  {
-   "cid": "37964",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "Hangzhou, Zhejiang, China",
-   "instructor": "Hui Jin",
-   "instructor_id": "10441"
-  },
-  {
-   "cid": "37088",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "LAPULAPU, Cebu, Philippines",
-   "instructor": "Lee Jong Moon",
-   "instructor_id": "20356"
-  },
-  {
-   "cid": "37635",
-   "course": "Cave Diver 1",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "Cabo de Palos, Spain",
-   "instructor": "Ricardo Constantino",
-   "instructor_id": "1591"
-  },
-  {
-   "cid": "36980",
-   "course": "DPV Cave",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "Puerto Aventuras , Quintana Roo, Mexico",
-   "instructor": "Daniel Riordan",
-   "instructor_id": "146"
-  },
-  {
-   "cid": "37332",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "High Springs , Florida, United States",
-   "instructor": "Stretch Aaron Altenhein",
-   "instructor_id": "10004"
-  },
-  {
-   "cid": "37983",
-   "course": "GUE Performance Diver",
-   "date": "December 14, 2026",
-   "iso": "2026-12-14",
-   "location": "pusan, Pusan-gwangyoksi, Korea (South)",
-   "instructor": "Kim Hyunmo",
-   "instructor_id": "26073"
-  },
   {
    "cid": "37686",
    "course": "BLS-D & Oxygen First Aid",
@@ -317,15 +245,6 @@
    "instructor_id": "23052"
   },
   {
-   "cid": "37358",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Offenburg, Germany",
-   "instructor": "Christian Schweiger",
-   "instructor_id": "68425"
-  },
-  {
    "cid": "37566",
    "course": "GUE Performance Diver",
    "date": "December 19, 2026",
@@ -345,6 +264,15 @@
   },
   {
    "cid": "38020",
+   "course": "GUE Performance Diver",
+   "date": "December 19, 2026",
+   "iso": "2026-12-19",
+   "location": "shanghai, Shanghai, China",
+   "instructor": "Jin Biao",
+   "instructor_id": "19371"
+  },
+  {
+   "cid": "38023",
    "course": "GUE Performance Diver",
    "date": "December 19, 2026",
    "iso": "2026-12-19",
@@ -684,6 +612,15 @@
    "location": "Siegburg, Nordrhein-Westfalen, Germany",
    "instructor": "Oliver Ober",
    "instructor_id": "68750"
+  },
+  {
+   "cid": "38028",
+   "course": "Drysuit Primer",
+   "date": "December 29, 2026",
+   "iso": "2026-12-29",
+   "location": "XR EXPLORERS, Kuwait",
+   "instructor": "Yehia Ahmed",
+   "instructor_id": "68430"
   },
   {
    "cid": "36742",
@@ -1541,6 +1478,15 @@
    "instructor_id": "20747"
   },
   {
+   "cid": "38027",
+   "course": "Doubles Primer",
+   "date": "January 25, 2027",
+   "iso": "2027-01-25",
+   "location": "Third Dimension Diving , Quintana Roo, Mexico",
+   "instructor": "Kelvin Davidson",
+   "instructor_id": "8306"
+  },
+  {
    "cid": "37687",
    "course": "Drysuit Primer",
    "date": "January 25, 2027",
@@ -1692,6 +1638,15 @@
    "location": "Radstock, Somerset, United Kingdom",
    "instructor": "Neil Powell",
    "instructor_id": "15389"
+  },
+  {
+   "cid": "38026",
+   "course": "Navigation Primer",
+   "date": "January 30, 2027",
+   "iso": "2027-01-30",
+   "location": "Sydney, New South Wales, Australia",
+   "instructor": "Sebastien Landat",
+   "instructor_id": "22757"
   },
   {
    "cid": "37863",
@@ -2268,6 +2223,15 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "38025",
+   "course": "GUE Performance Diver",
+   "date": "February 18, 2027",
+   "iso": "2027-02-18",
+   "location": "Mszczonów, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "35050",
@@ -3071,15 +3035,6 @@
    "instructor_id": "9662"
   },
   {
-   "cid": "37810",
-   "course": "Open Water Diver",
-   "date": "March 25, 2027",
-   "iso": "2027-03-25",
-   "location": "Puerto aventuras / Akumal, Quintana Roo, Mexico, Mexico",
-   "instructor": "Annika Persson",
-   "instructor_id": "9662"
-  },
-  {
    "cid": "37792",
    "course": "GUE Basic Fundamentals",
    "date": "March 26, 2027",
@@ -3683,6 +3638,15 @@
    "instructor_id": "20747"
   },
   {
+   "cid": "38021",
+   "course": "GUE Basic Fundamentals",
+   "date": "April 22, 2027",
+   "iso": "2027-04-22",
+   "location": "Honoratka, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
+  },
+  {
    "cid": "36564",
    "course": "GUE Basic Fundamentals",
    "date": "April 22, 2027",
@@ -3971,6 +3935,15 @@
    "instructor_id": "2021"
   },
   {
+   "cid": "37358",
+   "course": "GUE Performance Diver",
+   "date": "May 8, 2027",
+   "iso": "2027-05-08",
+   "location": "Offenburg, Germany",
+   "instructor": "Christian Schweiger",
+   "instructor_id": "68425"
+  },
+  {
    "cid": "37806",
    "course": "Scientific Diver",
    "date": "May 8, 2027",
@@ -4149,6 +4122,15 @@
    "location": "Puerto Galera , Mindoro Oriental, Philippines",
    "instructor": "Jimmy Choo",
    "instructor_id": "15307"
+  },
+  {
+   "cid": "37357",
+   "course": "GUE Performance Diver",
+   "date": "May 22, 2027",
+   "iso": "2027-05-22",
+   "location": "Offenburg, Germany",
+   "instructor": "Christian Schweiger",
+   "instructor_id": "68425"
   },
   {
    "cid": "37267",
@@ -4574,6 +4556,15 @@
    "instructor_id": "19268"
   },
   {
+   "cid": "33774",
+   "course": "Cave Diver 1",
+   "date": "June 16, 2027",
+   "iso": "2027-06-16",
+   "location": "Plura - Røyrvik, Nordland, Norway",
+   "instructor": "Annika Persson",
+   "instructor_id": "9662"
+  },
+  {
    "cid": "36826",
    "course": "DPV Diver 1",
    "date": "June 18, 2027",
@@ -4619,6 +4610,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "38024",
+   "course": "Master Diver",
+   "date": "June 23, 2027",
+   "iso": "2027-06-23",
+   "location": "Gdańsk and sorroundings, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
+  },
+  {
    "cid": "37620",
    "course": "Doubles Primer",
    "date": "June 26, 2027",
@@ -4635,15 +4635,6 @@
    "location": "Hengchun, PingTung County, Taiwan",
    "instructor": "Liu Yen Chun",
    "instructor_id": "27215"
-  },
-  {
-   "cid": "33774",
-   "course": "Cave Diver 1",
-   "date": "July 5, 2027",
-   "iso": "2027-07-05",
-   "location": "Plura - Røyrvik, Nordland, Norway",
-   "instructor": "Annika Persson",
-   "instructor_id": "9662"
   },
   {
    "cid": "30799",
@@ -4779,6 +4770,15 @@
    "location": "Alexandria Bay, New York, United States",
    "instructor": "Bob Sherwood",
    "instructor_id": "34"
+  },
+  {
+   "cid": "38022",
+   "course": "GUE Technical Fundamentals",
+   "date": "July 29, 2027",
+   "iso": "2027-07-29",
+   "location": "Błaskowizna, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "37963",

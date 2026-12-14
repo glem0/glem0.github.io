@@ -3228,5 +3228,23 @@
   "matched_query": "poland",
   "approx": true,
   "verified": true
+ },
+ "mszczonów, poland": {
+  "lat": 51.9739985,
+  "lng": 20.5127831,
+  "display": "Mszczonów, gmina Mszczonów, powiat żyrardowski, województwo mazowieckie, 96-320, Polska",
+  "country": "pl",
+  "matched_query": "mszczonów, poland",
+  "approx": false,
+  "verified": true
+ },
+ "third dimension diving , quintana roo, mexico": {
+  "lat": 19.6666671,
+  "lng": -88.5000001,
+  "display": "Quintana Roo, México",
+  "country": "mx",
+  "matched_query": "quintana roo, mexico",
+  "approx": true,
+  "verified": true
  }
 }
