@@ -1813,8 +1813,8 @@
         },
         "properties": {
           "id": "c7267bfb-46d0-4683-b768-48a41de27118",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Bad",
+          "latestResultRating": 1,
           "pollutionForecast": "Forecast not available",
           "siteName": "Lake Ainsworth West"
         },
