@@ -11,6 +11,9 @@
 // platform is frozen at 10_15_7 and only the major version moves, so bumping CHROME_MAJOR now and
 // then (chrome://version, or https://chromiumdash.appspot.com/releases) keeps it current. The
 // sec-ch-ua client hints are what Chrome sends alongside it and are kept consistent with it.
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+
 const CHROME_MAJOR = 153; // stable in September 2026
 export const USER_AGENT = `Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${CHROME_MAJOR}.0.0.0 Safari/537.36`;
 export const BROWSER_HEADERS = {
@@ -30,6 +33,11 @@ const DEFAULTS = {
   // fallback JSON ~3.3 MB; the curl path in scubadoctor.js has a comparable 64 MB maxBuffer.
   maxBodyBytes: 32 * 1024 * 1024,
 };
+const execFileP = promisify(execFile);
+
+// A host enters this set only after a Node 429 and a successful curl retry. Some storefront WAFs
+// rate-limit Undici's TLS/HTTP fingerprint while accepting the same browser headers over curl.
+const curlFallbackHosts = new Set();
 
 /** Per-host queue: at most N in flight and at least `minDelay` between request starts. */
 class HostLimiter {
@@ -112,6 +120,108 @@ async function readBody(res, url, limit, { truncate = false } = {}) {
   return new TextDecoder('utf-8').decode(Buffer.concat(chunks));
 }
 
+const accepted = (res, opts) => res.ok || (opts.allowStatus && opts.allowStatus.includes(res.status));
+
+function errorForResponse(res, url) {
+  const snippet = String(res.bodyText || '').slice(0, 200).replace(/\s+/g, ' ');
+  const err = new HttpError(res.status, url, snippet);
+  const retryable = res.status === 429 || res.status >= 500;
+  const retryAfter = Number(res.headers.get('retry-after'));
+  err.retryAfterMs = retryable && Number.isFinite(retryAfter) && retryAfter > 0 ? Math.min(retryAfter, 90) * 1000 : 0;
+  return { err, retryable };
+}
+
+function curlHeaderArgs(opts) {
+  const headers = {
+    ...BROWSER_HEADERS,
+    accept: opts.accept || 'application/json, text/html;q=0.9, */*;q=0.8',
+    ...(opts.headers || {}),
+  };
+  let userAgent = USER_AGENT;
+  const args = [];
+  for (const [name, value] of Object.entries(headers)) {
+    if (value === undefined || value === null) continue;
+    if (name.toLowerCase() === 'user-agent') {
+      userAgent = String(value);
+    } else {
+      args.push('-H', `${name}: ${value}`);
+    }
+  }
+  return ['-A', userAgent, ...args];
+}
+
+function parseCurlHeaders(stderr) {
+  let result = null;
+  for (const block of String(stderr || '').split(/\r?\n\r?\n/)) {
+    const lines = block.split(/\r?\n/);
+    const status = /^HTTP\/\S+\s+(\d{3})\b/i.exec(lines[0] || '');
+    if (!status) continue;
+    const headers = new Headers();
+    for (const line of lines.slice(1)) {
+      const colon = line.indexOf(':');
+      if (colon > 0) headers.append(line.slice(0, colon).trim(), line.slice(colon + 1).trim());
+    }
+    result = { status: Number(status[1]), headers };
+  }
+  return result;
+}
+
+async function curlResponse(url, opts) {
+  const timeoutSeconds = Math.max(0.001, opts.timeoutMs / 1000);
+  const args = [
+    '-sS', '--http1.1', '--location',
+    '--max-time', String(timeoutSeconds),
+    '--connect-timeout', String(Math.max(1, Math.min(10, timeoutSeconds))),
+    '-D', '/dev/stderr',
+    ...curlHeaderArgs(opts),
+    '-X', opts.method || 'GET',
+  ];
+  if (opts.body !== undefined && opts.body !== null) args.push('--data-binary', String(opts.body));
+  args.push(url);
+
+  try {
+    const { stdout, stderr } = await execFileP('curl', args, {
+      encoding: 'utf8',
+      maxBuffer: opts.maxBodyBytes,
+    });
+    const response = parseCurlHeaders(stderr);
+    if (!response) throw new Error(`curl returned no HTTP status for ${url}`);
+    return {
+      ...response,
+      ok: response.status >= 200 && response.status < 300,
+      bodyText: stdout.replace(/^\uFEFF/, ''),
+    };
+  } catch (err) {
+    if (err && err.code === 'ERR_CHILD_PROCESS_STDIO_MAXBUFFER') {
+      throw new BodyTooLargeError(url, opts.maxBodyBytes, opts.maxBodyBytes);
+    }
+    throw err;
+  }
+}
+
+async function fetchWithCurl(url, opts, limiter) {
+  let lastErr;
+  for (let attempt = 0; attempt <= opts.retries; attempt += 1) {
+    await limiter.acquire();
+    try {
+      const res = await curlResponse(url, opts);
+      if (accepted(res, opts)) return res;
+      const { err, retryable } = errorForResponse(res, url);
+      lastErr = err;
+      if (!retryable) throw err;
+    } catch (err) {
+      if (err instanceof BodyTooLargeError) throw err;
+      if (err && err.code === 'ENOENT') throw new Error(`curl fallback unavailable for ${url}: curl binary not found`);
+      if (err instanceof HttpError && !(err.status === 429 || err.status >= 500)) throw err;
+      lastErr = err;
+    } finally {
+      limiter.release();
+    }
+    if (attempt < opts.retries) await sleep(Math.max(lastErr?.retryAfterMs || 0, 1000 * 2 ** attempt) + Math.random() * 250);
+  }
+  throw lastErr;
+}
+
 /**
  * Fetch a URL and return the Response (already checked for 2xx unless opts.allowStatus) with its
  * body read into `res.bodyText` (capped at opts.maxBodyBytes, read within opts.timeoutMs).
@@ -120,8 +230,12 @@ async function readBody(res, url, limit, { truncate = false } = {}) {
 export async function fetchResponse(url, opts = {}) {
   const o = { ...DEFAULTS, ...opts };
   const limiter = limiterFor(url, o);
+  const host = new URL(url).host;
+  if (curlFallbackHosts.has(host)) return fetchWithCurl(url, o, limiter);
+
   let lastErr;
   for (let attempt = 0; attempt <= o.retries; attempt += 1) {
+    let nodeRateLimited = false;
     await limiter.acquire();
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), o.timeoutMs);
@@ -137,17 +251,15 @@ export async function fetchResponse(url, opts = {}) {
         redirect: 'follow',
         signal: controller.signal,
       });
-      if (res.ok || (o.allowStatus && o.allowStatus.includes(res.status))) {
+      if (accepted(res, o)) {
         res.bodyText = await readBody(res, url, o.maxBodyBytes);
         return res;
       }
-      const retryable = res.status === 429 || res.status >= 500;
-      const snippet = (await readBody(res, url, 4096, { truncate: true }).catch(() => '')).slice(0, 200).replace(/\s+/g, ' ');
-      lastErr = new HttpError(res.status, url, snippet);
-      if (!retryable) throw lastErr;
-      // Shopify/Cloudflare send Retry-After on 429/503; honour it (capped) instead of the default backoff.
-      const ra = Number(res.headers.get('retry-after'));
-      lastErr.retryAfterMs = Number.isFinite(ra) && ra > 0 ? Math.min(ra, 90) * 1000 : 0;
+      const snippet = await readBody(res, url, 4096, { truncate: true }).catch(() => '');
+      const { err, retryable } = errorForResponse({ status: res.status, headers: res.headers, bodyText: snippet }, url);
+      lastErr = err;
+      if (res.status === 429) nodeRateLimited = true;
+      else if (!retryable) throw err;
     } catch (err) {
       if (err instanceof BodyTooLargeError) throw err;
       if (err instanceof HttpError && !(err.status === 429 || err.status >= 500)) throw err;
@@ -155,6 +267,12 @@ export async function fetchResponse(url, opts = {}) {
     } finally {
       clearTimeout(timer);
       limiter.release();
+    }
+
+    if (nodeRateLimited) {
+      const response = await fetchWithCurl(url, o, limiter);
+      curlFallbackHosts.add(host);
+      return response;
     }
     if (attempt < o.retries) await sleep(Math.max(lastErr?.retryAfterMs || 0, 1000 * 2 ** attempt) + Math.random() * 250);
   }

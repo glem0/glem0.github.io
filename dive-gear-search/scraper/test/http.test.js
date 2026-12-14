@@ -65,6 +65,27 @@ test('http: fetchJson/fetchResponse read the body once, BOM stripped, headers st
   });
 });
 
+test('http: a Node 429 retries through curl without waiting for Retry-After', async () => {
+  let attempts = 0;
+  await withServer((req, res) => {
+    attempts += 1;
+    if (attempts === 1) {
+      res.writeHead(429, { 'retry-after': '60' });
+      res.end('Node fingerprint rate-limited');
+      return;
+    }
+    res.setHeader('x-transport', 'curl');
+    res.end('{"transport":"curl"}');
+  }, async (base, hits) => {
+    const started = Date.now();
+    const res = await fetchResponse(`${base}/curl-fallback`, { retries: 0, perHostMinDelayMs: 0 });
+    assert.ok(Date.now() - started < 5000, 'curl fallback must not wait for Retry-After');
+    assert.equal(hits.length, 2);
+    assert.equal(res.bodyText, '{"transport":"curl"}');
+    assert.equal(res.headers.get('x-transport'), 'curl');
+  });
+});
+
 test('http: the timeout covers the body, not just the headers', async () => {
   await withServer((req, res) => {
     res.writeHead(200, { 'content-type': 'text/plain' });
