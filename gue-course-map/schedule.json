@@ -1,51 +1,6 @@
 {
- "updated": "2026-12-14T07:09:33Z",
+ "updated": "2026-12-15T13:27:57Z",
  "classes": [
-  {
-   "cid": "37686",
-   "course": "BLS-D & Oxygen First Aid",
-   "date": "December 15, 2026",
-   "iso": "2026-12-15",
-   "location": "Hilden, Germany",
-   "instructor": "Sebastian Von Koss",
-   "instructor_id": "20802"
-  },
-  {
-   "cid": "37764",
-   "course": "Doubles Primer",
-   "date": "December 15, 2026",
-   "iso": "2026-12-15",
-   "location": "Singapore, Singapore",
-   "instructor": "Zicong Wang",
-   "instructor_id": "73430"
-  },
-  {
-   "cid": "37947",
-   "course": "Drysuit Primer",
-   "date": "December 15, 2026",
-   "iso": "2026-12-15",
-   "location": "Dahab , Janub Sina', Egypt",
-   "instructor": "Ahmed Hagi",
-   "instructor_id": "69051"
-  },
-  {
-   "cid": "36857",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 15, 2026",
-   "iso": "2026-12-15",
-   "location": "Cabo de Palos, Spain",
-   "instructor": "Ricardo Constantino",
-   "instructor_id": "1591"
-  },
-  {
-   "cid": "37987",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 15, 2026",
-   "iso": "2026-12-15",
-   "location": "Xiao Liuqiu, PingTung County, Taiwan",
-   "instructor": "Huang-Jung Jiang",
-   "instructor_id": "20564"
-  },
   {
    "cid": "37656",
    "course": "Doubles Primer",
@@ -162,6 +117,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "37548",
+   "course": "Scuba Diver",
+   "date": "December 17, 2026",
+   "iso": "2026-12-17",
+   "location": "Zero Gravity Dive Center - Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Laurent Dahan",
+   "instructor_id": "25023"
   },
   {
    "cid": "37552",
@@ -515,6 +479,15 @@
    "instructor_id": "20747"
   },
   {
+   "cid": "38029",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "December 27, 2026",
+   "iso": "2026-12-27",
+   "location": "yangyang-gun, Kangwon-do, Korea (South)",
+   "instructor": "Youngwoo Seo",
+   "instructor_id": "16137"
+  },
+  {
    "cid": "37741",
    "course": "GUE Basic Fundamentals",
    "date": "December 27, 2026",
@@ -614,6 +587,24 @@
    "instructor_id": "68750"
   },
   {
+   "cid": "38032",
+   "course": "Doubles Primer",
+   "date": "December 29, 2026",
+   "iso": "2026-12-29",
+   "location": "Gainesville Area, Florida, United States",
+   "instructor": "Edward Hayes",
+   "instructor_id": "3297"
+  },
+  {
+   "cid": "38033",
+   "course": "Drysuit Primer",
+   "date": "December 29, 2026",
+   "iso": "2026-12-29",
+   "location": "Gainesville area, Florida, United States",
+   "instructor": "Edward Hayes",
+   "instructor_id": "3297"
+  },
+  {
    "cid": "38028",
    "course": "Drysuit Primer",
    "date": "December 29, 2026",
@@ -668,6 +659,15 @@
    "instructor_id": "23171"
   },
   {
+   "cid": "38031",
+   "course": "Rescue Primer",
+   "date": "January 1, 2027",
+   "iso": "2027-01-01",
+   "location": "Foshan, Guangdong, China",
+   "instructor": "Huang Weiqi",
+   "instructor_id": "23052"
+  },
+  {
    "cid": "37665",
    "course": "Upgrade to CCR Tech 1: JJ-CCR",
    "date": "January 1, 2027",
@@ -702,6 +702,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Osama Gobara",
    "instructor_id": "1344"
+  },
+  {
+   "cid": "38034",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 2, 2027",
+   "iso": "2027-01-02",
+   "location": "Gainesville area, Florida, United States",
+   "instructor": "Edward Hayes",
+   "instructor_id": "3297"
   },
   {
    "cid": "37538",
@@ -963,6 +972,15 @@
    "location": "Radstock, Somerset, United Kingdom",
    "instructor": "Neil Powell",
    "instructor_id": "15389"
+  },
+  {
+   "cid": "38030",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "January 9, 2027",
+   "iso": "2027-01-09",
+   "location": "Sydney, New South Wales, Australia",
+   "instructor": "Sebastien Landat",
+   "instructor_id": "22757"
   },
   {
    "cid": "36633",
@@ -3503,6 +3521,15 @@
    "instructor_id": "19268"
   },
   {
+   "cid": "38035",
+   "course": "Deep Primer",
+   "date": "April 16, 2027",
+   "iso": "2027-04-16",
+   "location": "Jastarnia, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
+  },
+  {
    "cid": "37195",
    "course": "Drysuit Primer",
    "date": "April 16, 2027",
@@ -4038,7 +4065,7 @@
    "course": "CCR Technical Diver 2",
    "date": "May 16, 2027",
    "iso": "2027-05-16",
-   "location": "Krnica",
+   "location": "Krnica,",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
   },

@@ -3246,5 +3246,23 @@
   "matched_query": "quintana roo, mexico",
   "approx": true,
   "verified": true
+ },
+ "gainesville area, florida, united states": {
+  "lat": 29.6369496,
+  "lng": -82.3783777,
+  "display": "Aloft Gainesville University Area, Southwest 37th Street, Gainesville, Alachua County, Florida, 32607, United States",
+  "country": "us",
+  "matched_query": "gainesville area, florida, united states",
+  "approx": false,
+  "verified": true
+ },
+ "jastarnia, poland": {
+  "lat": 54.702764,
+  "lng": 18.6712892,
+  "display": "Jastarnia, gmina Jastarnia, powiat pucki, województwo pomorskie, 84-140, Polska",
+  "country": "pl",
+  "matched_query": "jastarnia, poland",
+  "approx": false,
+  "verified": true
  }
 }
