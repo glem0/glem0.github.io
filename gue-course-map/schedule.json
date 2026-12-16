@@ -1,51 +1,6 @@
 {
- "updated": "2026-12-15T13:27:57Z",
+ "updated": "2026-12-16T08:08:34Z",
  "classes": [
-  {
-   "cid": "37656",
-   "course": "Doubles Primer",
-   "date": "December 16, 2026",
-   "iso": "2026-12-16",
-   "location": "Singapore, Central Singapore, Singapore",
-   "instructor": "Coral Chua",
-   "instructor_id": "75313"
-  },
-  {
-   "cid": "36816",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 16, 2026",
-   "iso": "2026-12-16",
-   "location": "Bangkok, Bangkok , Thailand",
-   "instructor": "Sanya Lohitnavy",
-   "instructor_id": "3674"
-  },
-  {
-   "cid": "36827",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 16, 2026",
-   "iso": "2026-12-16",
-   "location": "Bangkok, Bangkok , Thailand",
-   "instructor": "Sanya Lohitnavy",
-   "instructor_id": "3674"
-  },
-  {
-   "cid": "37876",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 16, 2026",
-   "iso": "2026-12-16",
-   "location": "BOHOL, Bohol, Philippines",
-   "instructor": "Kim Hyunmo",
-   "instructor_id": "26073"
-  },
-  {
-   "cid": "37818",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 16, 2026",
-   "iso": "2026-12-16",
-   "location": "Incheon / Yangyang , Korea (South)",
-   "instructor": "Kyungsoo Kim",
-   "instructor_id": "14654"
-  },
   {
    "cid": "37826",
    "course": "CCR Fundamentals: Symbios",
@@ -243,6 +198,15 @@
    "location": "shanghai, Shanghai, China",
    "instructor": "Jin Biao",
    "instructor_id": "19371"
+  },
+  {
+   "cid": "38039",
+   "course": "GUE Technical Fundamentals",
+   "date": "December 19, 2026",
+   "iso": "2026-12-19",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
   },
   {
    "cid": "37812",
@@ -936,6 +900,15 @@
    "location": "foshan, Guangdong, China",
    "instructor": "Huang Weiqi",
    "instructor_id": "23052"
+  },
+  {
+   "cid": "38040",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "January 9, 2027",
+   "iso": "2027-01-09",
+   "location": "Hemmoor, Niedersachsen, Germany",
+   "instructor": "Derk Remmers",
+   "instructor_id": "2366"
   },
   {
    "cid": "37672",
@@ -1728,6 +1701,15 @@
    "location": "High Springs, Florida, United States",
    "instructor": "Stretch Aaron Altenhein",
    "instructor_id": "10004"
+  },
+  {
+   "cid": "38038",
+   "course": "GUE Basic Fundamentals",
+   "date": "February 1, 2027",
+   "iso": "2027-02-01",
+   "location": "Yekaterinburg , Sverdlovskaya (Yekaterinburg), Russia",
+   "instructor": "Sergey Porkhachev",
+   "instructor_id": "3666"
   },
   {
    "cid": "36612",
@@ -2880,6 +2862,15 @@
    "location": "Soma Bay, Egypt",
    "instructor": "Sebastian Von Koss",
    "instructor_id": "20802"
+  },
+  {
+   "cid": "38041",
+   "course": "Cave Diver 1",
+   "date": "March 18, 2027",
+   "iso": "2027-03-18",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
   },
   {
    "cid": "37793",
@@ -4070,15 +4061,6 @@
    "instructor_id": "2458"
   },
   {
-   "cid": "38018",
-   "course": "Cave Diver 1",
-   "date": "May 16, 2027",
-   "iso": "2027-05-16",
-   "location": "Cala Gonone, Nuoro, Italy",
-   "instructor": "Jon Kieren",
-   "instructor_id": "13618"
-  },
-  {
    "cid": "37877",
    "course": "Cave Diver 1",
    "date": "May 16, 2027",
@@ -4340,6 +4322,15 @@
    "instructor_id": "895"
   },
   {
+   "cid": "38018",
+   "course": "Cave Diver 1",
+   "date": "May 30, 2027",
+   "iso": "2027-05-30",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
+  },
+  {
    "cid": "33618",
    "course": "Cave Diver 1",
    "date": "May 30, 2027",
@@ -4356,6 +4347,15 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "38037",
+   "course": "Doubles Primer",
+   "date": "May 30, 2027",
+   "iso": "2027-05-30",
+   "location": "Yekaterinburg , Russia",
+   "instructor": "Sergey Porkhachev",
+   "instructor_id": "3666"
   },
   {
    "cid": "37781",
