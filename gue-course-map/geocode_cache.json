@@ -3264,5 +3264,14 @@
   "matched_query": "jastarnia, poland",
   "approx": false,
   "verified": true
+ },
+ "praslin, seychelles": {
+  "lat": -4.3250708,
+  "lng": 55.7356082,
+  "display": "Praslin, Sesel",
+  "country": "sc",
+  "matched_query": "praslin, seychelles",
+  "approx": false,
+  "verified": false
  }
 }

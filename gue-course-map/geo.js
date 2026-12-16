@@ -255,6 +255,7 @@ window.GUE_GEO = {
 "port vendres , pyrénées-orientales, france":[42.52041,3.10562],
 "portland, connecticut, united states":[41.57291,-72.64069],
 "porto valtravaglia, varese, italy":[45.96137,8.68181],
+"praslin, seychelles":[-4.32507,55.73561],
 "protaras, famagusta, cyprus":[35.01495,34.05313],
 "puerto aventuras , mexico":[20.50667,-87.23006],
 "puerto aventuras , quintana roo, mexico":[20.50667,-87.23006],

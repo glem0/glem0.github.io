@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:08:34Z",
+ "updated": "2026-12-16T23:32:18Z",
  "classes": [
   {
    "cid": "37826",
@@ -3656,6 +3656,15 @@
    "instructor_id": "20747"
   },
   {
+   "cid": "36912",
+   "course": "Scientific Diver",
+   "date": "April 21, 2027",
+   "iso": "2027-04-21",
+   "location": "Rügen, Mecklenburg-Vorpommern, Germany",
+   "instructor": "Henning May",
+   "instructor_id": "10673"
+  },
+  {
    "cid": "38021",
    "course": "GUE Basic Fundamentals",
    "date": "April 22, 2027",
@@ -4034,15 +4043,6 @@
    "instructor_id": "2458"
   },
   {
-   "cid": "36912",
-   "course": "Scientific Diver",
-   "date": "May 10, 2027",
-   "iso": "2027-05-10",
-   "location": "Rügen, Mecklenburg-Vorpommern, Germany",
-   "instructor": "Henning May",
-   "instructor_id": "10673"
-  },
-  {
    "cid": "37886",
    "course": "GUE Basic Fundamentals",
    "date": "May 13, 2027",
@@ -4050,6 +4050,15 @@
    "location": "Playa DC - Elite Divers International, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "38018",
+   "course": "Cave Diver 1",
+   "date": "May 15, 2027",
+   "iso": "2027-05-15",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
   },
   {
    "cid": "37718",
@@ -4322,15 +4331,6 @@
    "instructor_id": "895"
   },
   {
-   "cid": "38018",
-   "course": "Cave Diver 1",
-   "date": "May 30, 2027",
-   "iso": "2027-05-30",
-   "location": "Cala Gonone, Nuoro, Italy",
-   "instructor": "Jon Kieren",
-   "instructor_id": "13618"
-  },
-  {
    "cid": "33618",
    "course": "Cave Diver 1",
    "date": "May 30, 2027",
@@ -4545,6 +4545,24 @@
    "location": "Lysekil, Sweden",
    "instructor": "Per Normark",
    "instructor_id": "19962"
+  },
+  {
+   "cid": "38043",
+   "course": "Cave Diver 2",
+   "date": "June 13, 2027",
+   "iso": "2027-06-13",
+   "location": "High springs , Florida, United States",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
+  },
+  {
+   "cid": "38044",
+   "course": "Cave Diver 2",
+   "date": "June 13, 2027",
+   "iso": "2027-06-13",
+   "location": "High springs , Florida, United States",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
   },
   {
    "cid": "37857",
@@ -4871,6 +4889,15 @@
    "instructor_id": "2458"
   },
   {
+   "cid": "36020",
+   "course": "Technical Diver 1",
+   "date": "August 28, 2027",
+   "iso": "2027-08-28",
+   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
+   "instructor": "Ivo Chiarino",
+   "instructor_id": "21332"
+  },
+  {
    "cid": "33773",
    "course": "Cave Diver 1",
    "date": "September 7, 2027",
@@ -4952,6 +4979,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "38042",
+   "course": "Master Diver",
+   "date": "September 20, 2027",
+   "iso": "2027-09-20",
+   "location": "Praslin, Seychelles",
+   "instructor": "Sebastian Von Koss",
+   "instructor_id": "20802"
+  },
+  {
    "cid": "37056",
    "course": "Cave Diver 1",
    "date": "September 24, 2027",
@@ -5004,15 +5040,6 @@
    "location": "Hemmoor, Germany",
    "instructor": "Sebastian Von Koss",
    "instructor_id": "20802"
-  },
-  {
-   "cid": "36020",
-   "course": "Technical Diver 1",
-   "date": "October 4, 2027",
-   "iso": "2027-10-04",
-   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
-   "instructor": "Ivo Chiarino",
-   "instructor_id": "21332"
   },
   {
    "cid": "37142",
