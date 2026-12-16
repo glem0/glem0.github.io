@@ -79,8 +79,8 @@
         },
         "properties": {
           "id": "dba60ca2-9e3e-49f7-8cb7-087e734ad7b9",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Avoca Lagoon (Bulbararing)"
         },
@@ -300,8 +300,8 @@
         },
         "properties": {
           "id": "7f2de7a4-bbe9-4a13-8285-ffcc81fb9f10",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Blue Lagoon"
         },
@@ -317,8 +317,8 @@
         },
         "properties": {
           "id": "8990825d-b48c-443f-9047-862a0b986621",
-          "latestResult": "Bad",
-          "latestResultRating": 1,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Boat Harbour"
         },
@@ -419,8 +419,8 @@
         },
         "properties": {
           "id": "e34aa8b8-142f-438d-ab18-bedce361e324",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Bronte Beach"
         },
@@ -946,8 +946,8 @@
         },
         "properties": {
           "id": "ca53919d-8e26-40b0-b8cc-edf80ec303d9",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Coogee Beach"
         },
@@ -997,8 +997,8 @@
         },
         "properties": {
           "id": "58d3c068-a0d3-484a-b054-f3f851beace9",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Corcoran Park"
         },
@@ -1660,8 +1660,8 @@
         },
         "properties": {
           "id": "308bdb39-8dc9-4c74-adf5-b40d942c969a",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Iluka Bay"
         },
@@ -1932,8 +1932,8 @@
         },
         "properties": {
           "id": "a4e51f37-7089-4f6d-b78a-85f9b84fea87",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Little Bay Beach"
         },
@@ -2102,8 +2102,8 @@
         },
         "properties": {
           "id": "94c5d756-1093-48db-8dbc-70fbb523b16a",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Malabar Beach"
         },
@@ -2782,8 +2782,8 @@
         },
         "properties": {
           "id": "de685d55-5c08-40ac-a158-e0e329ed4417",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Pearl Beach Rockpool"
         },
@@ -2867,8 +2867,8 @@
         },
         "properties": {
           "id": "3e1851af-79c4-4e81-ab9e-3a60f662f331",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Forecast not available",
           "siteName": "Prince Street Wharf"
         },
@@ -3275,8 +3275,8 @@
         },
         "properties": {
           "id": "b0513e57-bc00-46c6-b560-20d9a2207c35",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "South Cronulla Beach"
         },
@@ -3547,8 +3547,8 @@
         },
         "properties": {
           "id": "c8fc3c50-4d0f-48c8-939a-ee100892dee8",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Terrigal Beach"
         },
@@ -3564,8 +3564,8 @@
         },
         "properties": {
           "id": "840a7220-029b-4ba8-8718-8bde9f8f0a24",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Forecast not available",
           "siteName": "Terrigal Lagoon"
         },
