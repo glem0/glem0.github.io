@@ -1,6 +1,6 @@
 window.__DIVE_DATA__ =
 {
- "generated_at": "2026-12-16T00:24:42+11:00",
+ "generated_at": "2026-12-16T19:09:46+11:00",
  "timezone": "Australia/Sydney",
  "window": {
   "start": "2026-12-01",
@@ -30,7 +30,7 @@ window.__DIVE_DATA__ =
    "short": "Dive Bondi",
    "url": "https://www.divebondi.com.au/dive-calendar",
    "status": "ok",
-   "event_count": 252
+   "event_count": 251
   },
   {
    "id": "divesydney",
@@ -38,7 +38,7 @@ window.__DIVE_DATA__ =
    "short": "DC Manly",
    "url": "https://divesydney.com.au/dive-calendar/",
    "status": "ok",
-   "event_count": 764
+   "event_count": 747
   },
   {
    "id": "prodive",
@@ -54,37 +54,10 @@ window.__DIVE_DATA__ =
    "short": "Charters",
    "url": "https://www.sydneydivecharters.com.au/bookings/",
    "status": "ok",
-   "event_count": 175
+   "event_count": 168
   }
  ],
  "events": [
-  {
-   "id": "divecharters-b353d0e7eb21",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-01",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-01#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
-  {
-   "id": "divecharters-60fa060e41c8",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-02",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-02#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
-  {
-   "id": "divecharters-c120d122c82e",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-03",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-03#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
   {
    "id": "divecharters-740ec42a06e5",
    "source": "divecharters",
@@ -130,15 +103,6 @@ window.__DIVE_DATA__ =
    "all_day": false,
    "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-05#19@book@",
    "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
-  },
-  {
-   "id": "divecharters-b897e863a4ac",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-07",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-07#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
   },
   {
    "id": "frogdive-f7167a1000c2",
@@ -208,65 +172,6 @@ window.__DIVE_DATA__ =
    "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate.Divers will less than 10 dives please give us a call (0417417295) to…"
   },
   {
-   "id": "divecharters-460a7ffe105d",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-14",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-14#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
-  {
-   "id": "divecharters-e504b41674f9",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-15",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-15#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
-  {
-   "id": "divecharters-e2d691b0a434",
-   "source": "divecharters",
-   "title": "DSD - Discover Scuba Dive - Hire Gear Included",
-   "start": "2026-12-16",
-   "all_day": true,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-16#326@book@",
-   "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
-  },
-  {
-   "id": "divebondi-57e06a948652",
-   "source": "divebondi",
-   "title": "Guided Shore Dive (sold out)",
-   "start": "2026-12-16T09:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-16&preferredTime=9%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divesydney-a23b18b8e691",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive (sold out)",
-   "start": "2026-12-16T09:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-16&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-3a25befa7d97",
-   "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI (sold out)",
-   "start": "2026-12-16T14:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-16&preferredTime=2%3A00+PM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-54c06f739159",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2026-12-16T14:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-16&preferredTime=2%3A30+PM&catalogId=494484"
-  },
-  {
    "id": "divecharters-5283ed09da7e",
    "source": "divecharters",
    "title": "DSD - Discover Scuba Dive - Hire Gear Included",
@@ -307,14 +212,6 @@ window.__DIVE_DATA__ =
    "start": "2026-12-17T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-17&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divebondi-feeb2503b38c",
-   "source": "divebondi",
-   "title": "PADI Discover Scuba Diving Experience (sold out)",
-   "start": "2026-12-17T09:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433267&preferredDate=2026-12-17&preferredTime=9%3A30+AM&catalogId=597076"
   },
   {
    "id": "divesydney-f53ec4ce3fa6",
@@ -641,9 +538,9 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-22&preferredTime=6%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-f3627fde4b99",
+   "id": "divebondi-b44bd901b06c",
    "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
+   "title": "PADI Open Water Diver Course (sold out)",
    "start": "2026-12-22T09:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2026-12-22&preferredTime=9%3A00+AM&catalogId=597076"
@@ -681,12 +578,20 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=439435&preferredDate=2026-12-22&preferredTime=10%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-6793450c9651",
+   "id": "divesydney-ebf7184109b8",
    "source": "divesydney",
-   "title": "Double Guided Shore Dive",
+   "title": "Double Guided Shore Dive (sold out)",
    "start": "2026-12-22T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-22&preferredTime=10%3A00+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-7e5c7f068c97",
+   "source": "divesydney",
+   "title": "Discover Scuba Diving - PADI",
+   "start": "2026-12-22T10:30+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-22&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divebondi-9636d0f204e1",
@@ -753,9 +658,17 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-23&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e71ff4f0bad9",
+   "id": "divesydney-0820a5470c11",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
+   "start": "2026-12-23T10:30+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-23&preferredTime=10%3A30+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-6be4b5433215",
+   "source": "divesydney",
+   "title": "Discover Scuba Diving - PADI (sold out)",
    "start": "2026-12-23T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-23&preferredTime=2%3A00+PM&catalogId=494484"
@@ -918,9 +831,9 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-27&preferredTime=8%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-e753e4fb1cc6",
+   "id": "divesydney-10838caed10c",
    "source": "divesydney",
-   "title": "Scuba Refresher",
+   "title": "Scuba Refresher (sold out)",
    "start": "2026-12-27T08:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-27&preferredTime=8%3A30+AM&catalogId=494484"
@@ -966,9 +879,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-27&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-f068e37ddc89",
+   "id": "divesydney-f6135a7a3e11",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-27T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-27&preferredTime=2%3A30+PM&catalogId=494484"
@@ -1014,6 +927,22 @@ window.__DIVE_DATA__ =
    "start": "2026-12-28T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-28&preferredTime=10%3A00+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-6fb12b357569",
+   "source": "divesydney",
+   "title": "Double Guided Shore Dive",
+   "start": "2026-12-28T10:00+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-28&preferredTime=10%3A00+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-665b892e0093",
+   "source": "divesydney",
+   "title": "Discover Scuba Diving - PADI",
+   "start": "2026-12-28T10:00+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-28&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
    "id": "divesydney-88959d66b2e9",
@@ -1092,9 +1021,17 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=439435&preferredDate=2026-12-29&preferredTime=9%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-1d596aebc5eb",
+   "id": "divesydney-d7971c066dbb",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Double Guided Shore Dive",
+   "start": "2026-12-29T10:00+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-29&preferredTime=10%3A00+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-a7bad9b89117",
+   "source": "divesydney",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-29T10:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-29&preferredTime=10%3A30+AM&catalogId=494484"
@@ -1108,9 +1045,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-29&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-8cc3ddc7a075",
+   "id": "divesydney-b4f011b14cd6",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-29T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-29&preferredTime=2%3A30+PM&catalogId=494484"
@@ -1231,14 +1168,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-31&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-15f64c24aa5e",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2026-12-31T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-31&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-3e26fc5aac51",
    "source": "divesydney",
    "title": "Snorkel Safari (sold out)",
@@ -1294,20 +1223,20 @@ window.__DIVE_DATA__ =
    "description": "Clifton Gardens\nDive Level Green – beginner diver friendly\nAverage Depth 8m ..."
   },
   {
-   "id": "divebondi-30a03674902c",
-   "source": "divebondi",
-   "title": "Guided Shore Dive",
-   "start": "2027-01-02T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-02&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divebondi-f1666cd4a0f2",
    "source": "divebondi",
    "title": "PADI Open Water Diver Course",
    "start": "2027-01-02T08:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-02&preferredTime=8%3A00+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-30a03674902c",
+   "source": "divebondi",
+   "title": "Guided Shore Dive",
+   "start": "2027-01-02T08:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-02&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divecharters-08698ed8e560",
@@ -1440,9 +1369,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-03&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-f0475c3c4ff5",
+   "id": "divesydney-f40ee5bef3df",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2027-01-03T10:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-03&preferredTime=10%3A30+AM&catalogId=494484"
@@ -1595,20 +1524,20 @@ window.__DIVE_DATA__ =
    "description": "A$350.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
   },
   {
-   "id": "divebondi-328205b34c81",
-   "source": "divebondi",
-   "title": "Refresher Course",
-   "start": "2027-01-06T09:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2027-01-06&preferredTime=9%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divebondi-a7e0bc807990",
    "source": "divebondi",
    "title": "Guided Shore Dive",
    "start": "2027-01-06T09:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-06&preferredTime=9%3A00+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-328205b34c81",
+   "source": "divebondi",
+   "title": "Refresher Course",
+   "start": "2027-01-06T09:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2027-01-06&preferredTime=9%3A00+AM&catalogId=597076"
   },
   {
    "id": "divesydney-4b95689b5a73",
@@ -1810,20 +1739,20 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2027-01-09&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-29427115116a",
-   "source": "divebondi",
-   "title": "Guided Shore Dive",
-   "start": "2027-01-09T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-09&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divebondi-fbdc51a47618",
    "source": "divebondi",
    "title": "Refresher Course",
    "start": "2027-01-09T08:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2027-01-09&preferredTime=8%3A00+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-29427115116a",
+   "source": "divebondi",
+   "title": "Guided Shore Dive",
+   "start": "2027-01-09T08:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-09&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divecharters-a2deea7f0507",
@@ -1958,12 +1887,20 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-01-10&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-841edfe20699",
+   "id": "divesydney-d56febe3b383",
    "source": "divesydney",
-   "title": "Snorkelling Introduction",
+   "title": "Snorkelling Introduction (sold out)",
    "start": "2027-01-10T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=471705&preferredDate=2027-01-10&preferredTime=2%3A30+PM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-8b61289ba44d",
+   "source": "divesydney",
+   "title": "Snorkel Safari",
+   "start": "2027-01-10T14:30+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-10&preferredTime=2%3A30+PM&catalogId=494484"
   },
   {
    "id": "divecharters-66fb2f106f5a",
@@ -1997,14 +1934,6 @@ window.__DIVE_DATA__ =
    "start": "2027-01-11T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-11&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-6591503aad7b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-11T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-11&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-d1e1a3cf7639",
@@ -2072,22 +2001,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-12&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-fc2889fac756",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-12T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-12&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-85d084c04fc9",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-12T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-12&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-51b3cc48a4a0",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -2145,22 +2058,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-13&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e0d50b4bed30",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-13T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-13&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-7b1754afbeb1",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-13T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-13&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-5de8f4136548",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI (sold out)",
@@ -2213,36 +2110,12 @@ window.__DIVE_DATA__ =
    "description": "A$299.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
   },
   {
-   "id": "divesydney-4c344715d8b8",
-   "source": "divesydney",
-   "title": "Scuba Refresher",
-   "start": "2027-01-14T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-14&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-3345dde0ee34",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
    "start": "2027-01-14T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-14&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-7df6edc4a614",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-14T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-14&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-811838d4a9c7",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-14T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-14&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4275c982c110",
@@ -2387,14 +2260,6 @@ window.__DIVE_DATA__ =
    "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
   },
   {
-   "id": "divesydney-59be3371c848",
-   "source": "divesydney",
-   "title": "Scuba Refresher",
-   "start": "2027-01-16T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-16&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-96a40621c242",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
@@ -2409,14 +2274,6 @@ window.__DIVE_DATA__ =
    "start": "2027-01-16T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-16&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-b74f522e570b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-16T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-16&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-1e3ddb69b79b",
@@ -2484,22 +2341,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-17&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-3bad56040f26",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-17T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-17&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-36140affbbfa",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-17T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-17&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-473c068162bc",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI (sold out)",
@@ -2547,14 +2388,6 @@ window.__DIVE_DATA__ =
    "start": "2027-01-18T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-18&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-fa0d0e250d70",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-18T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-18&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-f1ac8de04dda",
@@ -2622,9 +2455,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-19&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-df8044c55f5c",
+   "id": "divesydney-dd7a254b39ef",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2027-01-19T10:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-19&preferredTime=10%3A30+AM&catalogId=494484"
@@ -2695,14 +2528,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-20&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-d05cafe3af2e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-20T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-20&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-9edb972fc509",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -2745,14 +2570,6 @@ window.__DIVE_DATA__ =
    "description": "A$299.00 · This DSD includes full hire gear and your instructor & will conducted at Sydney's Cabbage Tree Aquatic Reserve at Shelly Beach, Manly. You will have to complete a dive medical and wavier prior to attending the days diving, if you are required to attend a doctor after completing the dive medical another day will be organised for your…"
   },
   {
-   "id": "divesydney-18d7e4648895",
-   "source": "divesydney",
-   "title": "Scuba Refresher",
-   "start": "2027-01-21T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-21&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-cf1df38a4e68",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
@@ -2761,36 +2578,12 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-21&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-5b117caa46af",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-21T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-21&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-ebc7bde54845",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-21T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-21&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-945d3cfaae71",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
    "start": "2027-01-21T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-01-21&preferredTime=2%3A00+PM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-950d0e64ad63",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-21T14:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-21&preferredTime=2%3A30+PM&catalogId=494484"
   },
   {
    "id": "divesydney-cdc9f01a3f39",
@@ -2851,22 +2644,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-22&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-7ccd79ad8431",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-22T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-22&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-57f0abb13065",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-22T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-22&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divebondi-01c6dc24f493",
    "source": "divebondi",
    "title": "South West Rocks Weekend",
@@ -2899,14 +2676,6 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2027-01-23&preferredTime=6%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-9ff0687820e5",
-   "source": "divebondi",
-   "title": "PADI Advanced Open Water Course",
-   "start": "2027-01-23T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2027-01-23&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divebondi-d78eadef39c1",
    "source": "divebondi",
    "title": "Guided Shore Dive",
@@ -2921,6 +2690,14 @@ window.__DIVE_DATA__ =
    "start": "2027-01-23T08:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2027-01-23&preferredTime=8%3A00+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-9ff0687820e5",
+   "source": "divebondi",
+   "title": "PADI Advanced Open Water Course",
+   "start": "2027-01-23T08:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2027-01-23&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divecharters-c391d9d59033",
@@ -2954,6 +2731,14 @@ window.__DIVE_DATA__ =
    "start": "2027-01-23T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-23&preferredTime=9%3A00+AM&catalogId=494484"
+  },
+  {
+   "id": "divesydney-224d51c28465",
+   "source": "divesydney",
+   "title": "Double Guided Shore Dive",
+   "start": "2027-01-23T10:00+11:00",
+   "all_day": false,
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-23&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
    "id": "divesydney-a5e9876497a6",
@@ -3122,20 +2907,20 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-26&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divebondi-ad5130bc6597",
-   "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
-   "start": "2027-01-26T09:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-26&preferredTime=9%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divebondi-30d0817db3f5",
    "source": "divebondi",
    "title": "Guided Shore Dive",
    "start": "2027-01-26T09:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2027-01-26&preferredTime=9%3A00+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-ad5130bc6597",
+   "source": "divebondi",
+   "title": "PADI Open Water Diver Course",
+   "start": "2027-01-26T09:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-26&preferredTime=9%3A00+AM&catalogId=597076"
   },
   {
    "id": "divesydney-b543d1fa988e",
@@ -3351,6 +3136,14 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-29&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
+   "id": "divebondi-3d764c8092d3",
+   "source": "divebondi",
+   "title": "PADI Discover Scuba Diving Experience (sold out)",
+   "start": "2027-01-29T09:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433267&preferredDate=2027-01-29&preferredTime=9%3A00+AM&catalogId=597076"
+  },
+  {
    "id": "divesydney-c842cbe818b8",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
@@ -3410,6 +3203,14 @@ window.__DIVE_DATA__ =
    "description": "Fairy Bower\nDive Level Green – beginner diver friendly\nAverage Depth 6m | Max...."
   },
   {
+   "id": "divebondi-027385cd8745",
+   "source": "divebondi",
+   "title": "PADI Open Water Diver Course",
+   "start": "2027-01-30T08:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-30&preferredTime=8%3A00+AM&catalogId=597076"
+  },
+  {
    "id": "divebondi-34f8948b5024",
    "source": "divebondi",
    "title": "Guided Shore Dive",
@@ -3424,14 +3225,6 @@ window.__DIVE_DATA__ =
    "start": "2027-01-30T08:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=689880&preferredDate=2027-01-30&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-027385cd8745",
-   "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
-   "start": "2027-01-30T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-30&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divecharters-7cc6a61bb84d",
@@ -3566,9 +3359,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-31&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-51b91b7dfe76",
+   "id": "divesydney-09bb59d072cd",
    "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI",
+   "title": "Discover Scuba Diving - PADI (sold out)",
    "start": "2027-01-31T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-01-31&preferredTime=2%3A00+PM&catalogId=494484"
