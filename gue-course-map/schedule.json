@@ -1,86 +1,14 @@
 {
- "updated": "2026-12-16T23:32:18Z",
+ "updated": "2026-12-17T21:28:36Z",
  "classes": [
   {
-   "cid": "37826",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
+   "cid": "38046",
+   "course": "CCR Technical Diver 2",
+   "date": "December 18, 2026",
+   "iso": "2026-12-18",
    "location": "Dahab, Janub Sina', Egypt",
    "instructor": "Sameh Sokar",
    "instructor_id": "18431"
-  },
-  {
-   "cid": "37457",
-   "course": "Cave Diver 1",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Arthur Nguyen-Kim",
-   "instructor_id": "26064"
-  },
-  {
-   "cid": "37479",
-   "course": "Cave Diver 1",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "25891",
-   "course": "Cave Diver 1",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
-   "cid": "36451",
-   "course": "DPV Cave",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Christophe Le Maillot",
-   "instructor_id": "304"
-  },
-  {
-   "cid": "38014",
-   "course": "Doubles Primer",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Castelfranco Veneto, Treviso, Italy",
-   "instructor": "Stefano Gualtieri",
-   "instructor_id": "14487"
-  },
-  {
-   "cid": "38013",
-   "course": "Drysuit Primer",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Castelfranco Veneto, Treviso, Italy",
-   "instructor": "Stefano Gualtieri",
-   "instructor_id": "14487"
-  },
-  {
-   "cid": "35709",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37548",
-   "course": "Scuba Diver",
-   "date": "December 17, 2026",
-   "iso": "2026-12-17",
-   "location": "Zero Gravity Dive Center - Puerto Aventuras , Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
   },
   {
    "cid": "37552",
@@ -326,6 +254,15 @@
    "instructor_id": "1591"
   },
   {
+   "cid": "38058",
+   "course": "GUE Performance Diver",
+   "date": "December 23, 2026",
+   "iso": "2026-12-23",
+   "location": "Sydney, New South Wales, Australia",
+   "instructor": "Duncan Paterson",
+   "instructor_id": "18320"
+  },
+  {
    "cid": "37528",
    "course": "Navigation Primer",
    "date": "December 23, 2026",
@@ -540,6 +477,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Laurent Dahan",
    "instructor_id": "25023"
+  },
+  {
+   "cid": "38053",
+   "course": "ITC GUE Performance Diver",
+   "date": "December 28, 2026",
+   "iso": "2026-12-28",
+   "location": "Korntal-Münchingen, Germany",
+   "instructor": "Peter Gaertner",
+   "instructor_id": "1374"
   },
   {
    "cid": "37837",
@@ -801,6 +747,15 @@
    "location": "Marigondon, Cebu, Philippines",
    "instructor": "Graham Blackmore",
    "instructor_id": "895"
+  },
+  {
+   "cid": "38048",
+   "course": "Drysuit Primer",
+   "date": "January 5, 2027",
+   "iso": "2027-01-05",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Xavier Vrijdag",
+   "instructor_id": "13884"
   },
   {
    "cid": "37399",
@@ -1802,15 +1757,6 @@
    "instructor_id": "3674"
   },
   {
-   "cid": "37838",
-   "course": "GUE Basic Fundamentals",
-   "date": "February 5, 2027",
-   "iso": "2027-02-05",
-   "location": "Wittenberge, Brandenburg, Germany",
-   "instructor": "Oliver Ober",
-   "instructor_id": "68750"
-  },
-  {
    "cid": "37839",
    "course": "GUE Performance Diver",
    "date": "February 5, 2027",
@@ -2027,6 +1973,15 @@
    "instructor_id": "304"
   },
   {
+   "cid": "38054",
+   "course": "Advanced Oxygen First Aid & Neuro",
+   "date": "February 13, 2027",
+   "iso": "2027-02-13",
+   "location": "Korntal-Münchingen, Germany",
+   "instructor": "Peter Gaertner",
+   "instructor_id": "1374"
+  },
+  {
    "cid": "33369",
    "course": "GUE Basic Fundamentals",
    "date": "February 13, 2027",
@@ -2070,6 +2025,15 @@
    "location": "Dive Alaska, Anchorage, Alaska, United States",
    "instructor": "Ron Fancher",
    "instructor_id": "24907"
+  },
+  {
+   "cid": "38047",
+   "course": "Upgrade to GUE Basic Fundamentals",
+   "date": "February 13, 2027",
+   "iso": "2027-02-13",
+   "location": "Wittenberge, Brandenburg, Germany",
+   "instructor": "Oliver Ober",
+   "instructor_id": "68750"
   },
   {
    "cid": "38005",
@@ -2214,6 +2178,24 @@
    "location": "Puerto Aventyras, Mexico",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
+  },
+  {
+   "cid": "38056",
+   "course": "Doubles Primer",
+   "date": "February 17, 2027",
+   "iso": "2027-02-17",
+   "location": "Singapore, Singapore",
+   "instructor": "Zicong Wang",
+   "instructor_id": "73430"
+  },
+  {
+   "cid": "38055",
+   "course": "GUE Performance Diver",
+   "date": "February 17, 2027",
+   "iso": "2027-02-17",
+   "location": "Singapore, Singapore",
+   "instructor": "Zicong Wang",
+   "instructor_id": "73430"
   },
   {
    "cid": "37748",
@@ -2891,6 +2873,15 @@
    "instructor_id": "14654"
   },
   {
+   "cid": "37838",
+   "course": "GUE Basic Fundamentals",
+   "date": "March 19, 2027",
+   "iso": "2027-03-19",
+   "location": "Wittenberge, Brandenburg, Germany",
+   "instructor": "Oliver Ober",
+   "instructor_id": "68750"
+  },
+  {
    "cid": "37902",
    "course": "GUE Performance Diver",
    "date": "March 19, 2027",
@@ -3368,6 +3359,15 @@
    "instructor_id": "71865"
   },
   {
+   "cid": "38057",
+   "course": "Navigation Primer",
+   "date": "April 10, 2027",
+   "iso": "2027-04-10",
+   "location": "Kressbronn am Bodensee, Baden-Württemberg, Germany",
+   "instructor": "Oliver Reimer",
+   "instructor_id": "15479"
+  },
+  {
    "cid": "26635",
    "course": "Cave Diver 1",
    "date": "April 11, 2027",
@@ -3483,6 +3483,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "38049",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "April 13, 2027",
+   "iso": "2027-04-13",
+   "location": "Tulamben , Bali, Indonesia",
+   "instructor": "Jimmy Choo",
+   "instructor_id": "15307"
   },
   {
    "cid": "37879",
@@ -3762,6 +3771,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Peter Gaertner",
    "instructor_id": "1374"
+  },
+  {
+   "cid": "38050",
+   "course": "GUE Basic Fundamentals",
+   "date": "April 25, 2027",
+   "iso": "2027-04-25",
+   "location": "Siegburg, Germany",
+   "instructor": "Sebastian Von Koss",
+   "instructor_id": "20802"
   },
   {
    "cid": "37880",
@@ -4331,15 +4349,6 @@
    "instructor_id": "895"
   },
   {
-   "cid": "33618",
-   "course": "Cave Diver 1",
-   "date": "May 30, 2027",
-   "iso": "2027-05-30",
-   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
-   "instructor": "Ivo Chiarino",
-   "instructor_id": "21332"
-  },
-  {
    "cid": "32917",
    "course": "Doubles Primer",
    "date": "May 30, 2027",
@@ -4548,15 +4557,6 @@
   },
   {
    "cid": "38043",
-   "course": "Cave Diver 2",
-   "date": "June 13, 2027",
-   "iso": "2027-06-13",
-   "location": "High springs , Florida, United States",
-   "instructor": "Jon Kieren",
-   "instructor_id": "13618"
-  },
-  {
-   "cid": "38044",
    "course": "Cave Diver 2",
    "date": "June 13, 2027",
    "iso": "2027-06-13",
@@ -5148,6 +5148,15 @@
    "location": "High Springs, Florida, United States",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "33618",
+   "course": "Cave Diver 1",
+   "date": "November 8, 2027",
+   "iso": "2027-11-08",
+   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
+   "instructor": "Ivo Chiarino",
+   "instructor_id": "21332"
   },
   {
    "cid": "19813",
