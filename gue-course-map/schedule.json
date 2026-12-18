@@ -1,59 +1,14 @@
 {
- "updated": "2026-12-17T21:28:36Z",
+ "updated": "2026-12-18T21:17:24Z",
  "classes": [
   {
-   "cid": "38046",
-   "course": "CCR Technical Diver 2",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "Dahab, Janub Sina', Egypt",
-   "instructor": "Sameh Sokar",
-   "instructor_id": "18431"
-  },
-  {
-   "cid": "37552",
-   "course": "Doubles Primer",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "Singapore , Central Singapore, Singapore",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
-  {
-   "cid": "37653",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "Castello di Godego, Treviso, Italy",
-   "instructor": "Stefano Gualtieri",
-   "instructor_id": "14487"
-  },
-  {
-   "cid": "37264",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "Siegburg, Nordrhein-Westfalen, Germany",
-   "instructor": "Frederik Bring",
-   "instructor_id": "68473"
-  },
-  {
-   "cid": "37026",
-   "course": "GUE Performance Diver",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "Zurich, Switzerland",
-   "instructor": "Irene Homberger",
-   "instructor_id": "13377"
-  },
-  {
-   "cid": "37004",
-   "course": "GUE Performance Diver",
-   "date": "December 18, 2026",
-   "iso": "2026-12-18",
-   "location": "changshu, Jiangsu, China",
-   "instructor": "Feiming Cheng",
-   "instructor_id": "68591"
+   "cid": "38060",
+   "course": "CCR Technical Diver 1: JJ-CCR",
+   "date": "December 19, 2026",
+   "iso": "2026-12-19",
+   "location": "Finale ligure, Savona, Italy",
+   "instructor": "Graham Blackmore",
+   "instructor_id": "895"
   },
   {
    "cid": "37923",
@@ -801,6 +756,24 @@
    "location": "Osezaki, Shizuoka, Japan",
    "instructor": "Yousuke Ogiwara",
    "instructor_id": "20059"
+  },
+  {
+   "cid": "38063",
+   "course": "Doubles Primer",
+   "date": "January 7, 2027",
+   "iso": "2027-01-07",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
+  },
+  {
+   "cid": "37425",
+   "course": "GUE Basic Fundamentals",
+   "date": "January 8, 2027",
+   "iso": "2027-01-08",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
   },
   {
    "cid": "37427",
@@ -2216,6 +2189,15 @@
    "instructor_id": "25915"
   },
   {
+   "cid": "38064",
+   "course": "Drysuit Primer",
+   "date": "February 20, 2027",
+   "iso": "2027-02-20",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
+  },
+  {
    "cid": "35050",
    "course": "Technical Diver 1",
    "date": "February 20, 2027",
@@ -3222,6 +3204,15 @@
    "location": "Hangzhou, Zhejiang, China",
    "instructor": "Yanbin Wu",
    "instructor_id": "23172"
+  },
+  {
+   "cid": "37426",
+   "course": "GUE Basic Fundamentals",
+   "date": "April 2, 2027",
+   "iso": "2027-04-02",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
   },
   {
    "cid": "37871",
@@ -5211,6 +5202,15 @@
    "location": "Zero Gravity Dive centre, Puerto Aventuras , Quintana Roo, Mexico",
    "instructor": "Annika Persson",
    "instructor_id": "9662"
+  },
+  {
+   "cid": "25891",
+   "course": "Cave Diver 1",
+   "date": "November 29, 2027",
+   "iso": "2027-11-29",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "37472",
