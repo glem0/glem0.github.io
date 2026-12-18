@@ -1,6 +1,6 @@
 window.__DIVE_DATA__ =
 {
- "generated_at": "2026-12-18T08:24:37+11:00",
+ "generated_at": "2026-12-19T08:17:52+11:00",
  "timezone": "Australia/Sydney",
  "window": {
   "start": "2026-12-01",
@@ -30,7 +30,7 @@ window.__DIVE_DATA__ =
    "short": "Dive Bondi",
    "url": "https://www.divebondi.com.au/dive-calendar",
    "status": "ok",
-   "event_count": 248
+   "event_count": 244
   },
   {
    "id": "divesydney",
@@ -38,7 +38,7 @@ window.__DIVE_DATA__ =
    "short": "DC Manly",
    "url": "https://divesydney.com.au/dive-calendar/",
    "status": "ok",
-   "event_count": 739
+   "event_count": 643
   },
   {
    "id": "prodive",
@@ -104,6 +104,15 @@ window.__DIVE_DATA__ =
    "description": "A$199.00"
   },
   {
+   "id": "divecharters-90ecc5b9d43d",
+   "source": "divecharters",
+   "title": "Tec45/T1 Dives - Friday 7.30am Departure Rose Bay",
+   "start": "2026-12-04T07:30+11:00",
+   "all_day": false,
+   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-04#274@book@",
+   "description": "A$170.00 · Week day morning Tec 1 Dives depart at 0700am from Rose Bay wharf. Little Manly pickup available on request at checkout booking form. Dive depths are between 40-51metres dependent on the depth of the wreck of the day. ***Sydney Dive Charters caters for open circuit, CCR, side mount and scooters. Numbers on board are limited to 8. ***…"
+  },
+  {
    "id": "frogdive-49ff96d1980f",
    "source": "frogdive",
    "title": "SHORE DIVE FULL",
@@ -112,15 +121,6 @@ window.__DIVE_DATA__ =
    "end": "2026-12-05T08:15+11:00",
    "url": "https://frogdive.eventcalendarapp.com/u/18702/478044",
    "description": "Shelly Beach - Manly\nDive Level Green – beginner diver friendly\nAverage Depth ..."
-  },
-  {
-   "id": "divecharters-e91c61abdbff",
-   "source": "divecharters",
-   "title": "8am Saturday Double Boat Dive - Departing 0730 Little Manly / 0745 Boarding Rose Bay Public Wharf",
-   "start": "2026-12-05T08:00+11:00",
-   "all_day": false,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-05#19@book@",
-   "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
   },
   {
    "id": "divecharters-b897e863a4ac",
@@ -161,13 +161,13 @@ window.__DIVE_DATA__ =
    "description": "A$199.00"
   },
   {
-   "id": "divecharters-9524f578540a",
+   "id": "divecharters-fd1296ecc8c6",
    "source": "divecharters",
-   "title": "8am Saturday Double Boat Dive - Departing 0730 Little Manly / 0745 Boarding Rose Bay Public Wharf",
-   "start": "2026-12-12T08:00+11:00",
+   "title": "Tec45/T1 Dives - Friday 7.30am Departure Rose Bay",
+   "start": "2026-12-11T07:30+11:00",
    "all_day": false,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-12#19@book@",
-   "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
+   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-11#274@book@",
+   "description": "A$170.00 · Week day morning Tec 1 Dives depart at 0700am from Rose Bay wharf. Little Manly pickup available on request at checkout booking form. Dive depths are between 40-51metres dependent on the depth of the wreck of the day. ***Sydney Dive Charters caters for open circuit, CCR, side mount and scooters. Numbers on board are limited to 8. ***…"
   },
   {
    "id": "frogdive-2e016346a1ae",
@@ -244,20 +244,13 @@ window.__DIVE_DATA__ =
    "description": "A$199.00"
   },
   {
-   "id": "divesydney-5fdb97a52f29",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2026-12-18T14:30+11:00",
+   "id": "divecharters-41f08fa7ee27",
+   "source": "divecharters",
+   "title": "Tec45/T1 Dives - Friday 7.30am Departure Rose Bay",
+   "start": "2026-12-18T07:30+11:00",
    "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-18&preferredTime=2%3A30+PM&catalogId=494484"
-  },
-  {
-   "id": "divebondi-18ed1f787185",
-   "source": "divebondi",
-   "title": "Guided Bushrangers Bay",
-   "start": "2026-12-19T06:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-19&preferredTime=6%3A30+AM&catalogId=597076"
+   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-18#274@book@",
+   "description": "A$170.00 · Week day morning Tec 1 Dives depart at 0700am from Rose Bay wharf. Little Manly pickup available on request at checkout booking form. Dive depths are between 40-51metres dependent on the depth of the wreck of the day. ***Sydney Dive Charters caters for open circuit, CCR, side mount and scooters. Numbers on board are limited to 8. ***…"
   },
   {
    "id": "frogdive-33c554bc9462",
@@ -268,87 +261,6 @@ window.__DIVE_DATA__ =
    "end": "2026-12-19T08:15+11:00",
    "url": "https://frogdive.eventcalendarapp.com/u/18702/478045",
    "description": "Shelly Beach - Manly\nDive Level Green – beginner diver friendly\nAverage Depth ..."
-  },
-  {
-   "id": "divebondi-7149b1d10fcd",
-   "source": "divebondi",
-   "title": "Guided Shore Dive",
-   "start": "2026-12-19T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-19&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-46561da84cfb",
-   "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
-   "start": "2026-12-19T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2026-12-19&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-bdf820588d8f",
-   "source": "divebondi",
-   "title": "PADI Rescue Diver Course (sold out)",
-   "start": "2026-12-19T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=432551&preferredDate=2026-12-19&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divecharters-cbeb3f9f474a",
-   "source": "divecharters",
-   "title": "8am Saturday Double Boat Dive - Departing 0730 Little Manly / 0745 Boarding Rose Bay Public Wharf",
-   "start": "2026-12-19T08:00+11:00",
-   "all_day": false,
-   "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2026-12-19#19@book@",
-   "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
-  },
-  {
-   "id": "divesydney-8eeb979065b3",
-   "source": "divesydney",
-   "title": "Scuba Refresher (sold out)",
-   "start": "2026-12-19T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-19&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-23b707a6300d",
-   "source": "divesydney",
-   "title": "Photography Double Guided Shore Dive",
-   "start": "2026-12-19T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=674734&preferredDate=2026-12-19&preferredTime=8%3A30+AM&catalogId=494484"
-  },
-  {
-   "id": "divebondi-f4decc49a710",
-   "source": "divebondi",
-   "title": "Refresher Course (sold out)",
-   "start": "2026-12-19T09:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2026-12-19&preferredTime=9%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divesydney-8197b0b953bd",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2026-12-19T09:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-19&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-41ac9b6117c8",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive (sold out)",
-   "start": "2026-12-19T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-19&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-8ce698400b9b",
-   "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI",
-   "start": "2026-12-19T14:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-19&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
    "id": "divesydney-8c7289ea67f1",
@@ -400,9 +312,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-20&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-199d3df097e8",
+   "id": "divesydney-83644406845c",
    "source": "divesydney",
-   "title": "Double Guided Shore Dive",
+   "title": "Double Guided Shore Dive (sold out)",
    "start": "2026-12-20T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-20&preferredTime=9%3A00+AM&catalogId=494484"
@@ -522,12 +434,12 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-22&preferredTime=6%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-74e9475b8ebe",
+   "id": "divesydney-1b5348198283",
    "source": "divesydney",
-   "title": "Scuba Refresher",
+   "title": "Double Guided Shore Dive",
    "start": "2026-12-22T08:30+11:00",
    "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2026-12-22&preferredTime=8%3A30+AM&catalogId=494484"
+   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-22&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
    "id": "divebondi-b44bd901b06c",
@@ -546,9 +458,9 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-22&preferredTime=9%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-8d115d7e87e8",
+   "id": "divesydney-6610940c8946",
    "source": "divesydney",
-   "title": "Double Guided Shore Dive",
+   "title": "Double Guided Shore Dive (sold out)",
    "start": "2026-12-22T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-22&preferredTime=9%3A00+AM&catalogId=494484"
@@ -594,9 +506,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-22&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-924dcbfb71c5",
+   "id": "divesydney-4703f573e7c1",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-22T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-22&preferredTime=2%3A30+PM&catalogId=494484"
@@ -767,12 +679,12 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-26&preferredTime=6%3A30+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-32b76b58bd8f",
+   "id": "divebondi-26a2928db82c",
    "source": "divebondi",
-   "title": "PADI Advanced Open Water Course",
+   "title": "Guided Shore Dive",
    "start": "2026-12-26T08:00+11:00",
    "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divebondi-102e72864529",
@@ -783,12 +695,12 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divebondi-26a2928db82c",
+   "id": "divebondi-32b76b58bd8f",
    "source": "divebondi",
-   "title": "Guided Shore Dive",
+   "title": "PADI Advanced Open Water Course",
    "start": "2026-12-26T08:00+11:00",
    "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
   },
   {
    "id": "divecharters-74b0b7865c61",
@@ -806,6 +718,14 @@ window.__DIVE_DATA__ =
    "start": "2026-12-26T08:30+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433267&preferredDate=2026-12-26&preferredTime=8%3A30+AM&catalogId=597076"
+  },
+  {
+   "id": "divebondi-8e0aaa996855",
+   "source": "divebondi",
+   "title": "Guided Shore Dive (sold out)",
+   "start": "2026-12-26T09:00+11:00",
+   "all_day": false,
+   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-26&preferredTime=9%3A00+AM&catalogId=597076"
   },
   {
    "id": "divebondi-cd2420efcda4",
@@ -923,9 +843,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-28&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-290f01ec27db",
+   "id": "divesydney-411a605e79b1",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-28T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-28&preferredTime=10%3A00+AM&catalogId=494484"
@@ -991,9 +911,9 @@ window.__DIVE_DATA__ =
    "description": "Fairy Bower\nDive Level Green – beginner diver friendly\nAverage Depth 6m | Max...."
   },
   {
-   "id": "divebondi-9e32c1b4d8b3",
+   "id": "divebondi-0b2f87720847",
    "source": "divebondi",
-   "title": "Guided Shore Dive",
+   "title": "Guided Shore Dive (sold out)",
    "start": "2026-12-29T09:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-29&preferredTime=9%3A00+AM&catalogId=597076"
@@ -1039,9 +959,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-29&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-963d9c1c699a",
+   "id": "divesydney-3499ad04f715",
    "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI",
+   "title": "Discover Scuba Diving - PADI (sold out)",
    "start": "2026-12-29T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-29&preferredTime=2%3A00+PM&catalogId=494484"
@@ -1128,9 +1048,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-30&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-0336ab90d24f",
+   "id": "divesydney-fbe4b7acd580",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-30T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-30&preferredTime=2%3A30+PM&catalogId=494484"
@@ -1197,9 +1117,9 @@ window.__DIVE_DATA__ =
    "description": "A$300.00 · This New Years eve charter is perfect for a family or group of friends that want to experience cruising Sydney Harbour on the most spectacular evening of the year. Price is per person. We can pick up and drop off from most wharfs east of the harbour bridge. Due to the exclusion zone which comes in to effect at 7.30pm we can not go…"
   },
   {
-   "id": "divebondi-b205ee5fc0dc",
+   "id": "divebondi-b862fc7d3ae5",
    "source": "divebondi",
-   "title": "Guided Bushrangers Bay",
+   "title": "Guided Bushrangers Bay (sold out)",
    "start": "2027-01-02T06:30+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2027-01-02&preferredTime=6%3A30+AM&catalogId=597076"
@@ -2896,14 +2816,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-26&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-f59d73a51b7e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-26T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-26&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divecharters-8c4b2f8adf12",
    "source": "divecharters",
    "title": "DSD - Discover Scuba Dive - Hire Gear Included",
@@ -2945,28 +2857,12 @@ window.__DIVE_DATA__ =
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=432551&preferredDate=2027-01-27&preferredTime=9%3A00+AM&catalogId=597076"
   },
   {
-   "id": "divesydney-6ac6fbca25ba",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-27T09:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-27&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-2c457a160cd3",
    "source": "divesydney",
    "title": "Double Guided Shore Dive",
    "start": "2027-01-27T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-27&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-88f2d5242467",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-27T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-27&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-81c8df3ea8b7",
@@ -3025,22 +2921,6 @@ window.__DIVE_DATA__ =
    "start": "2027-01-28T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-28&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-39bb7bfeb43b",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-28T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-28&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-e5d3abcfecaa",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-28T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-28&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-1ff93158ed0a",
@@ -3109,22 +2989,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-29&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-8b433d8b3e3e",
-   "source": "divesydney",
-   "title": "Double Guided Shore Dive",
-   "start": "2027-01-29T10:00+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-01-29&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-8c2a1fdca7d9",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-01-29T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-29&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-9b982e613640",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -3191,14 +3055,6 @@ window.__DIVE_DATA__ =
    "all_day": false,
    "url": "https://sydneydivecharters.checkfront.com/reserve/?date=2027-01-30#19@book@",
    "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
-  },
-  {
-   "id": "divesydney-d101445ee6d7",
-   "source": "divesydney",
-   "title": "Scuba Refresher",
-   "start": "2027-01-30T08:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-30&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-42d9ea01d27f",
@@ -3438,14 +3294,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-02&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-b7cfcd6cc7b7",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-02T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-02&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-9312f18b3437",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -3509,14 +3357,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-03T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-03&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-752d6b8fae0f",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-03T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-03&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-6d0ac3ae271c",
@@ -3583,14 +3423,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-04T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-04&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-0199e831496d",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-04T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-04&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-e538f5477bbb",
@@ -3665,14 +3497,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-05T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-05&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-b633dbca038b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-05T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-05&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-93d425805f63",
@@ -3759,14 +3583,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-06&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-5372d7d019d1",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-06T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-06&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-37226f0b9030",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -3824,14 +3640,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-07&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-16013b976f5b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-07T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-07&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-4962d11751b2",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -3881,17 +3689,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-08&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-94fda265b4ef",
+   "id": "divesydney-00ed56bc72c6",
    "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-08T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-08&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-4d25bb3f9789",
-   "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI",
+   "title": "Discover Scuba Diving - PADI (sold out)",
    "start": "2027-02-08T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-02-08&preferredTime=2%3A00+PM&catalogId=494484"
@@ -3952,14 +3752,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-09T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-09&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-c449df966304",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-09T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-09&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4e28568e8e93",
@@ -4025,14 +3817,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-10T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-10&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-0aecde9097fb",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-10T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-10&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4dd2d4aea50f",
@@ -4103,14 +3887,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-11&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-bd8bb9626a62",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-11T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-11&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-ed52bd3d9006",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -4175,14 +3951,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-12T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-12&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-50ec46fdb778",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-12T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-12&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-cd2f66359566",
@@ -4264,14 +4032,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-13T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-13&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-77f25029cd1f",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-13T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-13&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-88f58e7205a9",
@@ -4414,14 +4174,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-15&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-7761022e7893",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-15T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-15&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-257144883d83",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -4487,14 +4239,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-16&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-963cf570366d",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-16T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-16&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-770b070e25b0",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -4558,14 +4302,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-17T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-17&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-84c8aa72dc33",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-17T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-17&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3cf280f58fef",
@@ -4640,14 +4376,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-18T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-18&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-280d800e4ad0",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-18T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-18&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-ff41faf77bcc",
@@ -4732,9 +4460,9 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-19&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-1228ec09cc70",
+   "id": "divesydney-0cdba4122ad7",
    "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI",
+   "title": "Discover Scuba Diving - PADI (sold out)",
    "start": "2027-02-19T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-02-19&preferredTime=2%3A00+PM&catalogId=494484"
@@ -4824,14 +4552,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-20&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-963cdccd44e8",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-20T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-20&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-1fd129572f1c",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -4897,14 +4617,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-21&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-d9f108b06263",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-21T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-21&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-4229e75ad05a",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -4952,14 +4664,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-22T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-22&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-5450c280d949",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-22T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-22&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4bbb03f1b66a",
@@ -5027,14 +4731,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-23&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-a7bcc84678b3",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-23T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-23&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-da7e7a61693a",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5100,14 +4796,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-24&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-ca40bbc6b214",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-24T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-24&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-5dad2295c84b",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5164,14 +4852,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-25T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-25&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-1588e8d7a28e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-25T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-25&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4cde4ef4cb84",
@@ -5238,14 +4918,6 @@ window.__DIVE_DATA__ =
    "start": "2027-02-26T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-26&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-1f3dee4a9e08",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-26T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-26&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-241670591135",
@@ -5337,14 +5009,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-27&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e8a637d61825",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-27T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-27&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-4dfe97cb8fe4",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5421,14 +5085,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-02-28&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-12f1e0df2560",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-02-28T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-02-28&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-146341797de6",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5476,14 +5132,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-01T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-01&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-6718d9ff691b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-01T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-01&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-a80f0c717a15",
@@ -5541,14 +5189,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-02T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-02&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-1b38d2537310",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-02T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-02&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-2d1b253c447d",
@@ -5616,14 +5256,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-03&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-ff39fd963475",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-03T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-03&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-afab0b24ebf7",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5688,14 +5320,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-04T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-04&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-f0f52007afef",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-04T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-04&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-9f6bb6d8cb90",
@@ -5772,14 +5396,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-05&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-2fc5ca581ff8",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-05T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-05&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-9a9ad7f3d81d",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5853,14 +5469,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-06&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-1b50f6f62915",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-06T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-06&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-27d1cde24025",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -5900,14 +5508,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-07T09:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467325&preferredDate=2027-03-07&preferredTime=9%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-14215f00a658",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-07T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-07&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-8d7bfb2e0440",
@@ -6014,14 +5614,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-09T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-09&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-826177900962",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-09T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-09&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-229ce5bbaa9c",
@@ -6155,14 +5747,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-11&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-29b194c9f0b0",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-11T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-11&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-ca1abc665ac1",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6235,14 +5819,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-12T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-12&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-cc63636cbb46",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-12T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-12&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4dc19648245e",
@@ -6326,14 +5902,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-13&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-ed73dff4f091",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-13T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-13&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-f3ed74aa3eff",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6399,14 +5967,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-14&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-b8d773bfa74f",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-14T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-14&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-d68e0b29b33d",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6454,14 +6014,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-15T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-15&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-2e9797a0e243",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-15T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-15&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4b60e4c59f4b",
@@ -6519,14 +6071,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-16T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-16&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-64545000d775",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-16T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-16&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-01bf8a450f88",
@@ -6668,14 +6212,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-18&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-4a8bb88fcf6e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-18T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-18&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-c4e26e4046e7",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6740,14 +6276,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-19T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-19&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-1e41bd400ef7",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-19T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-19&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-1e20debdb1e1",
@@ -6831,14 +6359,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-20&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-da25644c3705",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-20T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-20&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-bf7380c9d15f",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6914,14 +6434,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-21&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-f3178f7fc836",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-21T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-21&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-9b343da9b87e",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -6969,14 +6481,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-22T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-22&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-58da40698b5d",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-22T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-22&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3ac7cc8e08d6",
@@ -7044,14 +6548,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-23&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-6a65b1952849",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-23T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-23&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-6b9c81c7aad6",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7117,14 +6613,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-24&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-4b4891db5a28",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-24T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-24&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-50d1fc0d353e",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7181,14 +6669,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-25T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-25&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-38748f409efb",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-25T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-25&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-8359e3b44643",
@@ -7255,14 +6735,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-26T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-26&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-7acf44e42bc3",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-26T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-26&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-d34c61389047",
@@ -7346,14 +6818,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-27&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-bcad73e3580a",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-27T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-27&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-29def2dccfce",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7419,14 +6883,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-28&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-a4af547f53de",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-28T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-28&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-fa1f110e1d77",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7474,14 +6930,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-29T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-29&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-b409afc22f97",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-29T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-29&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-2c130b5ff223",
@@ -7539,14 +6987,6 @@ window.__DIVE_DATA__ =
    "start": "2027-03-30T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-30&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-6818e356c58a",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-30T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-30&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-5295e30e9ca3",
@@ -7614,14 +7054,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-03-31&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-56721dcbbf0b",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-03-31T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-03-31&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-e8728b123d68",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7686,14 +7118,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-01T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-01&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-5be6273c9746",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-01T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-01&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3b2721ba8640",
@@ -7778,14 +7202,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-02&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-023c5a987e5e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-02T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-02&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-85b901e8abb9",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7859,14 +7275,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-03&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-d7aa6fac58ea",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-03T10:30+11:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-03&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-547b37e2b209",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7915,14 +7323,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-04&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-3f70a8f440ad",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-04T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-04&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-fdd45f4541a7",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -7961,14 +7361,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-05T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-05&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-3bec857ce8ca",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-05T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-05&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-54bf75c37c37",
@@ -8027,14 +7419,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-06&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-ad262e980524",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-06T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-06&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-469503587d5a",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8091,14 +7475,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-07&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-131f56b96458",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-07T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-07&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-050efdeda902",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8146,14 +7522,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-08T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-08&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-edd419073488",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-08T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-08&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-be56e8cc12de",
@@ -8301,14 +7669,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-10&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-946361239602",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-10T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-10&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-811ea2ff425d",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8365,14 +7725,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-11&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-5c5a48fbb350",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-11T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-11&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-bf277b9be7a3",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8411,14 +7763,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-12T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-12&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-302d8ae6b6c4",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-12T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-12&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-1727e550ac5f",
@@ -8467,14 +7811,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-13T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-13&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-db0456305611",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-13T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-13&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-b33e6cfae8b6",
@@ -8531,14 +7867,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-14T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-14&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-ee48be30e174",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-14T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-14&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-5acd1fb4049e",
@@ -8606,14 +7934,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-15&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e3449bfcc369",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-15T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-15&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-8687c6edbad3",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8678,14 +7998,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-16T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-16&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-658651dbde16",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-16T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-16&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-688481e15c11",
@@ -8769,14 +8081,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-17&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-27d3cae44e7d",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-17T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-17&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-8a3cb7b8e9fb",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8842,14 +8146,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-18&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-39d58f0d7dd4",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-18T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-18&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-787db85b7d6a",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -8897,14 +8193,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-19T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-19&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-104b26fdd5f3",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-19T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-19&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-2fc911c4a1c9",
@@ -8972,14 +8260,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-20&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e8b19fc57d40",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-20T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-20&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-26200d2c76a1",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -9045,14 +8325,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-21&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-28d1af8b89b5",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-21T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-21&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-a29b9e71feea",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -9109,14 +8381,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-22T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-22&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-6667da07ae4f",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-22T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-22&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3398c51e06ec",
@@ -9191,14 +8455,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-23T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-23&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-2810c6f8554e",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-23T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-23&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-aba0d653e4e8",
@@ -9282,14 +8538,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-24&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-7ea0504d0fe7",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-24T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-24&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-4dd3c465d05f",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -9355,14 +8603,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-25&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-e9aa2014dad9",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-25T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-25&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-33d5ea06a258",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -9410,14 +8650,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-26T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-26&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-df78b7ade2df",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-26T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-26&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-57e9f974abbd",
@@ -9475,14 +8707,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-27T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-27&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-5585b4f280e4",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-27T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-27&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3a02ea3e6607",
@@ -9550,14 +8774,6 @@ window.__DIVE_DATA__ =
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-28&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-ce2f62b14643",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-28T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-28&preferredTime=10%3A30+AM&catalogId=494484"
-  },
-  {
    "id": "divesydney-ac3b6afbe77b",
    "source": "divesydney",
    "title": "Discover Scuba Diving - PADI",
@@ -9614,14 +8830,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-29T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-29&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-a60e49ff3771",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-29T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-29&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-4d35314c0603",
@@ -9688,14 +8896,6 @@ window.__DIVE_DATA__ =
    "start": "2027-04-30T10:00+10:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2027-04-30&preferredTime=10%3A00+AM&catalogId=494484"
-  },
-  {
-   "id": "divesydney-4cb8316b1526",
-   "source": "divesydney",
-   "title": "Snorkel Safari",
-   "start": "2027-04-30T10:30+10:00",
-   "all_day": false,
-   "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-04-30&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
    "id": "divesydney-3563c4a867e7",
