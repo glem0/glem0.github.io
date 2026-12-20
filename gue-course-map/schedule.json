@@ -1,123 +1,6 @@
 {
- "updated": "2026-12-18T21:17:24Z",
+ "updated": "2026-12-20T20:42:44Z",
  "classes": [
-  {
-   "cid": "38060",
-   "course": "CCR Technical Diver 1: JJ-CCR",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Finale ligure, Savona, Italy",
-   "instructor": "Graham Blackmore",
-   "instructor_id": "895"
-  },
-  {
-   "cid": "37923",
-   "course": "DPV Diver 1",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Los Angeles, California, United States",
-   "instructor": "Steven Millington",
-   "instructor_id": "4255"
-  },
-  {
-   "cid": "37874",
-   "course": "DPV Diver 1",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Pompano, Florida, United States",
-   "instructor": "Max Philip Frenkel",
-   "instructor_id": "24581"
-  },
-  {
-   "cid": "37522",
-   "course": "Drysuit Primer",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Victoria, British Columbia, Canada",
-   "instructor": "Jason Cook",
-   "instructor_id": "24473"
-  },
-  {
-   "cid": "37757",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Foshan, Guangdong, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37566",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Sebastien Landat",
-   "instructor_id": "22757"
-  },
-  {
-   "cid": "37662",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Wittenberge, Brandenburg, Germany",
-   "instructor": "Oliver Ober",
-   "instructor_id": "68750"
-  },
-  {
-   "cid": "38020",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "shanghai, Shanghai, China",
-   "instructor": "Jin Biao",
-   "instructor_id": "19371"
-  },
-  {
-   "cid": "38023",
-   "course": "GUE Performance Diver",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "shanghai, Shanghai, China",
-   "instructor": "Jin Biao",
-   "instructor_id": "19371"
-  },
-  {
-   "cid": "38039",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 19, 2026",
-   "iso": "2026-12-19",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37812",
-   "course": "Doubles Primer",
-   "date": "December 20, 2026",
-   "iso": "2026-12-20",
-   "location": "Los Angeles, California, United States",
-   "instructor": "Kian Farin",
-   "instructor_id": "27848"
-  },
-  {
-   "cid": "37045",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 20, 2026",
-   "iso": "2026-12-20",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37651",
-   "course": "GUE Performance Diver",
-   "date": "December 20, 2026",
-   "iso": "2026-12-20",
-   "location": "Singapore, Singapore",
-   "instructor": "Gemma Thomas",
-   "instructor_id": "11724"
-  },
   {
    "cid": "35710",
    "course": "DPV Diver 1",
@@ -171,6 +54,15 @@
    "location": "LAPULAPU, Cebu, Philippines",
    "instructor": "Lee Jong Moon",
    "instructor_id": "20356"
+  },
+  {
+   "cid": "38070",
+   "course": "Upgrade to GUE Basic Fundamentals",
+   "date": "December 21, 2026",
+   "iso": "2026-12-21",
+   "location": "Singapore , South West, Singapore",
+   "instructor": "Jimmy Choo",
+   "instructor_id": "15307"
   },
   {
    "cid": "37471",
@@ -261,15 +153,6 @@
    "location": "PuertoGalera, Mindoro Oriental, Philippines",
    "instructor": "Bo Du",
    "instructor_id": "17461"
-  },
-  {
-   "cid": "37903",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Victoria, British Columbia, Canada",
-   "instructor": "Jason Cook",
-   "instructor_id": "24473"
   },
   {
    "cid": "25781",
@@ -477,6 +360,15 @@
    "location": "XR EXPLORERS, Kuwait",
    "instructor": "Yehia Ahmed",
    "instructor_id": "68430"
+  },
+  {
+   "cid": "38066",
+   "course": "GUE Performance Diver",
+   "date": "December 29, 2026",
+   "iso": "2026-12-29",
+   "location": "Beijing, Beijing, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "36742",
@@ -1539,6 +1431,15 @@
    "location": "Enschede, Netherlands",
    "instructor": "Willem Takens",
    "instructor_id": "19412"
+  },
+  {
+   "cid": "37903",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "January 30, 2027",
+   "iso": "2027-01-30",
+   "location": "Victoria, British Columbia, Canada",
+   "instructor": "Jason Cook",
+   "instructor_id": "24473"
   },
   {
    "cid": "25898",
@@ -2927,15 +2828,6 @@
    "instructor_id": "19962"
   },
   {
-   "cid": "37831",
-   "course": "Cave Diver 2",
-   "date": "March 21, 2027",
-   "iso": "2027-03-21",
-   "location": "High Springs, Florida, United States",
-   "instructor": "Jon Kieren",
-   "instructor_id": "13618"
-  },
-  {
    "cid": "37317",
    "course": "CCR Fundamentals: JJ-CCR",
    "date": "March 22, 2027",
@@ -3078,6 +2970,15 @@
    "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "37831",
+   "course": "Cave Diver 2",
+   "date": "March 29, 2027",
+   "iso": "2027-03-29",
+   "location": "High Springs, Florida, United States",
+   "instructor": "Jon Kieren",
+   "instructor_id": "13618"
   },
   {
    "cid": "37181",
@@ -3510,6 +3411,15 @@
    "location": "Larnaca, Cyprus",
    "instructor": "Imad Farhat",
    "instructor_id": "19268"
+  },
+  {
+   "cid": "38065",
+   "course": "GUE Technical Fundamentals",
+   "date": "April 15, 2027",
+   "iso": "2027-04-15",
+   "location": "Zero Gravity Dive Center - Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Laurent Dahan",
+   "instructor_id": "25023"
   },
   {
    "cid": "38035",
@@ -4761,6 +4671,15 @@
    "location": "Gramat, France",
    "instructor": "Irene Homberger",
    "instructor_id": "13377"
+  },
+  {
+   "cid": "38071",
+   "course": "DPV Diver 1",
+   "date": "July 22, 2027",
+   "iso": "2027-07-22",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Jp Bresser",
+   "instructor_id": "2458"
   },
   {
    "cid": "37959",

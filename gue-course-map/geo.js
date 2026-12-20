@@ -322,6 +322,7 @@ window.GUE_GEO = {
 "siegburg, nordrhein-westfalen, germany":[50.79283,7.20708],
 "singapore , central singapore, singapore":[1.29598,103.77662],
 "singapore , singapore":[1.28992,103.85191],
+"singapore , south west, singapore":[1.46048,103.80615],
 "singapore, central singapore, singapore":[1.29598,103.77662],
 "singapore, singapore":[1.28992,103.85191],
 "siracusa, siracusa, italy":[37.03158,15.21243],

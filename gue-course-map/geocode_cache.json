@@ -3273,5 +3273,14 @@
   "matched_query": "praslin, seychelles",
   "approx": false,
   "verified": false
+ },
+ "singapore , south west, singapore": {
+  "lat": 1.4604759,
+  "lng": 103.8061529,
+  "display": "Sumitomo Bakelite Singapore, Admiralty Road West, Senoko South, Senoko, Sembawang, North Region, Singapore, 758096, Singapore",
+  "country": "sg",
+  "matched_query": "singapore , south west, singapore",
+  "approx": false,
+  "verified": true
  }
 }
