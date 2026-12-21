@@ -1,69 +1,6 @@
 {
- "updated": "2026-12-20T20:42:44Z",
+ "updated": "2026-12-21T23:47:53Z",
  "classes": [
-  {
-   "cid": "35710",
-   "course": "DPV Diver 1",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37739",
-   "course": "Drysuit Primer",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "shanghai, Shanghai, China",
-   "instructor": "Feiming Cheng",
-   "instructor_id": "68591"
-  },
-  {
-   "cid": "37698",
-   "course": "GUE Performance Diver",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "High Springs, Florida, United States",
-   "instructor": "Jon Kieren",
-   "instructor_id": "13618"
-  },
-  {
-   "cid": "37422",
-   "course": "GUE Performance Diver",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
-   "instructor": "Ivo Chiarino",
-   "instructor_id": "21332"
-  },
-  {
-   "cid": "37694",
-   "course": "Open Water Diver",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "Bangkok, Bangkok , Thailand",
-   "instructor": "Sanya Lohitnavy",
-   "instructor_id": "3674"
-  },
-  {
-   "cid": "37906",
-   "course": "Technical Diver 1",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "LAPULAPU, Cebu, Philippines",
-   "instructor": "Lee Jong Moon",
-   "instructor_id": "20356"
-  },
-  {
-   "cid": "38070",
-   "course": "Upgrade to GUE Basic Fundamentals",
-   "date": "December 21, 2026",
-   "iso": "2026-12-21",
-   "location": "Singapore , South West, Singapore",
-   "instructor": "Jimmy Choo",
-   "instructor_id": "15307"
-  },
   {
    "cid": "37471",
    "course": "Drysuit Primer",
@@ -927,6 +864,15 @@
    "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "38076",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 14, 2027",
+   "iso": "2027-01-14",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
   },
   {
    "cid": "36606",
@@ -2198,42 +2144,6 @@
    "instructor_id": "27215"
   },
   {
-   "cid": "36927",
-   "course": "GUE Basic Fundamentals",
-   "date": "February 22, 2027",
-   "iso": "2027-02-22",
-   "location": "Malta, Malta",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
-  },
-  {
-   "cid": "36926",
-   "course": "GUE Technical Fundamentals",
-   "date": "February 22, 2027",
-   "iso": "2027-02-22",
-   "location": "Malta, Malta",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
-  },
-  {
-   "cid": "36929",
-   "course": "Master Diver",
-   "date": "February 22, 2027",
-   "iso": "2027-02-22",
-   "location": "Malta o. Dahab, Malta",
-   "instructor": "Keith Kreitner",
-   "instructor_id": "12073"
-  },
-  {
-   "cid": "36928",
-   "course": "Technical Diver 1",
-   "date": "February 22, 2027",
-   "iso": "2027-02-22",
-   "location": "Malta o. Dahab, Malta",
-   "instructor": "Keith Kreitner",
-   "instructor_id": "12073"
-  },
-  {
    "cid": "37437",
    "course": "Technical Diver 1",
    "date": "February 23, 2027",
@@ -2367,6 +2277,15 @@
    "location": "Dahab, Egypt",
    "instructor": "Willem Takens",
    "instructor_id": "19412"
+  },
+  {
+   "cid": "38074",
+   "course": "GUE Technical Fundamentals",
+   "date": "March 1, 2027",
+   "iso": "2027-03-01",
+   "location": "Dahab, Egypt",
+   "instructor": "Rick Van Beerendonk",
+   "instructor_id": "21650"
   },
   {
    "cid": "37551",
@@ -2531,15 +2450,6 @@
    "instructor_id": "26064"
   },
   {
-   "cid": "36932",
-   "course": "GUE Basic Fundamentals",
-   "date": "March 8, 2027",
-   "iso": "2027-03-08",
-   "location": "tbd, Malta",
-   "instructor": "Keith Kreitner",
-   "instructor_id": "12073"
-  },
-  {
    "cid": "37178",
    "course": "GUE Technical Fundamentals",
    "date": "March 8, 2027",
@@ -2558,29 +2468,11 @@
    "instructor_id": "25255"
   },
   {
-   "cid": "37629",
-   "course": "GUE Technical Fundamentals",
-   "date": "March 8, 2027",
-   "iso": "2027-03-08",
-   "location": "tbd, Malta",
-   "instructor": "Keith Kreitner",
-   "instructor_id": "12073"
-  },
-  {
    "cid": "36931",
    "course": "Master Diver",
    "date": "March 8, 2027",
    "iso": "2027-03-08",
-   "location": "tbd, Malta",
-   "instructor": "Keith Kreitner",
-   "instructor_id": "12073"
-  },
-  {
-   "cid": "36930",
-   "course": "Technical Diver 1",
-   "date": "March 8, 2027",
-   "iso": "2027-03-08",
-   "location": "tbd, Malta",
+   "location": "St. Julians, Malta",
    "instructor": "Keith Kreitner",
    "instructor_id": "12073"
   },
@@ -2882,6 +2774,15 @@
    "instructor_id": "11724"
   },
   {
+   "cid": "36928",
+   "course": "Technical Diver 1",
+   "date": "March 23, 2027",
+   "iso": "2027-03-23",
+   "location": "Malta , Malta",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
+  },
+  {
    "cid": "37784",
    "course": "CCR Technical Diver 2",
    "date": "March 24, 2027",
@@ -2891,6 +2792,15 @@
    "instructor_id": "18431"
   },
   {
+   "cid": "36932",
+   "course": "GUE Basic Fundamentals",
+   "date": "March 24, 2027",
+   "iso": "2027-03-24",
+   "location": "St. Julians, Malta",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
+  },
+  {
    "cid": "37589",
    "course": "GUE Technical Fundamentals",
    "date": "March 24, 2027",
@@ -2898,6 +2808,15 @@
    "location": "Bangkok, Bangkok , Thailand",
    "instructor": "Sanya Lohitnavy",
    "instructor_id": "3674"
+  },
+  {
+   "cid": "37629",
+   "course": "GUE Technical Fundamentals",
+   "date": "March 24, 2027",
+   "iso": "2027-03-24",
+   "location": "St. Julians, Malta",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
   },
   {
    "cid": "35608",
@@ -3854,6 +3773,15 @@
    "instructor_id": "12073"
   },
   {
+   "cid": "38073",
+   "course": "GUE Basic Fundamentals",
+   "date": "May 7, 2027",
+   "iso": "2027-05-07",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
+  },
+  {
    "cid": "37236",
    "course": "GUE Basic Fundamentals",
    "date": "May 7, 2027",
@@ -4581,6 +4509,15 @@
    "location": "Hengchun, PingTung County, Taiwan",
    "instructor": "Liu Yen Chun",
    "instructor_id": "27215"
+  },
+  {
+   "cid": "38072",
+   "course": "Cave Diver 1",
+   "date": "July 5, 2027",
+   "iso": "2027-07-05",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
   },
   {
    "cid": "30799",

@@ -3282,5 +3282,24 @@
   "matched_query": "singapore , south west, singapore",
   "approx": false,
   "verified": true
+ },
+ "malta , malta": {
+  "lat": 35.9022113,
+  "lng": 14.4137381,
+  "display": "Malta",
+  "country": "mt",
+  "matched_query": "malta , malta",
+  "approx": false,
+  "verified": true
+ },
+ "st. julians, malta": {
+  "lat": 35.9199225,
+  "lng": 14.4877119,
+  "display": "San Ġiljan, Reġjun tal-Lvant, Malta",
+  "country": "mt",
+  "matched_query": "st julian's, malta",
+  "approx": false,
+  "verified": true,
+  "alias_of": "st. julian's, malta"
  }
 }
