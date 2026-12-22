@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-21T23:47:53Z",
+ "updated": "2026-12-22T22:24:59Z",
  "classes": [
-  {
-   "cid": "37471",
-   "course": "Drysuit Primer",
-   "date": "December 22, 2026",
-   "iso": "2026-12-22",
-   "location": "Kralendijk, Bonaire",
-   "instructor": "Douwe Musch",
-   "instructor_id": "67329"
-  },
-  {
-   "cid": "36741",
-   "course": "GUE Performance Diver",
-   "date": "December 22, 2026",
-   "iso": "2026-12-22",
-   "location": "Singapore, Central Singapore, Singapore",
-   "instructor": "Coral Chua",
-   "instructor_id": "75313"
-  },
-  {
-   "cid": "36943",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 22, 2026",
-   "iso": "2026-12-22",
-   "location": "Pintung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
-  },
-  {
-   "cid": "37789",
-   "course": "Technical Diver 2",
-   "date": "December 22, 2026",
-   "iso": "2026-12-22",
-   "location": "Dahab, Egypt",
-   "instructor": "Ricardo Constantino",
-   "instructor_id": "1591"
-  },
   {
    "cid": "38058",
    "course": "GUE Performance Diver",
@@ -92,15 +56,6 @@
    "instructor_id": "17461"
   },
   {
-   "cid": "25781",
-   "course": "Cave Diver 1",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
    "cid": "35712",
    "course": "Cave Diver 2",
    "date": "December 26, 2026",
@@ -108,15 +63,6 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
-  },
-  {
-   "cid": "36234",
-   "course": "Cave Diver 2",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
   },
   {
    "cid": "37740",
@@ -488,15 +434,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "36483",
-   "course": "Cave Diver 2",
-   "date": "January 4, 2027",
-   "iso": "2027-01-04",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
    "cid": "34740",
    "course": "GUE Performance Diver",
    "date": "January 4, 2027",
@@ -594,6 +531,15 @@
    "location": "Athens, Greece",
    "instructor": "Nikos Vardakas",
    "instructor_id": "1991"
+  },
+  {
+   "cid": "38079",
+   "course": "BLS-D & Oxygen First Aid",
+   "date": "January 8, 2027",
+   "iso": "2027-01-08",
+   "location": "Geneva, Geneva, Switzerland",
+   "instructor": "Maximilian Fahr",
+   "instructor_id": "66486"
   },
   {
    "cid": "37425",
@@ -704,6 +650,15 @@
    "instructor_id": "15389"
   },
   {
+   "cid": "38080",
+   "course": "Rescue Primer",
+   "date": "January 9, 2027",
+   "iso": "2027-01-09",
+   "location": "Geneva, Geneva, Switzerland",
+   "instructor": "Maximilian Fahr",
+   "instructor_id": "66486"
+  },
+  {
    "cid": "38030",
    "course": "Upgrade to GUE Technical Fundamentals",
    "date": "January 9, 2027",
@@ -740,6 +695,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "25781",
+   "course": "Cave Diver 1",
+   "date": "January 10, 2027",
+   "iso": "2027-01-10",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
    "cid": "37005",
    "course": "Cave Diver 2",
    "date": "January 10, 2027",
@@ -747,6 +711,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Fred Devos",
    "instructor_id": "1026"
+  },
+  {
+   "cid": "36234",
+   "course": "Cave Diver 2",
+   "date": "January 10, 2027",
+   "iso": "2027-01-10",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "37933",
@@ -821,6 +794,15 @@
    "instructor_id": "71865"
   },
   {
+   "cid": "38099",
+   "course": "GUE Basic Fundamentals",
+   "date": "January 12, 2027",
+   "iso": "2027-01-12",
+   "location": "St. Julian, Malta",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
    "cid": "37769",
    "course": "GUE Performance Diver",
    "date": "January 12, 2027",
@@ -837,15 +819,6 @@
    "location": "Dahab, Janub Sina', Egypt",
    "instructor": "Ahmed Hagi",
    "instructor_id": "69051"
-  },
-  {
-   "cid": "36228",
-   "course": "Cave Diver 2",
-   "date": "January 13, 2027",
-   "iso": "2027-01-13",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
   },
   {
    "cid": "37852",
@@ -1109,6 +1082,15 @@
    "instructor_id": "7698"
   },
   {
+   "cid": "38077",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 19, 2027",
+   "iso": "2027-01-19",
+   "location": "Tulum, Mexico",
+   "instructor": "Sabine Sidi-Ali",
+   "instructor_id": "27088"
+  },
+  {
    "cid": "37802",
    "course": "Advanced Open Water Diver",
    "date": "January 22, 2027",
@@ -1343,6 +1325,15 @@
    "instructor_id": "13875"
   },
   {
+   "cid": "37903",
+   "course": "CCR Fundamentals: Symbios",
+   "date": "January 29, 2027",
+   "iso": "2027-01-29",
+   "location": "Victoria, British Columbia, Canada",
+   "instructor": "Jason Cook",
+   "instructor_id": "24473"
+  },
+  {
    "cid": "37750",
    "course": "Cave Diver 2",
    "date": "January 29, 2027",
@@ -1379,15 +1370,6 @@
    "instructor_id": "19412"
   },
   {
-   "cid": "37903",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "January 30, 2027",
-   "iso": "2027-01-30",
-   "location": "Victoria, British Columbia, Canada",
-   "instructor": "Jason Cook",
-   "instructor_id": "24473"
-  },
-  {
    "cid": "25898",
    "course": "Cave Diver 1",
    "date": "January 30, 2027",
@@ -1422,6 +1404,15 @@
    "location": "Sydney, New South Wales, Australia",
    "instructor": "Sebastien Landat",
    "instructor_id": "22757"
+  },
+  {
+   "cid": "38085",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "January 31, 2027",
+   "iso": "2027-01-31",
+   "location": "tbd, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
   },
   {
    "cid": "37462",
@@ -1593,6 +1584,15 @@
    "location": "Schwetzingen, Baden-Württemberg, Germany",
    "instructor": "Esther Trösch",
    "instructor_id": "64918"
+  },
+  {
+   "cid": "38081",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "February 6, 2027",
+   "iso": "2027-02-06",
+   "location": "Athens, Greece",
+   "instructor": "Nikos Vardakas",
+   "instructor_id": "1991"
   },
   {
    "cid": "37219",
@@ -2639,6 +2639,15 @@
    "instructor_id": "11724"
   },
   {
+   "cid": "38083",
+   "course": "BLS-D & Oxygen First Aid",
+   "date": "March 19, 2027",
+   "iso": "2027-03-19",
+   "location": "Norderstedt/Hamburg, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
+  },
+  {
    "cid": "38000",
    "course": "Cave Diver 1",
    "date": "March 19, 2027",
@@ -2691,6 +2700,15 @@
    "location": "Cabo de Palos , Spain",
    "instructor": "Ricardo Constantino",
    "instructor_id": "1591"
+  },
+  {
+   "cid": "38084",
+   "course": "Gas Blender",
+   "date": "March 20, 2027",
+   "iso": "2027-03-20",
+   "location": "Norderstedt/Hamburg, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
   },
   {
    "cid": "36009",
@@ -3071,6 +3089,15 @@
    "instructor_id": "14087"
   },
   {
+   "cid": "36483",
+   "course": "Cave Diver 2",
+   "date": "April 4, 2027",
+   "iso": "2027-04-04",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
    "cid": "37130",
    "course": "CCR Fundamentals: Symbios",
    "date": "April 5, 2027",
@@ -3125,11 +3152,11 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "37743",
+   "cid": "38090",
    "course": "Drysuit Primer",
    "date": "April 8, 2027",
    "iso": "2027-04-08",
-   "location": "Leipzig, Sachsen, Germany",
+   "location": "Hemmoor, Germany",
    "instructor": "Kaddi Vogel",
    "instructor_id": "71865"
   },
@@ -3143,6 +3170,33 @@
    "instructor_id": "9662"
   },
   {
+   "cid": "38089",
+   "course": "Upgrade to GUE Basic Fundamentals",
+   "date": "April 8, 2027",
+   "iso": "2027-04-08",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
+   "cid": "38082",
+   "course": "BLS-D & Oxygen First Aid",
+   "date": "April 9, 2027",
+   "iso": "2027-04-09",
+   "location": "Hemmoor, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
+  },
+  {
+   "cid": "38087",
+   "course": "DPV Diver 1",
+   "date": "April 9, 2027",
+   "iso": "2027-04-09",
+   "location": "Hemmoor, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
+  },
+  {
    "cid": "37228",
    "course": "DPV Diver 1",
    "date": "April 9, 2027",
@@ -3150,6 +3204,15 @@
    "location": "Vinkeveen, Netherlands",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
+  },
+  {
+   "cid": "37743",
+   "course": "Drysuit Primer",
+   "date": "April 9, 2027",
+   "iso": "2027-04-09",
+   "location": "Leipzig, Sachsen, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
   },
   {
    "cid": "37845",
@@ -3161,13 +3224,31 @@
    "instructor_id": "68425"
   },
   {
-   "cid": "37742",
-   "course": "GUE Performance Diver",
+   "cid": "38088",
+   "course": "Upgrade to GUE Basic Fundamentals",
    "date": "April 9, 2027",
    "iso": "2027-04-09",
-   "location": "Leipzig, Sachsen, Germany",
+   "location": "Leipzig, Germany",
    "instructor": "Kaddi Vogel",
    "instructor_id": "71865"
+  },
+  {
+   "cid": "38078",
+   "course": "Doubles Primer",
+   "date": "April 10, 2027",
+   "iso": "2027-04-10",
+   "location": "Bohol, Philippines",
+   "instructor": "Gemma Thomas",
+   "instructor_id": "11724"
+  },
+  {
+   "cid": "37742",
+   "course": "GUE Performance Diver",
+   "date": "April 10, 2027",
+   "iso": "2027-04-10",
+   "location": "Leipzig, Sachsen, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
   },
   {
    "cid": "38057",
@@ -3177,6 +3258,15 @@
    "location": "Kressbronn am Bodensee, Baden-Württemberg, Germany",
    "instructor": "Oliver Reimer",
    "instructor_id": "15479"
+  },
+  {
+   "cid": "38086",
+   "course": "Rescue Primer",
+   "date": "April 10, 2027",
+   "iso": "2027-04-10",
+   "location": "Hemmoor, Germany",
+   "instructor": "Keith Kreitner",
+   "instructor_id": "12073"
   },
   {
    "cid": "26635",
@@ -3213,15 +3303,6 @@
    "location": "Dormagen, Germany",
    "instructor": "Sebastian Von Koss",
    "instructor_id": "20802"
-  },
-  {
-   "cid": "37744",
-   "course": "Upgrade to GUE Basic Fundamentals",
-   "date": "April 11, 2027",
-   "iso": "2027-04-11",
-   "location": "Leipzig, Sachsen, Germany",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
   },
   {
    "cid": "37913",
@@ -3852,15 +3933,6 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
-  },
-  {
-   "cid": "37631",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "May 9, 2027",
-   "iso": "2027-05-09",
-   "location": "Hemmoor, Germany",
-   "instructor": "Kaddi Vogel",
-   "instructor_id": "71865"
   },
   {
    "cid": "37503",
@@ -4502,6 +4574,15 @@
    "instructor_id": "27215"
   },
   {
+   "cid": "38091",
+   "course": "GUE Basic Fundamentals",
+   "date": "July 2, 2027",
+   "iso": "2027-07-02",
+   "location": "Leipzig, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
    "cid": "38007",
    "course": "GUE Technical Fundamentals",
    "date": "July 2, 2027",
@@ -4509,6 +4590,24 @@
    "location": "Hengchun, PingTung County, Taiwan",
    "instructor": "Liu Yen Chun",
    "instructor_id": "27215"
+  },
+  {
+   "cid": "38092",
+   "course": "GUE Performance Diver",
+   "date": "July 3, 2027",
+   "iso": "2027-07-03",
+   "location": "Leipzig, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
+   "cid": "38093",
+   "course": "Upgrade to GUE Basic Fundamentals",
+   "date": "July 4, 2027",
+   "iso": "2027-07-04",
+   "location": "Leipzig, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
   },
   {
    "cid": "38072",
@@ -4736,6 +4835,33 @@
    "instructor_id": "2458"
   },
   {
+   "cid": "38095",
+   "course": "GUE Basic Fundamentals",
+   "date": "August 26, 2027",
+   "iso": "2027-08-26",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
+   "cid": "38094",
+   "course": "GUE Performance Diver",
+   "date": "August 26, 2027",
+   "iso": "2027-08-26",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
+   "cid": "38096",
+   "course": "GUE Technical Fundamentals",
+   "date": "August 26, 2027",
+   "iso": "2027-08-26",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
    "cid": "36020",
    "course": "Technical Diver 1",
    "date": "August 28, 2027",
@@ -4743,6 +4869,24 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "38097",
+   "course": "Upgrade to GUE Basic Fundamentals",
+   "date": "August 28, 2027",
+   "iso": "2027-08-28",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
+  },
+  {
+   "cid": "38098",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "August 29, 2027",
+   "iso": "2027-08-29",
+   "location": "Hemmoor, Germany",
+   "instructor": "Kaddi Vogel",
+   "instructor_id": "71865"
   },
   {
    "cid": "33773",
@@ -5103,6 +5247,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "36228",
+   "course": "Cave Diver 2",
+   "date": "December 12, 2027",
+   "iso": "2027-12-12",
+   "location": "Puerto Aventuras, Quintana Roo, Mexico",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "37162",
