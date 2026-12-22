@@ -435,7 +435,7 @@ tr.cve-hover-match td { background: var(--cve-match-bg) !important; }
 
 <script>
 const DATA = [];
-const DATA_UPDATED = "2026-12-17T00:58:18Z";
+const DATA_UPDATED = "2026-12-22T01:40:11Z";
 DATA.push({r:"iOS 26.2 / iPadOS 26.2",os:"ios",d:"12 Dec 2025",v:[
   {c:"App Store",desc:"An app may be able to access sensitive payment tokens. A permissions issue was addressed with additional restrictions",cve:["CVE-2025-46288"]},
   {c:"AppleJPEG",desc:"Processing a file may lead to memory corruption. The issue was addressed with improved bounds checks",cve:["CVE-2025-43539"]},
@@ -9828,6 +9828,33 @@ DATA.push({r:"iPadOS 26.7.4",os:"ios",d:"14 Dec 2026",v:[
   {c:"WebKit",desc:"Opening a maliciously crafted webarchive file may lead to universal cross-site scripting. A logic issue was addressed with improved state management. WebKit Bugzilla: 318271",cve:["CVE-2026-86898"]},
   {c:"Wi-Fi",desc:"An attacker in physical proximity may be able to corrupt process memory. The issue was addressed with improved memory handling",cve:["CVE-2026-86980"]},
   {c:"Wi-Fi",desc:"An attacker in physical proximity may be able to corrupt process memory. An out-of-bounds write issue was addressed with improved bounds checking",cve:["CVE-2026-132526"]},
+]});
+DATA.push({r:"macOS Sonoma 14.8.10",os:"macos",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"macOS Sequoia 15.8.5",os:"macos",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"macOS Tahoe 26.7.5",os:"macos",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"macOS Golden Gate 27.3.1",os:"macos",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+  {c:"WebKit",desc:"A website may be able to determine a user\'s IP address with Private Relay turned on. An information disclosure issue was addressed with improved state management. WebKit Bugzilla: 336615",cve:["CVE-2026-145443"]},
+]});
+DATA.push({r:"iPadOS 17.7.12",os:"ios",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"iOS 18.7.13 / iPadOS 18.7.13",os:"ios",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"iPadOS 26.7.5",os:"ios",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+]});
+DATA.push({r:"iOS 27.3.1 / iPadOS 27.3.1",os:"ios",d:"21 Dec 2026",v:[
+  {c:"boringssl",desc:"An attacker in a privileged network position may be able to intercept network traffic. A certificate validation issue was addressed with improved certificate validation",cve:["CVE-2026-114015"]},
+  {c:"MobileBackup",desc:"Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3. The issue was addressed by restricting folders where SQLite databases are processed during backup",cve:["CVE-2026-145459"]},
+  {c:"WebKit",desc:"A website may be able to determine a user\'s IP address with Private Relay turned on. An information disclosure issue was addressed with improved state management. WebKit Bugzilla: 336615",cve:["CVE-2026-145443"]},
 ]});
 </script>
 <script>
