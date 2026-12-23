@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-22T22:24:59Z",
+ "updated": "2026-12-23T22:08:31Z",
  "classes": [
-  {
-   "cid": "38058",
-   "course": "GUE Performance Diver",
-   "date": "December 23, 2026",
-   "iso": "2026-12-23",
-   "location": "Sydney, New South Wales, Australia",
-   "instructor": "Duncan Paterson",
-   "instructor_id": "18320"
-  },
-  {
-   "cid": "37528",
-   "course": "Navigation Primer",
-   "date": "December 23, 2026",
-   "iso": "2026-12-23",
-   "location": "Singapore , Singapore",
-   "instructor": "Gemma Thomas",
-   "instructor_id": "11724"
-  },
   {
    "cid": "37828",
    "course": "Drysuit Primer",
@@ -1568,6 +1550,15 @@
    "instructor_id": "3674"
   },
   {
+   "cid": "38100",
+   "course": "Drysuit Primer",
+   "date": "February 5, 2027",
+   "iso": "2027-02-05",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
+  },
+  {
    "cid": "37839",
    "course": "GUE Performance Diver",
    "date": "February 5, 2027",
@@ -2018,6 +2009,15 @@
    "instructor_id": "73430"
   },
   {
+   "cid": "38101",
+   "course": "Upgrade to GUE Technical Fundamentals",
+   "date": "February 17, 2027",
+   "iso": "2027-02-17",
+   "location": "Playa del Carmen, Quintana Roo, Mexico",
+   "instructor": "Emőke Wagner",
+   "instructor_id": "20747"
+  },
+  {
    "cid": "37748",
    "course": "Cave Diver 1",
    "date": "February 18, 2027",
@@ -2097,6 +2097,15 @@
    "location": "ELITE DIVERS INTERNATIONAL | Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "38105",
+   "course": "Cave Diver 1",
+   "date": "February 22, 2027",
+   "iso": "2027-02-22",
+   "location": "High Springs , Florida, United States",
+   "instructor": "Stretch Aaron Altenhein",
+   "instructor_id": "10004"
   },
   {
    "cid": "37560",
@@ -2421,15 +2430,6 @@
    "location": "Tulamben, Bali, Indonesia",
    "instructor": "Coral Chua",
    "instructor_id": "75313"
-  },
-  {
-   "cid": "36692",
-   "course": "GUE Technical Fundamentals",
-   "date": "March 6, 2027",
-   "iso": "2027-03-06",
-   "location": "Honolulu, Hawaii, United States",
-   "instructor": "Stretch Aaron Altenhein",
-   "instructor_id": "10004"
   },
   {
    "cid": "37599",
@@ -2873,6 +2873,15 @@
    "instructor_id": "20747"
   },
   {
+   "cid": "38102",
+   "course": "Drysuit Primer",
+   "date": "March 27, 2027",
+   "iso": "2027-03-27",
+   "location": "foshan, Guangdong, China",
+   "instructor": "Huang Weiqi",
+   "instructor_id": "23052"
+  },
+  {
    "cid": "37746",
    "course": "GUE Technical Fundamentals",
    "date": "March 27, 2027",
@@ -3231,6 +3240,15 @@
    "location": "Leipzig, Germany",
    "instructor": "Kaddi Vogel",
    "instructor_id": "71865"
+  },
+  {
+   "cid": "38104",
+   "course": "CCR Technical Diver 1: JJ-CCR",
+   "date": "April 10, 2027",
+   "iso": "2027-04-10",
+   "location": "Cebu, Cebu, Philippines",
+   "instructor": "Kirill A. Egorov",
+   "instructor_id": "1411"
   },
   {
    "cid": "38078",
@@ -4817,6 +4835,15 @@
    "instructor_id": "7698"
   },
   {
+   "cid": "38103",
+   "course": "DPV Diver 1",
+   "date": "August 21, 2027",
+   "iso": "2027-08-21",
+   "location": "Schwetzingen,",
+   "instructor": "Christof Müller-Schmahl",
+   "instructor_id": "65203"
+  },
+  {
    "cid": "35119",
    "course": "Technical Diver 1",
    "date": "August 22, 2027",
@@ -5013,6 +5040,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "38106",
+   "course": "GUE Technical Fundamentals",
+   "date": "September 30, 2027",
+   "iso": "2027-09-30",
+   "location": "Honoratka, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "36225",

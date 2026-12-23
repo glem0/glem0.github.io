@@ -305,6 +305,7 @@ window.GUE_GEO = {
 "schneverdingen, hemmoor, niedersachsen, germany":[53.11878,9.78735],
 "schwetzingen , baden-württemberg, germany":[49.38329,8.57351],
 "schwetzingen , hessen, germany":[49.38329,8.57351],
+"schwetzingen,":[49.38329,8.57351],
 "schwetzingen, baden-württemberg, germany":[49.38329,8.57351],
 "schwetzingen, germany":[49.38329,8.57351],
 "scuba academie vinkeveen, netherlands, utrecht, netherlands":[52.21532,4.93481],

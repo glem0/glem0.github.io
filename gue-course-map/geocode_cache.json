@@ -3337,5 +3337,14 @@
   "matched_query": "tulum, mexico",
   "approx": false,
   "verified": true
+ },
+ "schwetzingen,": {
+  "lat": 49.3832919,
+  "lng": 8.5735135,
+  "display": "Schwetzingen, Rhein-Neckar-Kreis, Baden-Württemberg, 68782, Deutschland",
+  "country": "de",
+  "matched_query": "schwetzingen,",
+  "approx": false,
+  "verified": false
  }
 }
