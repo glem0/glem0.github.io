@@ -776,8 +776,8 @@
         },
         "properties": {
           "id": "6c79de5b-7c82-48bc-91df-318374838a43",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Clontarf Pool"
         },
@@ -1558,8 +1558,8 @@
         },
         "properties": {
           "id": "3397c49e-fd59-4b4f-a2d6-57c2a08450a6",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Gurney Crescent Baths"
         },
@@ -1645,7 +1645,7 @@
           "id": "4f626874-5276-48e7-8bd2-1d8976908cc5",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Horderns Beach"
         },
         "type": "Feature"
@@ -2221,8 +2221,8 @@
         },
         "properties": {
           "id": "8d14d393-3cf7-43bd-86d4-a03190b323d1",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Likely",
           "siteName": "Merewether Beach"
         },
@@ -2357,8 +2357,8 @@
         },
         "properties": {
           "id": "18141cd1-d0ef-4858-b22a-3fcc5c84f604",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Murray Rose Pool"
         },
@@ -2629,8 +2629,8 @@
         },
         "properties": {
           "id": "3f60c91f-138b-4230-953f-b668e88a2635",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Northbridge Baths"
         },
@@ -2884,8 +2884,8 @@
         },
         "properties": {
           "id": "95c134b2-a834-4651-865c-03f6c9f4a54e",
-          "latestResult": "Poor",
-          "latestResultRating": 2,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Unlikely",
           "siteName": "Queenscliff Beach"
         },
@@ -3479,8 +3479,8 @@
         },
         "properties": {
           "id": "e76d87f3-90d9-47aa-b71f-90cda6b6374b",
-          "latestResult": "Good",
-          "latestResultRating": 4,
+          "latestResult": "Fair",
+          "latestResultRating": 3,
           "pollutionForecast": "Unlikely",
           "siteName": "Swansea Heads Little Beach"
         },
@@ -3904,8 +3904,8 @@
         },
         "properties": {
           "id": "aaaefe71-5959-40e0-a3a0-a620e8bb49ce",
-          "latestResult": "Fair",
-          "latestResultRating": 3,
+          "latestResult": "Good",
+          "latestResultRating": 4,
           "pollutionForecast": "Possible",
           "siteName": "Watsons Bay"
         },
