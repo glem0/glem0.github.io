@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-23T22:08:31Z",
+ "updated": "2026-12-24T22:09:45Z",
  "classes": [
-  {
-   "cid": "37828",
-   "course": "Drysuit Primer",
-   "date": "December 24, 2026",
-   "iso": "2026-12-24",
-   "location": "Foshan, Guangdong, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37583",
-   "course": "GUE Performance Diver",
-   "date": "December 24, 2026",
-   "iso": "2026-12-24",
-   "location": "Bangkok, Bangkok , Thailand",
-   "instructor": "Sanya Lohitnavy",
-   "instructor_id": "3674"
-  },
   {
    "cid": "37829",
    "course": "GUE Performance Diver",
@@ -45,6 +27,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "38109",
+   "course": "Doubles Primer",
+   "date": "December 26, 2026",
+   "iso": "2026-12-26",
+   "location": "Beijing, Beijing, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "37740",
@@ -90,6 +81,15 @@
    "location": "yangyang-gun, Kangwon-do, Korea (South)",
    "instructor": "Youngwoo Seo",
    "instructor_id": "16137"
+  },
+  {
+   "cid": "38110",
+   "course": "Drysuit Primer",
+   "date": "December 27, 2026",
+   "iso": "2026-12-27",
+   "location": "Beijing, Beijing, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
   },
   {
    "cid": "37741",
@@ -947,6 +947,15 @@
    "instructor_id": "1026"
   },
   {
+   "cid": "38108",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 17, 2027",
+   "iso": "2027-01-17",
+   "location": "Incheon / Yangyang , Korea (South)",
+   "instructor": "Kyungsoo Kim",
+   "instructor_id": "14654"
+  },
+  {
    "cid": "36755",
    "course": "Upgrade to CCR Tech 1: JJ-CCR",
    "date": "January 17, 2027",
@@ -1296,6 +1305,15 @@
    "location": "Gdańsk, Poland",
    "instructor": "Bartek Trzcinski",
    "instructor_id": "25915"
+  },
+  {
+   "cid": "38111",
+   "course": "Doubles Primer",
+   "date": "January 28, 2027",
+   "iso": "2027-01-28",
+   "location": "Singapore, Central Singapore, Singapore",
+   "instructor": "Coral Chua",
+   "instructor_id": "75313"
   },
   {
    "cid": "37525",
@@ -2054,15 +2072,6 @@
    "instructor_id": "9662"
   },
   {
-   "cid": "37055",
-   "course": "Cave Diver 1",
-   "date": "February 21, 2027",
-   "iso": "2027-02-21",
-   "location": "Wakatobi, Indonesia",
-   "instructor": "Per Normark",
-   "instructor_id": "19962"
-  },
-  {
    "cid": "37491",
    "course": "Cave Diver 1",
    "date": "February 21, 2027",
@@ -2720,24 +2729,6 @@
    "instructor_id": "1591"
   },
   {
-   "cid": "36920",
-   "course": "Cave Diver 1",
-   "date": "March 21, 2027",
-   "iso": "2027-03-21",
-   "location": "Gramat, France",
-   "instructor": "Irene Homberger",
-   "instructor_id": "13377"
-  },
-  {
-   "cid": "35691",
-   "course": "Cave Diver 1",
-   "date": "March 21, 2027",
-   "iso": "2027-03-21",
-   "location": "PA, Mexico",
-   "instructor": "Per Normark",
-   "instructor_id": "19962"
-  },
-  {
    "cid": "37317",
    "course": "CCR Fundamentals: JJ-CCR",
    "date": "March 22, 2027",
@@ -2790,6 +2781,15 @@
    "location": "Tioman, Malaysia",
    "instructor": "Gemma Thomas",
    "instructor_id": "11724"
+  },
+  {
+   "cid": "38112",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "March 23, 2027",
+   "iso": "2027-03-23",
+   "location": "Dąbrowa Duża, Poland",
+   "instructor": "Per Normark",
+   "instructor_id": "19962"
   },
   {
    "cid": "36928",
@@ -2961,6 +2961,15 @@
    "location": "Third Dimension Diving, Tulum, Quintana Roo, Mexico",
    "instructor": "Ivo Chiarino",
    "instructor_id": "21332"
+  },
+  {
+   "cid": "38113",
+   "course": "DPV Diver 1",
+   "date": "March 30, 2027",
+   "iso": "2027-03-30",
+   "location": "Dąbrowa Duża, Poland",
+   "instructor": "Per Normark",
+   "instructor_id": "19962"
   },
   {
    "cid": "35769",
@@ -3987,6 +3996,15 @@
    "location": "Playa DC - Elite Divers International, Quintana Roo, Mexico",
    "instructor": "Arthur Nguyen-Kim",
    "instructor_id": "26064"
+  },
+  {
+   "cid": "38107",
+   "course": "Technical Diver 1",
+   "date": "May 14, 2027",
+   "iso": "2027-05-14",
+   "location": "Los Angeles, California, United States",
+   "instructor": "Steven Millington",
+   "instructor_id": "4255"
   },
   {
    "cid": "38018",
@@ -5148,6 +5166,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
+  },
+  {
+   "cid": "38114",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "October 27, 2027",
+   "iso": "2027-10-27",
+   "location": "Venue to be decided with the participants, Sweden",
+   "instructor": "Per Normark",
+   "instructor_id": "19962"
   },
   {
    "cid": "30668",
