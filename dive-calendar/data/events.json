@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:06:46+11:00",
+ "generated_at": "2026-12-26T09:02:06+11:00",
  "timezone": "Australia/Sydney",
  "window": {
   "start": "2026-12-01",
@@ -29,7 +29,7 @@
    "short": "Dive Bondi",
    "url": "https://www.divebondi.com.au/dive-calendar",
    "status": "ok",
-   "event_count": 237
+   "event_count": 231
   },
   {
    "id": "divesydney",
@@ -307,38 +307,6 @@
    "description": "A$199.00"
   },
   {
-   "id": "divebondi-31aca76db625",
-   "source": "divebondi",
-   "title": "Guided Bushrangers Bay (sold out)",
-   "start": "2026-12-26T06:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-26&preferredTime=6%3A30+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-1f89ffca09d5",
-   "source": "divebondi",
-   "title": "Guided Shore Dive (sold out)",
-   "start": "2026-12-26T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-3948588d2647",
-   "source": "divebondi",
-   "title": "Refresher Course (sold out)",
-   "start": "2026-12-26T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433818&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-32b76b58bd8f",
-   "source": "divebondi",
-   "title": "PADI Advanced Open Water Course",
-   "start": "2026-12-26T08:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=422369&preferredDate=2026-12-26&preferredTime=8%3A00+AM&catalogId=597076"
-  },
-  {
    "id": "divecharters-74b0b7865c61",
    "source": "divecharters",
    "title": "8am Saturday Double Boat Dive - Departing 0730 Little Manly / 0745 Boarding Rose Bay Public Wharf",
@@ -348,25 +316,9 @@
    "description": "A$175.00 · Add on your hire gear during online booking and it will be onboard waiting for you. Online wavier & your dive buddy Guest Form must be completed at time of booking or can be completed via the BLUE TAB on your emailed booking invoice. Minimum Open Water certificate. Divers will less than 10 dives please give us a call (0417417295) to…"
   },
   {
-   "id": "divebondi-d51b384fa09f",
+   "id": "divebondi-c42385d62575",
    "source": "divebondi",
-   "title": "PADI Discover Scuba Diving Experience (sold out)",
-   "start": "2026-12-26T08:30+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=433267&preferredDate=2026-12-26&preferredTime=8%3A30+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-8e0aaa996855",
-   "source": "divebondi",
-   "title": "Guided Shore Dive (sold out)",
-   "start": "2026-12-26T09:00+11:00",
-   "all_day": false,
-   "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421393&preferredDate=2026-12-26&preferredTime=9%3A00+AM&catalogId=597076"
-  },
-  {
-   "id": "divebondi-cd2420efcda4",
-   "source": "divebondi",
-   "title": "Guided Bushrangers Bay",
+   "title": "Guided Bushrangers Bay (sold out)",
    "start": "2026-12-27T06:30+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=514873&preferredDate=2026-12-27&preferredTime=6%3A30+AM&catalogId=597076"
@@ -429,9 +381,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-27&preferredTime=10%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-c90209cf4033",
+   "id": "divesydney-c0d21722148d",
    "source": "divesydney",
-   "title": "Discover Scuba Diving - PADI (sold out)",
+   "title": "Discover Scuba Diving - PADI",
    "start": "2026-12-27T14:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-27&preferredTime=2%3A00+PM&catalogId=494484"
@@ -487,9 +439,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=464202&preferredDate=2026-12-28&preferredTime=9%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-290f01ec27db",
+   "id": "divesydney-411a605e79b1",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2026-12-28T10:00+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-28&preferredTime=10%3A00+AM&catalogId=494484"
@@ -519,9 +471,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2026-12-28&preferredTime=2%3A00+PM&catalogId=494484"
   },
   {
-   "id": "divesydney-73b3bd47f147",
+   "id": "divesydney-eebc5f7c8102",
    "source": "divesydney",
-   "title": "Snorkel Safari (sold out)",
+   "title": "Snorkel Safari",
    "start": "2026-12-28T14:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2026-12-28&preferredTime=2%3A30+PM&catalogId=494484"
@@ -843,9 +795,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466225&preferredDate=2027-01-02&preferredTime=10%3A00+AM&catalogId=494484"
   },
   {
-   "id": "divesydney-7913b7d393c4",
+   "id": "divesydney-be1952d45e03",
    "source": "divesydney",
-   "title": "Snorkel Safari",
+   "title": "Snorkel Safari (sold out)",
    "start": "2027-01-02T10:30+11:00",
    "all_day": false,
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=467869&preferredDate=2027-01-02&preferredTime=10%3A30+AM&catalogId=494484"
@@ -1046,9 +998,9 @@
    "url": "https://divecentremanly50.rezdy.com/chooseQuantity?productId=466753&preferredDate=2027-01-05&preferredTime=8%3A30+AM&catalogId=494484"
   },
   {
-   "id": "divebondi-a6409f975886",
+   "id": "divebondi-d7e296865082",
    "source": "divebondi",
-   "title": "PADI Open Water Diver Course",
+   "title": "PADI Open Water Diver Course (sold out)",
    "start": "2027-01-05T09:00+11:00",
    "all_day": false,
    "url": "https://divebondi.rezdy.com/chooseQuantity?productId=421382&preferredDate=2027-01-05&preferredTime=9%3A00+AM&catalogId=597076"
