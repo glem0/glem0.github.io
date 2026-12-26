@@ -30,7 +30,7 @@
           "id": "3271b4a4-73e7-4e4d-a34b-4863064de6a9",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Austinmer Beach"
         },
         "type": "Feature"
@@ -115,7 +115,7 @@
           "id": "c2d5eaf3-173d-4aa4-8fbc-7bfce5c637eb",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Bar Beach (Newcastle)"
         },
         "type": "Feature"
@@ -251,7 +251,7 @@
           "id": "f449678e-8a56-415b-a140-37b2f2895b35",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Birdie Beach"
         },
         "type": "Feature"
@@ -353,7 +353,7 @@
           "id": "405ce99c-7a0b-43f7-8d28-2ee0b65eebb5",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Bondi Beach"
         },
         "type": "Feature"
@@ -370,7 +370,7 @@
           "id": "897f43e5-7a78-43c2-84b9-ba418501c06b",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Box Beach"
         },
         "type": "Feature"
@@ -455,7 +455,7 @@
           "id": "4bfc4401-be05-4f5b-a930-817a48fa4b3a",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Budgewoi Beach"
         },
         "type": "Feature"
@@ -506,7 +506,7 @@
           "id": "1aba81aa-c38f-4452-9fce-13d0d86bc09e",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Burwood North Beach"
         },
         "type": "Feature"
@@ -523,7 +523,7 @@
           "id": "3f803844-0ac7-4f5d-bba4-a3b07cb20034",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Burwood South Beach"
         },
         "type": "Feature"
@@ -557,7 +557,7 @@
           "id": "6b3d7a0d-c0bd-4e51-81a3-1b247a99eb67",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Cabbage Tree Bay"
         },
         "type": "Feature"
@@ -1152,7 +1152,7 @@
           "id": "ead2c228-836e-40b5-9495-0485c25561da",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Dudley Beach"
         },
         "type": "Feature"
@@ -1305,7 +1305,7 @@
           "id": "5ed8968c-319d-49b9-add9-1254c94ac6cb",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Fingal Beach"
         },
         "type": "Feature"
@@ -1322,7 +1322,7 @@
           "id": "64a18d87-300e-4d29-83e6-0b48f374ad50",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Fishermans Beach"
         },
         "type": "Feature"
@@ -1390,7 +1390,7 @@
           "id": "2627d398-5bbf-4a11-856e-194bebbd7308",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Frazer Beach"
         },
         "type": "Feature"
@@ -1441,7 +1441,7 @@
           "id": "a4c7f46a-3bf4-4c2c-a141-7d49a0ba1484",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Glenrock Lagoon Beach"
         },
         "type": "Feature"
@@ -1475,7 +1475,7 @@
           "id": "d1aaf32a-1e10-4f67-8b96-25f5e3525073",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Gravelly Beach"
         },
         "type": "Feature"
@@ -1611,7 +1611,7 @@
           "id": "d169e938-63ac-4464-bd71-2a1ebb611738",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Hargraves Beach"
         },
         "type": "Feature"
@@ -1679,7 +1679,7 @@
           "id": "c6ced0d7-b3f4-4d4b-aefe-6cb3a132b886",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Jenny Dixon Beach"
         },
         "type": "Feature"
@@ -1713,7 +1713,7 @@
           "id": "aa2327bb-ce84-4eed-86f5-937eb5bddd33",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Jibbon Beach"
         },
         "type": "Feature"
@@ -1866,7 +1866,7 @@
           "id": "6b17bd98-1b4f-46d2-a6cd-e4287ff11c7b",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Lakes Beach"
         },
         "type": "Feature"
@@ -1900,7 +1900,7 @@
           "id": "3a08a3f8-001f-4caa-ab7a-b91a69927bd3",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Lighthouse Beach (Wyong)"
         },
         "type": "Feature"
@@ -2223,7 +2223,7 @@
           "id": "8d14d393-3cf7-43bd-86d4-a03190b323d1",
           "latestResult": "Fair",
           "latestResultRating": 3,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Merewether Beach"
         },
         "type": "Feature"
@@ -2325,7 +2325,7 @@
           "id": "dcaa6d83-f59f-463f-aae5-c687f4b0b5fb",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Mona Vale Beach"
         },
         "type": "Feature"
@@ -2410,7 +2410,7 @@
           "id": "43bbc43b-812e-464a-8fd7-57743e712279",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Newcastle Beach"
         },
         "type": "Feature"
@@ -2427,7 +2427,7 @@
           "id": "f81d4377-2a8e-4f39-9988-f94d9c95d9be",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Newport Beach"
         },
         "type": "Feature"
@@ -2461,7 +2461,7 @@
           "id": "da7262a6-484e-4b8c-97cc-66b900a9ae43",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Nobbys Beach"
         },
         "type": "Feature"
@@ -2495,7 +2495,7 @@
           "id": "f40362ee-ce75-4473-a7e5-cb8d062611fc",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "North Cronulla Beach"
         },
         "type": "Feature"
@@ -2699,7 +2699,7 @@
           "id": "1c31d57b-d6bd-40a7-90ba-005a452061d6",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "One Mile Beach"
         },
         "type": "Feature"
@@ -2835,7 +2835,7 @@
           "id": "7eff68fd-d7bd-4cdb-83a9-659ef4d4e184",
           "latestResult": "Poor",
           "latestResultRating": 2,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Port Kembla Beach"
         },
         "type": "Feature"
@@ -2937,7 +2937,7 @@
           "id": "aa48b082-3fb2-4915-a3e0-ddc83739f294",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Redhead Beach"
         },
         "type": "Feature"
@@ -3124,7 +3124,7 @@
           "id": "47b4add5-d037-4cc0-8fbb-af624f86a58a",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Shellharbour Beach"
         },
         "type": "Feature"
@@ -3243,7 +3243,7 @@
           "id": "f0f35527-e3a5-4ccd-a94b-499c7983560a",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Soldiers Beach"
         },
         "type": "Feature"
@@ -3277,7 +3277,7 @@
           "id": "b0513e57-bc00-46c6-b560-20d9a2207c35",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "South Cronulla Beach"
         },
         "type": "Feature"
@@ -3379,7 +3379,7 @@
           "id": "5a4e8fe1-938a-4ae9-8bfc-778a27f8aabd",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "South Stockton Beach"
         },
         "type": "Feature"
@@ -3600,7 +3600,7 @@
           "id": "193ba507-3561-4a7b-a641-2d94cd6eb00a",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "The Entrance Beach"
         },
         "type": "Feature"
@@ -3668,7 +3668,7 @@
           "id": "1e7d7228-ef9b-4e3d-9236-9cabe23e1ea4",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Thirroul Beach"
         },
         "type": "Feature"
@@ -3702,7 +3702,7 @@
           "id": "799a3d44-7fa3-4e89-bf3d-697714c64944",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Toowoon Bay"
         },
         "type": "Feature"
@@ -3855,7 +3855,7 @@
           "id": "93dd8053-12a2-422e-b902-4d23be6f116b",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Possible",
           "siteName": "Warilla Beach"
         },
         "type": "Feature"
@@ -4076,7 +4076,7 @@
           "id": "242c462b-2dd9-4a42-991a-1e51b124823c",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Possible",
+          "pollutionForecast": "Unlikely",
           "siteName": "Woonona Beach"
         },
         "type": "Feature"
@@ -4178,7 +4178,7 @@
           "id": "b7a9bea4-ad04-4f2a-9673-16f0def95626",
           "latestResult": "Good",
           "latestResultRating": 4,
-          "pollutionForecast": "Likely",
+          "pollutionForecast": "Unlikely",
           "siteName": "Zenith Beach"
         },
         "type": "Feature"
