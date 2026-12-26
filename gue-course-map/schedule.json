@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-24T22:09:45Z",
+ "updated": "2026-12-26T21:03:41Z",
  "classes": [
-  {
-   "cid": "37829",
-   "course": "GUE Performance Diver",
-   "date": "December 25, 2026",
-   "iso": "2026-12-25",
-   "location": "Foshan, Guangdong, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37345",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 25, 2026",
-   "iso": "2026-12-25",
-   "location": "PuertoGalera, Mindoro Oriental, Philippines",
-   "instructor": "Bo Du",
-   "instructor_id": "17461"
-  },
-  {
-   "cid": "35712",
-   "course": "Cave Diver 2",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "38109",
-   "course": "Doubles Primer",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Beijing, Beijing, China",
-   "instructor": "Xuan Chen",
-   "instructor_id": "20926"
-  },
-  {
-   "cid": "37740",
-   "course": "Doubles Primer",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Dahab, Janub Sina', Egypt",
-   "instructor": "Ahmed Hagi",
-   "instructor_id": "69051"
-  },
-  {
-   "cid": "37890",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Zero Gravity Dive Center - Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "37946",
-   "course": "GUE Performance Diver",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Hangzhou, Zhejiang, China",
-   "instructor": "Jinhui Xiong",
-   "instructor_id": "72355"
-  },
-  {
-   "cid": "37211",
-   "course": "GUE Performance Diver",
-   "date": "December 26, 2026",
-   "iso": "2026-12-26",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
   {
    "cid": "38029",
    "course": "CCR Fundamentals: Symbios",
@@ -1109,15 +1037,6 @@
    "instructor_id": "4255"
   },
   {
-   "cid": "37856",
-   "course": "Doubles Primer",
-   "date": "January 23, 2027",
-   "iso": "2027-01-23",
-   "location": "Pingtung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
-  },
-  {
    "cid": "37918",
    "course": "GUE Basic Fundamentals",
    "date": "January 23, 2027",
@@ -1377,6 +1296,15 @@
    "location": "Cajarc, Lot, France",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
+  },
+  {
+   "cid": "37856",
+   "course": "Doubles Primer",
+   "date": "January 30, 2027",
+   "iso": "2027-01-30",
+   "location": "Pingtung, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
   },
   {
    "cid": "37517",
