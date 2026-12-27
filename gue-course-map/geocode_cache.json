@@ -3364,5 +3364,14 @@
   "matched_query": "sweden",
   "approx": true,
   "verified": true
+ },
+ "la/ventura counties, california, united states": {
+  "lat": 36.7014631,
+  "lng": -118.755997,
+  "display": "California, United States",
+  "country": "us",
+  "matched_query": "california, united states",
+  "approx": true,
+  "verified": true
  }
 }

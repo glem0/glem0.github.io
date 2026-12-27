@@ -1,60 +1,6 @@
 {
- "updated": "2026-12-26T21:03:41Z",
+ "updated": "2026-12-27T21:34:18Z",
  "classes": [
-  {
-   "cid": "38029",
-   "course": "CCR Fundamentals: Symbios",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "yangyang-gun, Kangwon-do, Korea (South)",
-   "instructor": "Youngwoo Seo",
-   "instructor_id": "16137"
-  },
-  {
-   "cid": "38110",
-   "course": "Drysuit Primer",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "Beijing, Beijing, China",
-   "instructor": "Xuan Chen",
-   "instructor_id": "20926"
-  },
-  {
-   "cid": "37741",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "Dahab , Janub Sina', Egypt",
-   "instructor": "Ahmed Hagi",
-   "instructor_id": "69051"
-  },
-  {
-   "cid": "37888",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "Los Angeles, California, United States",
-   "instructor": "Kian Farin",
-   "instructor_id": "27848"
-  },
-  {
-   "cid": "37924",
-   "course": "GUE Performance Diver",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "Los Angeles, California, United States",
-   "instructor": "Steven Millington",
-   "instructor_id": "4255"
-  },
-  {
-   "cid": "36691",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 27, 2026",
-   "iso": "2026-12-27",
-   "location": "High Springs, United States",
-   "instructor": "Stretch Aaron Altenhein",
-   "instructor_id": "10004"
-  },
   {
    "cid": "37191",
    "course": "DPV Diver 1",
@@ -378,6 +324,24 @@
    "location": "Marigondon, Cebu, Philippines",
    "instructor": "Graham Blackmore",
    "instructor_id": "895"
+  },
+  {
+   "cid": "38120",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "January 5, 2027",
+   "iso": "2027-01-05",
+   "location": "High Springs, Florida, United States",
+   "instructor": "Kirill A. Egorov",
+   "instructor_id": "1411"
+  },
+  {
+   "cid": "38121",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "January 5, 2027",
+   "iso": "2027-01-05",
+   "location": "High Springs, Florida, United States",
+   "instructor": "Kirill A. Egorov",
+   "instructor_id": "1411"
   },
   {
    "cid": "38048",
@@ -1127,15 +1091,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "38027",
-   "course": "Doubles Primer",
-   "date": "January 25, 2027",
-   "iso": "2027-01-25",
-   "location": "Third Dimension Diving , Quintana Roo, Mexico",
-   "instructor": "Kelvin Davidson",
-   "instructor_id": "8306"
-  },
-  {
    "cid": "37687",
    "course": "Drysuit Primer",
    "date": "January 25, 2027",
@@ -1415,15 +1370,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "36944",
-   "course": "GUE Technical Fundamentals",
-   "date": "February 1, 2027",
-   "iso": "2027-02-01",
-   "location": "Pintung, PingTung County, Taiwan",
-   "instructor": "Liu Yen Chun",
-   "instructor_id": "27215"
-  },
-  {
    "cid": "37221",
    "course": "CCR Cave",
    "date": "February 2, 2027",
@@ -1494,6 +1440,15 @@
    "location": "Bangkok, Bangkok , Thailand",
    "instructor": "Sanya Lohitnavy",
    "instructor_id": "3674"
+  },
+  {
+   "cid": "38122",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "February 5, 2027",
+   "iso": "2027-02-05",
+   "location": "Lapulapu, Cebu, Philippines",
+   "instructor": "Lee Jong Moon",
+   "instructor_id": "20356"
   },
   {
    "cid": "38100",
@@ -1980,6 +1935,15 @@
    "location": "Mszczonów, Poland",
    "instructor": "Bartek Trzcinski",
    "instructor_id": "25915"
+  },
+  {
+   "cid": "38119",
+   "course": "Doubles Primer",
+   "date": "February 20, 2027",
+   "iso": "2027-02-20",
+   "location": "LA/Ventura Counties, California, United States",
+   "instructor": "Tom Figueroa",
+   "instructor_id": "17242"
   },
   {
    "cid": "38064",
@@ -2619,6 +2583,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
+  },
+  {
+   "cid": "38027",
+   "course": "Doubles Primer",
+   "date": "March 20, 2027",
+   "iso": "2027-03-20",
+   "location": "Third Dimension Diving , Quintana Roo, Mexico",
+   "instructor": "Kelvin Davidson",
+   "instructor_id": "8306"
   },
   {
    "cid": "37791",
@@ -3395,15 +3368,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "37676",
-   "course": "Doubles Primer",
-   "date": "April 17, 2027",
-   "iso": "2027-04-17",
-   "location": "FL, Florida, United States",
-   "instructor": "Jennifer Thomson",
-   "instructor_id": "68474"
-  },
-  {
    "cid": "37324",
    "course": "GUE Basic Fundamentals",
    "date": "April 17, 2027",
@@ -3465,15 +3429,6 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
-  },
-  {
-   "cid": "37192",
-   "course": "GUE Performance Diver",
-   "date": "April 18, 2027",
-   "iso": "2027-04-18",
-   "location": "FL, United States",
-   "instructor": "Jennifer Thomson",
-   "instructor_id": "68474"
   },
   {
    "cid": "37971",
@@ -3690,6 +3645,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Dorota Czerny",
    "instructor_id": "2276"
+  },
+  {
+   "cid": "36944",
+   "course": "GUE Technical Fundamentals",
+   "date": "April 30, 2027",
+   "iso": "2027-04-30",
+   "location": "Pintung, PingTung County, Taiwan",
+   "instructor": "Liu Yen Chun",
+   "instructor_id": "27215"
   },
   {
    "cid": "35655",
