@@ -3373,5 +3373,23 @@
   "matched_query": "california, united states",
   "approx": true,
   "verified": true
+ },
+ "jaworzno, poland": {
+  "lat": 50.1894999,
+  "lng": 19.2725112,
+  "display": "Jaworzno, województwo śląskie, Polska",
+  "country": "pl",
+  "matched_query": "jaworzno, poland",
+  "approx": false,
+  "verified": true
+ },
+ "rheinbach, germany": {
+  "lat": 50.6256808,
+  "lng": 6.9491436,
+  "display": "Rheinbach, Rhein-Sieg-Kreis, Nordrhein-Westfalen, 53359, Deutschland",
+  "country": "de",
+  "matched_query": "rheinbach, germany",
+  "approx": false,
+  "verified": true
  }
 }

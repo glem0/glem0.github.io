@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-29T01:14:26Z",
+ "updated": "2026-12-29T22:49:24Z",
  "classes": [
-  {
-   "cid": "38032",
-   "course": "Doubles Primer",
-   "date": "December 29, 2026",
-   "iso": "2026-12-29",
-   "location": "Gainesville Area, Florida, United States",
-   "instructor": "Edward Hayes",
-   "instructor_id": "3297"
-  },
-  {
-   "cid": "38033",
-   "course": "Drysuit Primer",
-   "date": "December 29, 2026",
-   "iso": "2026-12-29",
-   "location": "Gainesville area, Florida, United States",
-   "instructor": "Edward Hayes",
-   "instructor_id": "3297"
-  },
-  {
-   "cid": "38028",
-   "course": "Drysuit Primer",
-   "date": "December 29, 2026",
-   "iso": "2026-12-29",
-   "location": "XR EXPLORERS, Kuwait",
-   "instructor": "Yehia Ahmed",
-   "instructor_id": "68430"
-  },
-  {
-   "cid": "38066",
-   "course": "GUE Performance Diver",
-   "date": "December 29, 2026",
-   "iso": "2026-12-29",
-   "location": "Beijing, Beijing, China",
-   "instructor": "Xuan Chen",
-   "instructor_id": "20926"
-  },
   {
    "cid": "36742",
    "course": "Doubles Primer",
@@ -126,6 +90,24 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Osama Gobara",
    "instructor_id": "1344"
+  },
+  {
+   "cid": "38130",
+   "course": "Doubles Primer",
+   "date": "January 2, 2027",
+   "iso": "2027-01-02",
+   "location": "Enschede, Netherlands",
+   "instructor": "Xavier Vrijdag",
+   "instructor_id": "13884"
+  },
+  {
+   "cid": "38048",
+   "course": "Drysuit Primer",
+   "date": "January 2, 2027",
+   "iso": "2027-01-02",
+   "location": "Enschede, Netherlands",
+   "instructor": "Xavier Vrijdag",
+   "instructor_id": "13884"
   },
   {
    "cid": "38034",
@@ -218,15 +200,6 @@
    "instructor_id": "20747"
   },
   {
-   "cid": "34740",
-   "course": "GUE Performance Diver",
-   "date": "January 4, 2027",
-   "iso": "2027-01-04",
-   "location": "Rheinbach, Nordrhein-Westfalen, Germany",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
    "cid": "37981",
    "course": "Technical Diver 1",
    "date": "January 4, 2027",
@@ -270,15 +243,6 @@
    "location": "High Springs, Florida, United States",
    "instructor": "Kirill A. Egorov",
    "instructor_id": "1411"
-  },
-  {
-   "cid": "38048",
-   "course": "Drysuit Primer",
-   "date": "January 5, 2027",
-   "iso": "2027-01-05",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Xavier Vrijdag",
-   "instructor_id": "13884"
   },
   {
    "cid": "37399",
@@ -569,6 +533,15 @@
    "instructor_id": "146"
   },
   {
+   "cid": "38128",
+   "course": "DPV Diver 1",
+   "date": "January 11, 2027",
+   "iso": "2027-01-11",
+   "location": "Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Daniel Riordan",
+   "instructor_id": "146"
+  },
+  {
    "cid": "37766",
    "course": "Doubles Primer",
    "date": "January 11, 2027",
@@ -659,6 +632,15 @@
    "instructor_id": "26064"
   },
   {
+   "cid": "38131",
+   "course": "Doubles Primer",
+   "date": "January 14, 2027",
+   "iso": "2027-01-14",
+   "location": "Rheinbach, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
    "cid": "38076",
    "course": "GUE Technical Fundamentals",
    "date": "January 14, 2027",
@@ -668,6 +650,15 @@
    "instructor_id": "1991"
   },
   {
+   "cid": "38129",
+   "course": "GUE Technical Fundamentals",
+   "date": "January 14, 2027",
+   "iso": "2027-01-14",
+   "location": "bohol, Bohol, Philippines",
+   "instructor": "Siu Man Sit",
+   "instructor_id": "67279"
+  },
+  {
    "cid": "36606",
    "course": "DPV Diver 1",
    "date": "January 15, 2027",
@@ -675,6 +666,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "38132",
+   "course": "Drysuit Primer",
+   "date": "January 15, 2027",
+   "iso": "2027-01-15",
+   "location": "Rheinbach, Nordrhein-Westfalen, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "37265",
@@ -1370,15 +1370,6 @@
    "instructor_id": "69051"
   },
   {
-   "cid": "32210",
-   "course": "GUE Basic Fundamentals",
-   "date": "February 3, 2027",
-   "iso": "2027-02-03",
-   "location": "Rheinbach, Nordrhein-Westfalen, Germany",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
    "cid": "36166",
    "course": "Cave Diver 1",
    "date": "February 4, 2027",
@@ -1395,6 +1386,15 @@
    "location": "Bangkok, Bangkok , Thailand",
    "instructor": "Sanya Lohitnavy",
    "instructor_id": "3674"
+  },
+  {
+   "cid": "34740",
+   "course": "GUE Performance Diver",
+   "date": "February 4, 2027",
+   "iso": "2027-02-04",
+   "location": "Rheinbach, Nordrhein-Westfalen, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "38122",
@@ -1431,6 +1431,33 @@
    "location": "Schwetzingen, Baden-Württemberg, Germany",
    "instructor": "Esther Trösch",
    "instructor_id": "64918"
+  },
+  {
+   "cid": "33369",
+   "course": "GUE Basic Fundamentals",
+   "date": "February 6, 2027",
+   "iso": "2027-02-06",
+   "location": "Stromberg, Rheinland-Pfalz, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
+   "cid": "32212",
+   "course": "GUE Performance Diver",
+   "date": "February 6, 2027",
+   "iso": "2027-02-06",
+   "location": "Stromberg, Rheinland-Pfalz, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
+   "cid": "37402",
+   "course": "GUE Technical Fundamentals",
+   "date": "February 6, 2027",
+   "iso": "2027-02-06",
+   "location": "Stromberg, Rheinland-Pfalz, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "38081",
@@ -1649,24 +1676,6 @@
    "instructor_id": "1374"
   },
   {
-   "cid": "33369",
-   "course": "GUE Basic Fundamentals",
-   "date": "February 13, 2027",
-   "iso": "2027-02-13",
-   "location": "Stromberg, Rheinland-Pfalz, Germany",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
-   "cid": "32212",
-   "course": "GUE Performance Diver",
-   "date": "February 13, 2027",
-   "iso": "2027-02-13",
-   "location": "Stromberg, Rheinland-Pfalz, Germany",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
-  },
-  {
    "cid": "37866",
    "course": "GUE Technical Fundamentals",
    "date": "February 13, 2027",
@@ -1674,15 +1683,6 @@
    "location": "Des Moines, Washington, United States",
    "instructor": "James Fraser",
    "instructor_id": "26718"
-  },
-  {
-   "cid": "37402",
-   "course": "GUE Technical Fundamentals",
-   "date": "February 13, 2027",
-   "iso": "2027-02-13",
-   "location": "Stromberg, Rheinland-Pfalz, Germany",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
   },
   {
    "cid": "37623",
@@ -1827,6 +1827,15 @@
    "location": "Puerto aventuras, Mexico",
    "instructor": "Jp Bresser",
    "instructor_id": "2458"
+  },
+  {
+   "cid": "32210",
+   "course": "GUE Basic Fundamentals",
+   "date": "February 15, 2027",
+   "iso": "2027-02-15",
+   "location": "Rheinbach, Nordrhein-Westfalen, Germany",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
   },
   {
    "cid": "37176",
@@ -2594,15 +2603,6 @@
    "instructor_id": "1591"
   },
   {
-   "cid": "37317",
-   "course": "CCR Fundamentals: JJ-CCR",
-   "date": "March 22, 2027",
-   "iso": "2027-03-22",
-   "location": "Vinkeveen, Netherlands",
-   "instructor": "Jp Bresser",
-   "instructor_id": "2458"
-  },
-  {
    "cid": "37496",
    "course": "Cave Diver 1",
    "date": "March 22, 2027",
@@ -2763,6 +2763,15 @@
    "location": "Gramat, Lot, France",
    "instructor": "Ferry Schram",
    "instructor_id": "14087"
+  },
+  {
+   "cid": "37317",
+   "course": "CCR Fundamentals: JJ-CCR",
+   "date": "March 29, 2027",
+   "iso": "2027-03-29",
+   "location": "Vinkeveen, Netherlands",
+   "instructor": "Jp Bresser",
+   "instructor_id": "2458"
   },
   {
    "cid": "37227",
@@ -3890,6 +3899,15 @@
    "instructor_id": "1026"
   },
   {
+   "cid": "36474",
+   "course": "Cave Diver 2",
+   "date": "May 16, 2027",
+   "iso": "2027-05-16",
+   "location": "Cala Gonone, Nuoro, Italy",
+   "instructor": "Sven Nelles",
+   "instructor_id": "7698"
+  },
+  {
    "cid": "37887",
    "course": "Doubles Primer",
    "date": "May 16, 2027",
@@ -4050,15 +4068,6 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "John Kendall",
    "instructor_id": "1956"
-  },
-  {
-   "cid": "36474",
-   "course": "Cave Diver 2",
-   "date": "May 24, 2027",
-   "iso": "2027-05-24",
-   "location": "Cala Gonone, Nuoro, Italy",
-   "instructor": "Sven Nelles",
-   "instructor_id": "7698"
   },
   {
    "cid": "37134",
@@ -4941,6 +4950,15 @@
    "location": "Hemmoor, Germany",
    "instructor": "Sebastian Von Koss",
    "instructor_id": "20802"
+  },
+  {
+   "cid": "38133",
+   "course": "GUE Basic Fundamentals",
+   "date": "October 7, 2027",
+   "iso": "2027-10-07",
+   "location": "Jaworzno, Poland",
+   "instructor": "Bartek Trzcinski",
+   "instructor_id": "25915"
   },
   {
    "cid": "37142",
