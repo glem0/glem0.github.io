@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-27T21:34:18Z",
+ "updated": "2026-12-29T01:14:26Z",
  "classes": [
-  {
-   "cid": "37191",
-   "course": "DPV Diver 1",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37480",
-   "course": "DPV Diver 1",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "37830",
-   "course": "Doubles Primer",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Foshan, Guangdong, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37577",
-   "course": "Doubles Primer",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Playa del Carmen, Quintana Roo, Mexico",
-   "instructor": "Emőke Wagner",
-   "instructor_id": "20747"
-  },
-  {
-   "cid": "37481",
-   "course": "GUE Basic Fundamentals",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "37482",
-   "course": "GUE Technical Fundamentals",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Puerto Aventuras, Quintana Roo, Mexico",
-   "instructor": "Laurent Dahan",
-   "instructor_id": "25023"
-  },
-  {
-   "cid": "38053",
-   "course": "ITC GUE Performance Diver",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Korntal-Münchingen, Germany",
-   "instructor": "Peter Gaertner",
-   "instructor_id": "1374"
-  },
-  {
-   "cid": "37837",
-   "course": "Upgrade to GUE Technical Fundamentals",
-   "date": "December 28, 2026",
-   "iso": "2026-12-28",
-   "location": "Siegburg, Nordrhein-Westfalen, Germany",
-   "instructor": "Oliver Ober",
-   "instructor_id": "68750"
-  },
   {
    "cid": "38032",
    "course": "Doubles Primer",
@@ -488,6 +416,15 @@
    "instructor_id": "2366"
   },
   {
+   "cid": "38124",
+   "course": "GUE Performance Diver",
+   "date": "January 9, 2027",
+   "iso": "2027-01-09",
+   "location": "Beijing, Beijing, China",
+   "instructor": "Xuan Chen",
+   "instructor_id": "20926"
+  },
+  {
    "cid": "37672",
    "course": "GUE Performance Diver",
    "date": "January 9, 2027",
@@ -621,6 +558,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Osama Gobara",
    "instructor_id": "1344"
+  },
+  {
+   "cid": "38127",
+   "course": "DPV Diver 1",
+   "date": "January 11, 2027",
+   "iso": "2027-01-11",
+   "location": "Puerto Aventuras , Quintana Roo, Mexico",
+   "instructor": "Daniel Riordan",
+   "instructor_id": "146"
   },
   {
    "cid": "37766",
@@ -1188,6 +1134,15 @@
    "location": "Singapore, Central Singapore, Singapore",
    "instructor": "Coral Chua",
    "instructor_id": "75313"
+  },
+  {
+   "cid": "38125",
+   "course": "Doubles Primer",
+   "date": "January 28, 2027",
+   "iso": "2027-01-28",
+   "location": "Singapore, Singapore",
+   "instructor": "Gemma Thomas",
+   "instructor_id": "11724"
   },
   {
    "cid": "37525",
@@ -2097,6 +2052,15 @@
    "location": "Tulamben, Bali, Indonesia",
    "instructor": "Coral Chua",
    "instructor_id": "75313"
+  },
+  {
+   "cid": "38126",
+   "course": "DPV Diver 1",
+   "date": "February 26, 2027",
+   "iso": "2027-02-26",
+   "location": "Tenerife, Spain",
+   "instructor": "Ricardo Constantino",
+   "instructor_id": "1591"
   },
   {
    "cid": "37900",
