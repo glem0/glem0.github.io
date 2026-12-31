@@ -3391,5 +3391,41 @@
   "matched_query": "rheinbach, germany",
   "approx": false,
   "verified": true
+ },
+ "busan, kyongsang-namdo, korea (south)": {
+  "lat": 35.1799528,
+  "lng": 129.0752365,
+  "display": "부산광역시, 대한민국",
+  "country": "kr",
+  "matched_query": "busan, korea (south)",
+  "approx": false,
+  "verified": true
+ },
+ "jeju island, korea (south)": {
+  "lat": 33.3803475,
+  "lng": 126.5482545,
+  "display": "제주도, 제주특별자치도, 대한민국",
+  "country": "kr",
+  "matched_query": "jeju island, korea (south)",
+  "approx": false,
+  "verified": true
+ },
+ "wraysbury, surrey, united kingdom": {
+  "lat": 51.4599736,
+  "lng": -0.5268334,
+  "display": "Wraysbury Reservoir, Stanwell Moor, Spelthorne, Surrey, England, United Kingdom",
+  "country": "gb",
+  "matched_query": "wraysbury, surrey, united kingdom",
+  "approx": false,
+  "verified": true
+ },
+ "zhejiang, qiandao lake, china": {
+  "lat": 29.0000001,
+  "lng": 119.9999999,
+  "display": "浙江省, 中国",
+  "country": "cn",
+  "matched_query": "zhejiang, china",
+  "approx": false,
+  "verified": true
  }
 }
