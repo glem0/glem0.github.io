@@ -1,51 +1,6 @@
 {
- "updated": "2026-12-31T22:49:56Z",
+ "updated": "2027-01-01T22:51:53Z",
  "classes": [
-  {
-   "cid": "36743",
-   "course": "Drysuit Primer",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Bali, Indonesia",
-   "instructor": "Gemma Thomas",
-   "instructor_id": "11724"
-  },
-  {
-   "cid": "38001",
-   "course": "GUE Performance Diver",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Shanghai, Shanghai, China",
-   "instructor": "Xiaodong Zhong",
-   "instructor_id": "23171"
-  },
-  {
-   "cid": "38031",
-   "course": "Rescue Primer",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Foshan, Guangdong, China",
-   "instructor": "Huang Weiqi",
-   "instructor_id": "23052"
-  },
-  {
-   "cid": "37665",
-   "course": "Upgrade to CCR Tech 1: JJ-CCR",
-   "date": "January 1, 2027",
-   "iso": "2027-01-01",
-   "location": "Hangzhou, Zhejiang, China",
-   "instructor": "Hui Jin",
-   "instructor_id": "10441"
-  },
-  {
-   "cid": "35190",
-   "course": "CCR Technical Diver 2",
-   "date": "January 2, 2027",
-   "iso": "2027-01-02",
-   "location": "Mactan , Cebu, Philippines",
-   "instructor": "Kyungsoo Kim",
-   "instructor_id": "14654"
-  },
   {
    "cid": "37707",
    "course": "Cave Diver 1",
@@ -2198,6 +2153,15 @@
    "instructor_id": "20397"
   },
   {
+   "cid": "38149",
+   "course": "Open Water Diver",
+   "date": "March 1, 2027",
+   "iso": "2027-03-01",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
+  },
+  {
    "cid": "37489",
    "course": "Technical Diver 2",
    "date": "March 1, 2027",
@@ -2297,6 +2261,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "38150",
+   "course": "GUE Basic Fundamentals",
+   "date": "March 6, 2027",
+   "iso": "2027-03-06",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
+  },
+  {
    "cid": "37600",
    "course": "GUE Basic Fundamentals",
    "date": "March 6, 2027",
@@ -2385,6 +2358,15 @@
    "location": "Puerto Aventuras, Quintana Roo, Mexico",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
+  },
+  {
+   "cid": "38151",
+   "course": "GUE Technical Fundamentals",
+   "date": "March 10, 2027",
+   "iso": "2027-03-10",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
   },
   {
    "cid": "37601",
@@ -3530,15 +3512,6 @@
    "instructor_id": "64918"
   },
   {
-   "cid": "37846",
-   "course": "GUE Basic Fundamentals",
-   "date": "April 23, 2027",
-   "iso": "2027-04-23",
-   "location": "Raum München, Bayern, Germany",
-   "instructor": "Christian Schweiger",
-   "instructor_id": "68425"
-  },
-  {
    "cid": "37882",
    "course": "GUE Performance Diver",
    "date": "April 23, 2027",
@@ -3609,6 +3582,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Peter Gaertner",
    "instructor_id": "1374"
+  },
+  {
+   "cid": "37846",
+   "course": "GUE Basic Fundamentals",
+   "date": "April 25, 2027",
+   "iso": "2027-04-25",
+   "location": "Raum München, Bayern, Germany",
+   "instructor": "Christian Schweiger",
+   "instructor_id": "68425"
   },
   {
    "cid": "38050",
@@ -3692,6 +3674,15 @@
    "instructor_id": "20059"
   },
   {
+   "cid": "38152",
+   "course": "GUE Basic Fundamentals",
+   "date": "May 1, 2027",
+   "iso": "2027-05-01",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
+  },
+  {
    "cid": "37199",
    "course": "GUE Performance Diver",
    "date": "May 1, 2027",
@@ -3762,6 +3753,15 @@
    "location": "Playa del Carmen, Quintana Roo, Mexico",
    "instructor": "Emőke Wagner",
    "instructor_id": "20747"
+  },
+  {
+   "cid": "38153",
+   "course": "GUE Technical Fundamentals",
+   "date": "May 5, 2027",
+   "iso": "2027-05-05",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
   },
   {
    "cid": "36936",
@@ -3879,6 +3879,15 @@
    "location": "Cala Gonone, Nuoro, Italy",
    "instructor": "Sven Nelles",
    "instructor_id": "7698"
+  },
+  {
+   "cid": "38154",
+   "course": "Master Diver",
+   "date": "May 9, 2027",
+   "iso": "2027-05-09",
+   "location": "Dahab, Egypt",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
   },
   {
    "cid": "37503",
@@ -4178,6 +4187,15 @@
    "instructor_id": "2276"
   },
   {
+   "cid": "38158",
+   "course": "GUE Technical Fundamentals",
+   "date": "May 27, 2027",
+   "iso": "2027-05-27",
+   "location": "Attersee, Austria",
+   "instructor": "Christian Schweiger",
+   "instructor_id": "68425"
+  },
+  {
    "cid": "37919",
    "course": "GUE Technical Fundamentals",
    "date": "May 27, 2027",
@@ -4313,6 +4331,15 @@
    "instructor_id": "1956"
   },
   {
+   "cid": "38155",
+   "course": "GUE Basic Fundamentals",
+   "date": "June 1, 2027",
+   "iso": "2027-06-01",
+   "location": "Yekaterinburg, Sverdlovskaya (Yekaterinburg), Russia",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
+  },
+  {
    "cid": "36824",
    "course": "DPV Diver 1",
    "date": "June 4, 2027",
@@ -4394,6 +4421,15 @@
    "instructor_id": "25915"
   },
   {
+   "cid": "38156",
+   "course": "Advanced Open Water Diver",
+   "date": "June 6, 2027",
+   "iso": "2027-06-06",
+   "location": "Ekaterinburg , Sverdlovskaya (Yekaterinburg), Russia",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
+  },
+  {
    "cid": "37233",
    "course": "CCR Technical Diver 2",
    "date": "June 6, 2027",
@@ -4455,6 +4491,15 @@
    "location": "High springs , Florida, United States",
    "instructor": "Jon Kieren",
    "instructor_id": "13618"
+  },
+  {
+   "cid": "38157",
+   "course": "DPV Diver 1",
+   "date": "June 13, 2027",
+   "iso": "2027-06-13",
+   "location": "Ekaterinburg , Sverdlovskaya (Yekaterinburg), Russia",
+   "instructor": "Andrei Dmitriev",
+   "instructor_id": "6578"
   },
   {
    "cid": "37857",

@@ -3427,5 +3427,12 @@
   "matched_query": "zhejiang, china",
   "approx": false,
   "verified": true
+ },
+ "ekaterinburg , sverdlovskaya (yekaterinburg), russia": {
+  "lat": 56.8382071,
+  "lng": 60.6007886,
+  "display": "Екатеринбург, городской округ Екатеринбург, Свердловская область, Уральский федеральный округ, Россия",
+  "matched_query": "Yekaterinburg, Russia",
+  "alias_of": "yekaterinburg , sverdlovskaya (yekaterinburg), russia"
  }
 }

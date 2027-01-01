@@ -80,6 +80,7 @@ window.GUE_GEO = {
 "dubai, dubai, united arab emirates":[25.07428,55.18856],
 "dutch springs, pennsylvania, united states":[40.68392,-75.3556],
 "dąbrowa duża, poland":[51.89963,21.13354],
+"ekaterinburg , sverdlovskaya (yekaterinburg), russia":[56.83821,60.60079],
 "ekeren and cerfontaine, hainaut, belgium":[50.36192,4.12522],
 "elite divers international | playa del carmen , quintana roo, mexico":[19.66667,-88.5],
 "elite divers international | playa del carmen, quintana roo, mexico":[19.66667,-88.5],
